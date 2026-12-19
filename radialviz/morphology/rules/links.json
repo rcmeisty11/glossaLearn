@@ -1,0 +1,6295 @@
+{
+ "_about": "Links from the old database that Opus checked on 2026-12-19 and the user approved. They replace the old database's parent ('was') with 'to'; null means no parent. corrections.json comes first, then these, then the rules. 'disputed' keeps the old link but marks it.",
+ "words": {
+  "128": {
+   "word": "ὑπεροχή",
+   "was": 2680,
+   "was_word": "ὄχημα",
+   "why": "different word",
+   "to": 1783,
+   "to_word": "ὑπερέχω"
+  },
+  "192": {
+   "word": "εὐθύς",
+   "was": 954,
+   "was_word": "εὐθύς",
+   "why": "same word twice",
+   "to": null
+  },
+  "212": {
+   "word": "ἀκήρατος",
+   "was": 9629,
+   "was_word": "κεράννυμι",
+   "why": "disputed",
+   "to": 9629
+  },
+  "250": {
+   "word": "Ἀφροδίτη",
+   "was": 3935,
+   "was_word": "ἀφρός",
+   "why": "disputed",
+   "to": 3935
+  },
+  "271": {
+   "word": "ἀκοντίζω",
+   "was": 8326,
+   "was_word": "κοντός",
+   "why": "different word",
+   "to": 3474,
+   "to_word": "ἄκων"
+  },
+  "577": {
+   "word": "ῥύσις",
+   "was": 479,
+   "was_word": "ῥέω",
+   "why": "different word",
+   "to": 6071,
+   "to_word": "ῥύομαι"
+  },
+  "730": {
+   "word": "ἐνιαυτός",
+   "was": 421,
+   "was_word": "αὐτός",
+   "why": "disputed",
+   "to": 421
+  },
+  "794": {
+   "word": "πλησίος",
+   "was": 4124,
+   "was_word": "πελάζω",
+   "why": "wrong starting word",
+   "to": 4168,
+   "to_word": "πέλας"
+  },
+  "868": {
+   "word": "ἐπιτέχνησις",
+   "was": 16377,
+   "was_word": "τεχνικός",
+   "why": "wrong starting word",
+   "to": 16868,
+   "to_word": "ἐπιτεχνάομαι"
+  },
+  "938": {
+   "word": "ἀφανίζω",
+   "was": 18361,
+   "was_word": "φανός",
+   "why": "wrong starting word",
+   "to": 504,
+   "to_word": "ἀφανής"
+  },
+  "1109": {
+   "word": "πολυώνυμος",
+   "was": 7177,
+   "was_word": "εὐώνυμος",
+   "why": "sister word",
+   "to": 1112,
+   "to_word": "ὄνομα"
+  },
+  "1166": {
+   "word": "εὐδαιμονέω",
+   "was": 13103,
+   "was_word": "δαιμονάω",
+   "why": "wrong starting word",
+   "to": 1168,
+   "to_word": "εὐδαίμων"
+  },
+  "1337": {
+   "word": "ἐγκέφαλος",
+   "was": 13856,
+   "was_word": "Κέφαλος",
+   "to": 1336,
+   "to_word": "κεφαλή",
+   "why": "look-alike found while fixing names"
+  },
+  "1353": {
+   "word": "τίς",
+   "was": 65,
+   "was_word": "τις",
+   "why": "same word twice",
+   "to": null
+  },
+  "1382": {
+   "word": "τεκτονικός",
+   "was": 1381,
+   "was_word": "χαλκευτικός",
+   "why": "different word",
+   "to": 9564,
+   "to_word": "τέκτων"
+  },
+  "1598": {
+   "word": "ἐπιχώριος",
+   "was": 1748,
+   "was_word": "χωρίον",
+   "why": "wrong starting word",
+   "to": 222,
+   "to_word": "χώρα"
+  },
+  "1649": {
+   "word": "ἱδρώς",
+   "was": 24625,
+   "was_word": "ἶδος",
+   "why": "wrong starting word",
+   "to": null
+  },
+  "1805": {
+   "word": "ἀγνώς",
+   "was": 2954,
+   "was_word": "γνῶσις",
+   "why": "wrong starting word",
+   "to": 22,
+   "to_word": "γιγνώσκω"
+  },
+  "1951": {
+   "word": "εὐπραγία",
+   "was": 30,
+   "was_word": "πρᾶγμα",
+   "why": "wrong starting word",
+   "to": 1453,
+   "to_word": "πράσσω"
+  },
+  "2015": {
+   "word": "δωρέω",
+   "was": 9157,
+   "was_word": "Δῶρος",
+   "to": 142,
+   "to_word": "δῶρον",
+   "why": "look-alike found while fixing names"
+  },
+  "2240": {
+   "word": "κεφάλαιος",
+   "was": 13856,
+   "was_word": "Κέφαλος",
+   "to": 1336,
+   "to_word": "κεφαλή",
+   "why": "look-alike found while fixing names"
+  },
+  "2252": {
+   "word": "Ἀριστόνικος",
+   "was": 23757,
+   "was_word": "νῖκος",
+   "why": "wrong starting word",
+   "to": 1481,
+   "to_word": "νίκη"
+  },
+  "2297": {
+   "word": "ἀστασίαστος",
+   "was": 31427,
+   "was_word": "στασιαστικός",
+   "why": "wrong starting word",
+   "to": 2355,
+   "to_word": "στασιάζω"
+  },
+  "2425": {
+   "word": "δυσσεβής",
+   "was": 10987,
+   "was_word": "ἀσεβής",
+   "why": "sister word",
+   "to": 2991,
+   "to_word": "σέβομαι"
+  },
+  "2591": {
+   "word": "ἄδικος",
+   "was": 7083,
+   "was_word": "ἀδικέω",
+   "why": "backwards",
+   "to": null
+  },
+  "2605": {
+   "word": "ἀκριβής",
+   "was": 7498,
+   "was_word": "ἀκριβής",
+   "why": "same word twice",
+   "to": null
+  },
+  "2717": {
+   "word": "εὐσεβής",
+   "was": 10987,
+   "was_word": "ἀσεβής",
+   "why": "sister word",
+   "to": 2991,
+   "to_word": "σέβομαι"
+  },
+  "2771": {
+   "word": "ἀσφαλίζω",
+   "was": 9386,
+   "was_word": "σφάλμα",
+   "why": "wrong starting word",
+   "to": 1017,
+   "to_word": "ἀσφαλής"
+  },
+  "2775": {
+   "word": "προσωνυμία",
+   "was": 7177,
+   "was_word": "εὐώνυμος",
+   "why": "sister word",
+   "to": 1112,
+   "to_word": "ὄνομα"
+  },
+  "2801": {
+   "word": "δυστυχία",
+   "was": 20216,
+   "was_word": "τύχος",
+   "why": "different word",
+   "to": 10132,
+   "to_word": "δυστυχής"
+  },
+  "2850": {
+   "word": "δυσωδία",
+   "was": 14181,
+   "was_word": "εὐωδία",
+   "why": "wrong starting word",
+   "to": 8103,
+   "to_word": "δυσώδης"
+  },
+  "2929": {
+   "word": "ῥώμη",
+   "was": 22061,
+   "was_word": "ῥώομαι",
+   "why": "wrong starting word",
+   "to": 3731,
+   "to_word": "ῥώννυμι"
+  },
+  "2951": {
+   "word": "εὐτυχία",
+   "was": 20216,
+   "was_word": "τύχος",
+   "why": "different word",
+   "to": 2749,
+   "to_word": "εὐτυχής"
+  },
+  "2972": {
+   "word": "ἀλόγιστος",
+   "was": 1279,
+   "was_word": "λογιστικός",
+   "why": "wrong starting word",
+   "to": 8751,
+   "to_word": "λογίζομαι"
+  },
+  "3171": {
+   "word": "ἐνέπω",
+   "was": 21196,
+   "was_word": "ἕπω",
+   "why": "different word",
+   "to": null
+  },
+  "3222": {
+   "word": "ὅμιλος",
+   "was": 12026,
+   "was_word": "ἴλη",
+   "why": "disputed",
+   "to": 12026
+  },
+  "3299": {
+   "word": "ἐριδαίνω",
+   "was": 9558,
+   "was_word": "ἐρίζω",
+   "why": "wrong starting word",
+   "to": 4221,
+   "to_word": "ἔρις"
+  },
+  "3403": {
+   "word": "περιθαρσής",
+   "was": 29884,
+   "was_word": "εὐθαρσής",
+   "why": "sister word",
+   "to": 4269,
+   "to_word": "θάρσος"
+  },
+  "3419": {
+   "word": "προγενής",
+   "was": 7672,
+   "was_word": "εὐγενής",
+   "why": "sister word",
+   "to": 513,
+   "to_word": "γένος"
+  },
+  "3466": {
+   "word": "Μελέαγρος",
+   "was": 27444,
+   "was_word": "μέλε",
+   "why": "different word",
+   "to": 3675,
+   "to_word": "μέλω"
+  },
+  "3482": {
+   "word": "ἀτάρ",
+   "was": 20755,
+   "was_word": "ταρ",
+   "why": "disputed",
+   "to": 20755
+  },
+  "3488": {
+   "word": "ἀέξω",
+   "was": 912,
+   "was_word": "αὐξάνω",
+   "why": "wrong starting word",
+   "to": null
+  },
+  "3501": {
+   "word": "δυσχείμερος",
+   "was": 24742,
+   "was_word": "χειμερίζω",
+   "why": "wrong starting word",
+   "to": 5440,
+   "to_word": "χεῖμα"
+  },
+  "3509": {
+   "word": "θάμβος",
+   "was": 5637,
+   "was_word": "τέθηπα",
+   "why": "wrong starting word",
+   "to": null
+  },
+  "3657": {
+   "word": "ποδηνεκής",
+   "was": 4083,
+   "was_word": "διηνεκής",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ἐνεγκεῖν"
+  },
+  "3662": {
+   "word": "διεξερέομαι",
+   "was": 15892,
+   "was_word": "ἐρῶ",
+   "why": "different word",
+   "to": 4728,
+   "to_word": "ἔρομαι"
+  },
+  "3740": {
+   "word": "ἀνασειράζω",
+   "was": 10534,
+   "was_word": "σειραῖος",
+   "why": "wrong starting word",
+   "to": 5630,
+   "to_word": "σειρά"
+  },
+  "3818": {
+   "word": "ψάμαθος",
+   "was": 13384,
+   "was_word": "ἄμμος",
+   "why": "wrong starting word",
+   "to": 23525,
+   "to_word": "ψάμμος"
+  },
+  "3850": {
+   "word": "χαλίκρητος",
+   "was": 3794,
+   "was_word": "ἄκρατος",
+   "why": "wrong starting word",
+   "to": 9629,
+   "to_word": "κεράννυμι"
+  },
+  "3873": {
+   "word": "τέλλω",
+   "was": 1131,
+   "was_word": "πέλω",
+   "why": "wrong starting word",
+   "to": null
+  },
+  "3895": {
+   "word": "στεροπή",
+   "was": null,
+   "to": 6310,
+   "to_word": "ἀστεροπή",
+   "why": "backwards, turned around"
+  },
+  "3953": {
+   "word": "δειδίσκομαι",
+   "was": 2067,
+   "was_word": "δείκνυμι",
+   "why": "disputed",
+   "to": 2067
+  },
+  "4058": {
+   "word": "Ναϊάς",
+   "was": 10722,
+   "was_word": "ναί",
+   "why": "different word",
+   "to": 5646,
+   "to_word": "νάω"
+  },
+  "4063": {
+   "word": "δεῖμα",
+   "was": 2206,
+   "was_word": "δέος",
+   "why": "wrong starting word",
+   "to": 32,
+   "to_word": "δείδω"
+  },
+  "4072": {
+   "word": "κῆρυξ",
+   "was": 7022,
+   "was_word": "κηρύσσω",
+   "why": "backwards",
+   "to": null
+  },
+  "4087": {
+   "word": "μενοεικής",
+   "was": 2661,
+   "was_word": "εἰκός",
+   "why": "wrong starting word",
+   "to": 308,
+   "to_word": "ἔοικα"
+  },
+  "4210": {
+   "word": "εἰσαίω",
+   "was": null,
+   "to": 3354,
+   "to_word": "ἀΐω",
+   "why": "look-alike found while fixing names"
+  },
+  "4322": {
+   "word": "ἄκος",
+   "was": 4844,
+   "was_word": "ἀκέομαι",
+   "why": "backwards",
+   "to": null
+  },
+  "4390": {
+   "word": "δέμνιον",
+   "was": 1491,
+   "was_word": "δέμω",
+   "why": "disputed",
+   "to": 1491
+  },
+  "4417": {
+   "word": "αὐτονυχί",
+   "was": 6370,
+   "was_word": "νύχιος",
+   "why": "wrong starting word",
+   "to": 727,
+   "to_word": "νύξ"
+  },
+  "4439": {
+   "word": "ὠκυπέτης",
+   "was": 14452,
+   "was_word": "προπετής",
+   "why": "sister word",
+   "to": 4987,
+   "to_word": "πέτομαι"
+  },
+  "4485": {
+   "word": "ἁλία",
+   "was": 3972,
+   "was_word": "ἅλς",
+   "why": "different word",
+   "to": 15190,
+   "to_word": "ἁλής"
+  },
+  "4507": {
+   "word": "Φρύγιος",
+   "was": 4526,
+   "was_word": "Φρύξ",
+   "why": "different word",
+   "to": 9676,
+   "to_word": "φρύγω"
+  },
+  "4534": {
+   "word": "οὐρά",
+   "was": 17820,
+   "was_word": "ὄρρος",
+   "why": "wrong starting word",
+   "to": null
+  },
+  "4787": {
+   "word": "ἱδρόω",
+   "was": 24625,
+   "was_word": "ἶδος",
+   "why": "wrong starting word",
+   "to": 1649,
+   "to_word": "ἱδρώς"
+  },
+  "4844": {
+   "word": "ἀκέομαι",
+   "was": null,
+   "to": 4322,
+   "to_word": "ἄκος",
+   "why": "backwards, turned around"
+  },
+  "4886": {
+   "word": "κῶμα",
+   "was": 311,
+   "was_word": "κεῖμαι",
+   "why": "disputed",
+   "to": 311
+  },
+  "4927": {
+   "word": "δυσώνυμος",
+   "was": 7177,
+   "was_word": "εὐώνυμος",
+   "why": "sister word",
+   "to": 1112,
+   "to_word": "ὄνομα"
+  },
+  "4936": {
+   "word": "καταβρόχω",
+   "was": 6426,
+   "was_word": "ἀναβρόχω",
+   "why": "sister word",
+   "to": null,
+   "better": "βρόχω"
+  },
+  "5021": {
+   "word": "εὐπηγής",
+   "was": 295,
+   "was_word": "πηγή",
+   "why": "different word",
+   "to": 453,
+   "to_word": "πήγνυμι"
+  },
+  "5040": {
+   "word": "ἀμφασίη",
+   "was": 10623,
+   "was_word": "φάσμα",
+   "why": "different word",
+   "to": 394,
+   "to_word": "φημί"
+  },
+  "5099": {
+   "word": "ἀλεξητήρ",
+   "was": 26647,
+   "was_word": "ἀλέξημα",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ἀλέξω"
+  },
+  "5155": {
+   "word": "μετήορος",
+   "was": 21488,
+   "was_word": "ἄορ",
+   "why": "sister word",
+   "to": 20857,
+   "to_word": "ἀείρω"
+  },
+  "5176": {
+   "word": "ἐπιρρήδην",
+   "was": 15156,
+   "was_word": "διαρρήδην",
+   "why": "sister word",
+   "to": 15892,
+   "to_word": "ἐρῶ"
+  },
+  "5178": {
+   "word": "νέω",
+   "was": 6147,
+   "was_word": "ναός",
+   "why": "different word",
+   "to": null
+  },
+  "5235": {
+   "word": "ἐριθηλής",
+   "was": 5642,
+   "was_word": "θηλέω",
+   "why": "wrong starting word",
+   "to": 5596,
+   "to_word": "θάλλω"
+  },
+  "5279": {
+   "word": "λαγών",
+   "was": 12983,
+   "was_word": "λαγαρός",
+   "why": "wrong starting word",
+   "to": null
+  },
+  "5322": {
+   "word": "ἀκλεής",
+   "was": 2729,
+   "was_word": "εὐκλεής",
+   "why": "sister word",
+   "to": 3105,
+   "to_word": "κλέος"
+  },
+  "5375": {
+   "word": "παναίολος",
+   "was": 595,
+   "was_word": "Αἴολος",
+   "why": "wrong starting word",
+   "to": 18116,
+   "to_word": "αἰόλος"
+  },
+  "5522": {
+   "word": "ἱστοδόκη",
+   "was": 11,
+   "was_word": "δοκέω",
+   "why": "wrong starting word",
+   "to": 1212,
+   "to_word": "δέχομαι"
+  },
+  "5528": {
+   "word": "ἀκηράσιος",
+   "was": 9629,
+   "was_word": "κεράννυμι",
+   "why": "disputed",
+   "to": 9629
+  },
+  "5571": {
+   "word": "προαλής",
+   "was": 565,
+   "was_word": "ἁλής",
+   "why": "different word",
+   "to": 4953,
+   "to_word": "ἅλλομαι"
+  },
+  "5640": {
+   "word": "καταστεφής",
+   "was": 18372,
+   "was_word": "ἐπιστεφής",
+   "why": "sister word",
+   "to": 6535,
+   "to_word": "στέφω"
+  },
+  "5653": {
+   "word": "θέσκελος",
+   "was": 2339,
+   "was_word": "κελεύω",
+   "why": "disputed",
+   "to": 2339
+  },
+  "5678": {
+   "word": "ἀμάρυγμα",
+   "was": 4749,
+   "was_word": "ἀμαρυγή",
+   "why": "sister word",
+   "to": null,
+   "better": "ἀμαρύσσω"
+  },
+  "5870": {
+   "word": "ἄργυφος",
+   "was": 2691,
+   "was_word": "ὕφος",
+   "why": "different word",
+   "to": 7916,
+   "to_word": "ἀργός"
+  },
+  "5887": {
+   "word": "ἀέναος",
+   "was": 1469,
+   "was_word": "ναός",
+   "why": "different word",
+   "to": 5646,
+   "to_word": "νάω"
+  },
+  "5928": {
+   "word": "ἄθυρος",
+   "was": 12331,
+   "was_word": "θυραῖος",
+   "why": "wrong starting word",
+   "to": 836,
+   "to_word": "θύρα"
+  },
+  "5953": {
+   "word": "στράπτω",
+   "was": null,
+   "to": 6101,
+   "to_word": "ἀστράπτω",
+   "why": "backwards, turned around"
+  },
+  "6101": {
+   "word": "ἀστράπτω",
+   "was": 5953,
+   "was_word": "στράπτω",
+   "why": "backwards",
+   "to": null
+  },
+  "6199": {
+   "word": "πολύσκιος",
+   "was": 36320,
+   "was_word": "Σκίος",
+   "why": "different word",
+   "to": 10688,
+   "to_word": "σκιά"
+  },
+  "6219": {
+   "word": "περίπυστος",
+   "was": 20209,
+   "was_word": "ἄπυστος",
+   "why": "sister word",
+   "to": 6317,
+   "to_word": "πυνθάνομαι"
+  },
+  "6253": {
+   "word": "εὐδικία",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "6293": {
+   "word": "ἀθρέω",
+   "was": 15162,
+   "was_word": "θρέω",
+   "why": "different word",
+   "to": null
+  },
+  "6300": {
+   "word": "αὐθέντης",
+   "was": null,
+   "to": 19733,
+   "to_word": "αὐτοέντης",
+   "why": "backwards, turned around"
+  },
+  "6310": {
+   "word": "ἀστεροπή",
+   "was": 3895,
+   "was_word": "στεροπή",
+   "why": "backwards",
+   "to": null
+  },
+  "6433": {
+   "word": "ἀρωγός",
+   "was": 4366,
+   "was_word": "ἀρωγή",
+   "why": "wrong starting word",
+   "to": 5230,
+   "to_word": "ἀρήγω"
+  },
+  "6509": {
+   "word": "κατευκηλέω",
+   "was": 18155,
+   "was_word": "κηλέω",
+   "why": "different word",
+   "to": 3968,
+   "to_word": "εὔκηλος"
+  },
+  "6514": {
+   "word": "αἰνοπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "6531": {
+   "word": "πῖαρ",
+   "was": 15548,
+   "was_word": "πίων",
+   "why": "wrong starting word",
+   "to": null
+  },
+  "6586": {
+   "word": "ἀπτήν",
+   "was": 2575,
+   "was_word": "πτηνός",
+   "why": "wrong starting word",
+   "to": 4987,
+   "to_word": "πέτομαι"
+  },
+  "6600": {
+   "word": "ἐρημόνομος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "6677": {
+   "word": "εὐρυβίας",
+   "was": 3344,
+   "was_word": "Βίας",
+   "why": "wrong starting word",
+   "to": 618,
+   "to_word": "βία"
+  },
+  "6780": {
+   "word": "ἀστασίαστος",
+   "was": 31427,
+   "was_word": "στασιαστικός",
+   "why": "wrong starting word",
+   "to": 2355,
+   "to_word": "στασιάζω"
+  },
+  "6805": {
+   "word": "ἐπιμελής",
+   "was": 11925,
+   "was_word": "ἐπιμελής",
+   "why": "same word twice",
+   "to": null
+  },
+  "6930": {
+   "word": "ἄτολμος",
+   "was": 34299,
+   "was_word": "Τόλμος",
+   "to": 7444,
+   "to_word": "τόλμα",
+   "why": "look-alike found while fixing names"
+  },
+  "6978": {
+   "word": "εὔνοια",
+   "was": 19614,
+   "was_word": "εὐνοέω",
+   "why": "sister word",
+   "to": 8018,
+   "to_word": "εὔνοος"
+  },
+  "7022": {
+   "word": "κηρύσσω",
+   "was": null,
+   "to": 4072,
+   "to_word": "κῆρυξ",
+   "why": "backwards, turned around"
+  },
+  "7071": {
+   "word": "ἀτυχέω",
+   "was": 20216,
+   "was_word": "τύχος",
+   "why": "different word",
+   "to": 17626,
+   "to_word": "ἀτυχής"
+  },
+  "7083": {
+   "word": "ἀδικέω",
+   "was": null,
+   "to": 2591,
+   "to_word": "ἄδικος",
+   "why": "backwards, turned around"
+  },
+  "7084": {
+   "word": "ἀείμνηστος",
+   "was": 5095,
+   "was_word": "μνηστεύω",
+   "why": "wrong starting word",
+   "to": 3106,
+   "to_word": "μιμνήσκω"
+  },
+  "7241": {
+   "word": "ἐπιπάρειμι2",
+   "was": 12,
+   "was_word": "εἰμί",
+   "why": "different word",
+   "to": 1189,
+   "to_word": "εἶμι"
+  },
+  "7284": {
+   "word": "ἀμαθία",
+   "was": 40,
+   "was_word": "μάθησις",
+   "why": "wrong starting word",
+   "to": 7416,
+   "to_word": "ἀμαθής"
+  },
+  "7289": {
+   "word": "τίς",
+   "was": 65,
+   "was_word": "τις",
+   "why": "same word twice",
+   "to": null
+  },
+  "7350": {
+   "word": "τολμηρός",
+   "was": 34299,
+   "was_word": "Τόλμος",
+   "to": 7444,
+   "to_word": "τόλμα",
+   "why": "look-alike found while fixing names"
+  },
+  "7384": {
+   "word": "ἀπειρία",
+   "was": 2041,
+   "was_word": "πειράω",
+   "why": "wrong starting word",
+   "to": 2953,
+   "to_word": "ἄπειρος"
+  },
+  "7416": {
+   "word": "ἀμαθής",
+   "was": 15603,
+   "was_word": "μαθητός",
+   "why": "wrong starting word",
+   "to": 2913,
+   "to_word": "μανθάνω"
+  },
+  "7509": {
+   "word": "ἀνάλωμα",
+   "was": 6889,
+   "was_word": "ἅλωσις",
+   "why": "wrong starting word",
+   "to": 3093,
+   "to_word": "ἀναλίσκω"
+  },
+  "7621": {
+   "word": "ἀνασχετός",
+   "was": 4699,
+   "was_word": "ἄσχετος",
+   "why": "sister word",
+   "to": 1818,
+   "to_word": "ἀνέχω"
+  },
+  "7658": {
+   "word": "ἀμέλεια",
+   "was": 2880,
+   "was_word": "ἐπιμέλεια",
+   "why": "sister word",
+   "to": 8559,
+   "to_word": "ἀμελής"
+  },
+  "8026": {
+   "word": "ἀφάνεια",
+   "was": 231,
+   "was_word": "ἐπιφάνεια",
+   "why": "sister word",
+   "to": 504,
+   "to_word": "ἀφανής"
+  },
+  "8028": {
+   "word": "ἀζήμιος",
+   "was": 2004,
+   "was_word": "ζημιόω",
+   "why": "wrong starting word",
+   "to": 2955,
+   "to_word": "ζημία"
+  },
+  "8039": {
+   "word": "αὐχέω",
+   "was": 30661,
+   "was_word": "αὔχη",
+   "why": "backwards",
+   "to": null
+  },
+  "8102": {
+   "word": "φάρυγξ",
+   "was": 1652,
+   "was_word": "φάρος",
+   "why": "different word",
+   "to": null
+  },
+  "8103": {
+   "word": "δυσώδης",
+   "was": 1098,
+   "was_word": "εὐώδης",
+   "why": "wrong starting word",
+   "to": 4583,
+   "to_word": "ὄζω"
+  },
+  "8160": {
+   "word": "εὐπραγέω",
+   "was": 30,
+   "was_word": "πρᾶγμα",
+   "why": "wrong starting word",
+   "to": 1453,
+   "to_word": "πράσσω"
+  },
+  "8162": {
+   "word": "εὐτυχέω",
+   "was": 20216,
+   "was_word": "τύχος",
+   "why": "different word",
+   "to": 2749,
+   "to_word": "εὐτυχής"
+  },
+  "8367": {
+   "word": "ἀντίπρῳρος",
+   "was": 37214,
+   "was_word": "Πρῶρος",
+   "to": 3712,
+   "to_word": "πρῷρα",
+   "why": "look-alike found while fixing names"
+  },
+  "8408": {
+   "word": "εὐδαιμονία",
+   "was": 13103,
+   "was_word": "δαιμονάω",
+   "why": "wrong starting word",
+   "to": 1168,
+   "to_word": "εὐδαίμων"
+  },
+  "8475": {
+   "word": "ναύσταθμον",
+   "was": 1370,
+   "was_word": "ἀνάστασις",
+   "why": "sister word",
+   "to": 2138,
+   "to_word": "σταθμός"
+  },
+  "8487": {
+   "word": "προαφίσταμαι",
+   "was": 8401,
+   "was_word": "ἱστάω",
+   "why": "wrong starting word",
+   "to": 26,
+   "to_word": "ἀφίστημι"
+  },
+  "8559": {
+   "word": "ἀμελής",
+   "was": 11925,
+   "was_word": "ἐπιμελής",
+   "why": "sister word",
+   "to": 3675,
+   "to_word": "μέλω"
+  },
+  "8615": {
+   "word": "ἀνθυποπτεύω",
+   "was": 27066,
+   "was_word": "ὀπτεύω",
+   "why": "wrong starting word",
+   "to": 8175,
+   "to_word": "ὑποπτεύω"
+  },
+  "8628": {
+   "word": "εὐήθεια",
+   "was": 1897,
+   "was_word": "συνήθεια",
+   "why": "sister word",
+   "to": 11694,
+   "to_word": "εὐήθης"
+  },
+  "8669": {
+   "word": "ἀτιμώρητος",
+   "was": 13793,
+   "was_word": "τιμωρητικός",
+   "why": "wrong starting word",
+   "to": 1595,
+   "to_word": "τιμωρέω"
+  },
+  "8714": {
+   "word": "τολμηρός",
+   "was": 34299,
+   "was_word": "Τόλμος",
+   "to": 7444,
+   "to_word": "τόλμα",
+   "why": "look-alike found while fixing names"
+  },
+  "8740": {
+   "word": "ἀλόγιστος",
+   "was": 1279,
+   "was_word": "λογιστικός",
+   "why": "wrong starting word",
+   "to": 8751,
+   "to_word": "λογίζομαι"
+  },
+  "8798": {
+   "word": "Ἱππόνικος",
+   "was": 23757,
+   "was_word": "νῖκος",
+   "why": "wrong starting word",
+   "to": 1481,
+   "to_word": "νίκη"
+  },
+  "8838": {
+   "word": "νεόκτιστος",
+   "was": 12906,
+   "was_word": "κτίστης",
+   "why": "wrong starting word",
+   "to": 6841,
+   "to_word": "κτίζω"
+  },
+  "8860": {
+   "word": "πεντετηρίς",
+   "was": 20566,
+   "was_word": "πενταέτηρος",
+   "why": "sister word",
+   "to": 932,
+   "to_word": "ἔτος"
+  },
+  "8868": {
+   "word": "ταλαπείριος",
+   "was": 2041,
+   "was_word": "πειράω",
+   "why": "wrong starting word",
+   "to": 5321,
+   "to_word": "πεῖρα"
+  },
+  "8883": {
+   "word": "ἀναμίξ",
+   "was": 6115,
+   "was_word": "μίγδα",
+   "why": "wrong starting word",
+   "to": 15451,
+   "to_word": "μίγνυμι"
+  },
+  "8976": {
+   "word": "ἀήθης",
+   "was": 2463,
+   "was_word": "συνήθης",
+   "why": "sister word",
+   "to": 901,
+   "to_word": "ἦθος"
+  },
+  "8989": {
+   "word": "περιορμέω",
+   "was": 1683,
+   "was_word": "ὁρμάω",
+   "why": "different word",
+   "to": null,
+   "better": "ὁρμέω"
+  },
+  "9040": {
+   "word": "ἀπέραντος",
+   "was": 32341,
+   "was_word": "περαντικός",
+   "why": "wrong starting word",
+   "to": 1164,
+   "to_word": "περαίνω"
+  },
+  "9068": {
+   "word": "μαστιγοφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "9425": {
+   "word": "Λίχας",
+   "was": 31047,
+   "was_word": "λιχανός",
+   "why": "wrong starting word",
+   "to": 17153,
+   "to_word": "λείχω"
+  },
+  "9469": {
+   "word": "δυστυχέω",
+   "was": 20216,
+   "was_word": "τύχος",
+   "why": "different word",
+   "to": 10132,
+   "to_word": "δυστυχής"
+  },
+  "9568": {
+   "word": "ἀνέλεγκτος",
+   "was": 13080,
+   "was_word": "ἐλεγκτικός",
+   "why": "wrong starting word",
+   "to": 7717,
+   "to_word": "ἐλέγχω"
+  },
+  "9582": {
+   "word": "εὐμένεια",
+   "was": 12832,
+   "was_word": "δυσμένεια",
+   "why": "sister word",
+   "to": 8237,
+   "to_word": "εὐμενής"
+  },
+  "9679": {
+   "word": "μισθοφορά",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "9824": {
+   "word": "ἀπροφάσιστος",
+   "was": 7190,
+   "was_word": "ἀπροφάσιστος",
+   "why": "same word twice",
+   "to": null
+  },
+  "9949": {
+   "word": "μυριοφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "10132": {
+   "word": "δυστυχής",
+   "was": 2749,
+   "was_word": "εὐτυχής",
+   "why": "sister word",
+   "to": 673,
+   "to_word": "τύχη"
+  },
+  "10316": {
+   "word": "δίγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "10398": {
+   "word": "τρισώματος",
+   "was": 1057,
+   "was_word": "σωματικός",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "σῶμα"
+  },
+  "10412": {
+   "word": "δυσπραξία",
+   "was": 7087,
+   "was_word": "εὐπραξία",
+   "why": "sister word",
+   "to": 974,
+   "to_word": "πρᾶξις"
+  },
+  "10438": {
+   "word": "ἀμαυρός",
+   "was": 27607,
+   "was_word": "μαυρόω",
+   "why": "backwards",
+   "to": null
+  },
+  "10439": {
+   "word": "κακοτυχής",
+   "was": 20216,
+   "was_word": "τύχος",
+   "why": "different word",
+   "to": 673,
+   "to_word": "τύχη"
+  },
+  "10442": {
+   "word": "συνάορος",
+   "was": 21488,
+   "was_word": "ἄορ",
+   "why": "sister word",
+   "to": 20857,
+   "to_word": "ἀείρω"
+  },
+  "10513": {
+   "word": "μηλοφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "10523": {
+   "word": "μυριόκρανος",
+   "was": 13062,
+   "was_word": "κράνος",
+   "why": "wrong starting word",
+   "to": 13189,
+   "to_word": "κρανίον"
+  },
+  "10573": {
+   "word": "δώρημα",
+   "was": 9157,
+   "was_word": "Δῶρος",
+   "to": 142,
+   "to_word": "δῶρον",
+   "why": "look-alike found while fixing names"
+  },
+  "10584": {
+   "word": "δυσγένεια",
+   "was": 10484,
+   "was_word": "εὐγένεια",
+   "why": "sister word",
+   "to": 26569,
+   "to_word": "δυσγενής"
+  },
+  "10604": {
+   "word": "ξιφηφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "10652": {
+   "word": "ἑκατογκέφαλος",
+   "was": 13856,
+   "was_word": "Κέφαλος",
+   "to": 1336,
+   "to_word": "κεφαλή",
+   "why": "look-alike found while fixing names"
+  },
+  "10677": {
+   "word": "τύκος",
+   "was": 1128,
+   "was_word": "τεύχω",
+   "why": "disputed",
+   "to": 1128
+  },
+  "10721": {
+   "word": "θρῆνος",
+   "was": 34520,
+   "was_word": "θρέομαι",
+   "why": "disputed",
+   "to": 34520
+  },
+  "10728": {
+   "word": "ὁμόσπορος",
+   "was": 10617,
+   "was_word": "σπαρτός",
+   "why": "wrong starting word",
+   "to": 5721,
+   "to_word": "σπόρος"
+  },
+  "10778": {
+   "word": "τρίκρανος",
+   "was": 13062,
+   "was_word": "κράνος",
+   "why": "wrong starting word",
+   "to": 13189,
+   "to_word": "κρανίον"
+  },
+  "10877": {
+   "word": "τραγόκτονος",
+   "was": 10632,
+   "was_word": "παιδοκτόνος",
+   "why": "sister word",
+   "to": 6282,
+   "to_word": "κτείνω"
+  },
+  "10899": {
+   "word": "ὄχος",
+   "was": 25505,
+   "was_word": "ἔχω",
+   "why": "different word",
+   "to": null,
+   "better": "ϝέχω"
+  },
+  "10961": {
+   "word": "ἑκατόστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "10986": {
+   "word": "ἀγύμναστος",
+   "was": 13624,
+   "was_word": "γυμναστικός",
+   "why": "wrong starting word",
+   "to": 6825,
+   "to_word": "γυμνάζω"
+  },
+  "11083": {
+   "word": "ἑπτάστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "11159": {
+   "word": "λογχοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "11178": {
+   "word": "οἰμώζω",
+   "was": 35160,
+   "was_word": "ὤζω",
+   "why": "different word",
+   "to": 10719,
+   "to_word": "οἴμοι"
+  },
+  "11260": {
+   "word": "ὑπερφυής",
+   "was": 12580,
+   "was_word": "εὐφυής",
+   "why": "sister word",
+   "to": null,
+   "better": "ὑπερφύω"
+  },
+  "11281": {
+   "word": "ἀκόλαστος",
+   "was": 42994,
+   "was_word": "κολαστικός",
+   "why": "wrong starting word",
+   "to": 7140,
+   "to_word": "κολάζω"
+  },
+  "11337": {
+   "word": "ὑπερήφανος",
+   "was": 12442,
+   "was_word": "ὑπερηφανία",
+   "why": "backwards",
+   "to": null
+  },
+  "11424": {
+   "word": "θηλυφανής",
+   "was": 504,
+   "was_word": "ἀφανής",
+   "why": "sister word",
+   "to": 564,
+   "to_word": "φαίνω"
+  },
+  "11618": {
+   "word": "συμπάρειμι",
+   "was": 1189,
+   "was_word": "εἶμι",
+   "why": "different word",
+   "to": 12,
+   "to_word": "εἰμί"
+  },
+  "11694": {
+   "word": "εὐήθης",
+   "was": 2463,
+   "was_word": "συνήθης",
+   "why": "sister word",
+   "to": 901,
+   "to_word": "ἦθος"
+  },
+  "11761": {
+   "word": "ἄπειρος",
+   "was": 3284,
+   "was_word": "πεῖραρ",
+   "why": "different word",
+   "to": 5321,
+   "to_word": "πεῖρα"
+  },
+  "11821": {
+   "word": "παιδοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "11883": {
+   "word": "θεοτίμητος",
+   "was": 12910,
+   "was_word": "τιμητεύω",
+   "why": "wrong starting word",
+   "to": 1043,
+   "to_word": "τιμάω"
+  },
+  "11895": {
+   "word": "εὐεξία",
+   "was": 31603,
+   "was_word": "εὐέκτης",
+   "why": "sister word",
+   "to": 12012,
+   "to_word": "ἕξις"
+  },
+  "11927": {
+   "word": "ἀφυής",
+   "was": 12580,
+   "was_word": "εὐφυής",
+   "why": "sister word",
+   "to": 4744,
+   "to_word": "φυή"
+  },
+  "11973": {
+   "word": "ἀπειθέω",
+   "was": 33129,
+   "was_word": "πειθός",
+   "why": "wrong starting word",
+   "to": 16684,
+   "to_word": "ἀπειθής"
+  },
+  "12029": {
+   "word": "παιδονόμος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "12050": {
+   "word": "ἔφηβος",
+   "was": 4321,
+   "was_word": "ἡβάω",
+   "why": "wrong starting word",
+   "to": 8088,
+   "to_word": "ἥβη"
+  },
+  "12188": {
+   "word": "ἀργέω",
+   "was": 1874,
+   "was_word": "Ἄργος",
+   "why": "different word",
+   "to": 7916,
+   "to_word": "ἀργός"
+  },
+  "12200": {
+   "word": "ἀμφιθαλής",
+   "was": 30583,
+   "was_word": "θαλέω",
+   "why": "wrong starting word",
+   "to": 5596,
+   "to_word": "θάλλω"
+  },
+  "12250": {
+   "word": "εὐγνωμονέω",
+   "was": 29094,
+   "was_word": "γνωμονικός",
+   "why": "wrong starting word",
+   "to": 11211,
+   "to_word": "εὐγνώμων"
+  },
+  "12338": {
+   "word": "ἀμφίθυρος",
+   "was": 12331,
+   "was_word": "θυραῖος",
+   "why": "wrong starting word",
+   "to": 836,
+   "to_word": "θύρα"
+  },
+  "12442": {
+   "word": "ὑπερηφανία",
+   "was": null,
+   "to": 13173,
+   "to_word": "ὑπερήφανος",
+   "why": "backwards, turned around"
+  },
+  "12445": {
+   "word": "εὔτολμος",
+   "was": 34299,
+   "was_word": "Τόλμος",
+   "to": 7444,
+   "to_word": "τόλμα",
+   "why": "look-alike found while fixing names"
+  },
+  "12514": {
+   "word": "δυσπόριστος",
+   "was": 29031,
+   "was_word": "ποριστικός",
+   "why": "wrong starting word",
+   "to": 7816,
+   "to_word": "πορίζω"
+  },
+  "12526": {
+   "word": "ἀπορροή",
+   "was": 6356,
+   "was_word": "ἐπιρροή",
+   "why": "sister word",
+   "to": 432,
+   "to_word": "ἀπορρέω"
+  },
+  "12574": {
+   "word": "λογοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "12583": {
+   "word": "φιλομαθής",
+   "was": 15603,
+   "was_word": "μαθητός",
+   "why": "wrong starting word",
+   "to": 2913,
+   "to_word": "μανθάνω"
+  },
+  "12590": {
+   "word": "εὐμαρής",
+   "was": 5174,
+   "was_word": "εὐμαρής",
+   "why": "same word twice",
+   "to": null
+  },
+  "12787": {
+   "word": "ἁλιτενής",
+   "was": 13745,
+   "was_word": "ἀτενής",
+   "why": "sister word",
+   "to": 4996,
+   "to_word": "τείνω"
+  },
+  "12813": {
+   "word": "μελοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "12834": {
+   "word": "ἀχάριστος",
+   "was": 29006,
+   "was_word": "ἀχαριστέω",
+   "why": "backwards",
+   "to": null
+  },
+  "12955": {
+   "word": "ἀτυχία",
+   "was": 20216,
+   "was_word": "τύχος",
+   "why": "different word",
+   "to": 17626,
+   "to_word": "ἀτυχής"
+  },
+  "13025": {
+   "word": "δυσνίκητος",
+   "was": 14993,
+   "was_word": "νικητικός",
+   "why": "wrong starting word",
+   "to": 1475,
+   "to_word": "νικάω"
+  },
+  "13064": {
+   "word": "σχινοκέφαλος",
+   "was": 13856,
+   "was_word": "Κέφαλος",
+   "to": 1336,
+   "to_word": "κεφαλή",
+   "why": "look-alike found while fixing names"
+  },
+  "13081": {
+   "word": "ἀμφοτερόγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "13173": {
+   "word": "ὑπερήφανος",
+   "was": 12442,
+   "was_word": "ὑπερηφανία",
+   "why": "backwards",
+   "to": null
+  },
+  "13178": {
+   "word": "ἀειθαλής",
+   "was": 30583,
+   "was_word": "θαλέω",
+   "why": "wrong starting word",
+   "to": 5596,
+   "to_word": "θάλλω"
+  },
+  "13187": {
+   "word": "πολύεδρος",
+   "was": 157,
+   "was_word": "ἑδραῖος",
+   "why": "wrong starting word",
+   "to": 215,
+   "to_word": "ἕδρα"
+  },
+  "13195": {
+   "word": "ἀρχιτεκτονέω",
+   "was": 16941,
+   "was_word": "ἀρχιτεκτονικός",
+   "why": "wrong starting word",
+   "to": 14280,
+   "to_word": "ἀρχιτέκτων"
+  },
+  "13237": {
+   "word": "ἐνδελεχής",
+   "was": 3156,
+   "was_word": "δολιχός",
+   "why": "wrong starting word",
+   "to": null
+  },
+  "13306": {
+   "word": "φαλακρός",
+   "was": 14688,
+   "was_word": "ἄκρος",
+   "why": "disputed",
+   "to": 14688
+  },
+  "13363": {
+   "word": "ἀπραγία",
+   "was": 30,
+   "was_word": "πρᾶγμα",
+   "why": "wrong starting word",
+   "to": 1453,
+   "to_word": "πράσσω"
+  },
+  "13370": {
+   "word": "ἐπίδικος",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "13383": {
+   "word": "περιστεφής",
+   "was": 18372,
+   "was_word": "ἐπιστεφής",
+   "why": "sister word",
+   "to": 6535,
+   "to_word": "στέφω"
+  },
+  "13385": {
+   "word": "δύσορμος",
+   "was": 1683,
+   "was_word": "ὁρμάω",
+   "why": "different word",
+   "to": 4395,
+   "to_word": "ὅρμος"
+  },
+  "13404": {
+   "word": "ἀδιήγητος",
+   "was": 40693,
+   "was_word": "διηγητικός",
+   "why": "sister word",
+   "to": 2387,
+   "to_word": "διηγέομαι"
+  },
+  "13434": {
+   "word": "δυσέλπιστος",
+   "was": 8128,
+   "was_word": "ἀνέλπιστος",
+   "why": "sister word",
+   "to": 2066,
+   "to_word": "ἐλπίζω"
+  },
+  "13491": {
+   "word": "ἐπιστομίζω",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "13511": {
+   "word": "δυσχείρωτος",
+   "was": 28834,
+   "was_word": "εὐχείρωτος",
+   "why": "sister word",
+   "to": 7652,
+   "to_word": "χειρόω"
+  },
+  "13562": {
+   "word": "ἀγνωμονέω",
+   "was": 29094,
+   "was_word": "γνωμονικός",
+   "why": "wrong starting word",
+   "to": 17671,
+   "to_word": "ἀγνώμων"
+  },
+  "13687": {
+   "word": "τριώβολον",
+   "was": 13686,
+   "was_word": "τετρώβολον",
+   "why": "sister word",
+   "to": 9474,
+   "to_word": "ὀβολός"
+  },
+  "13748": {
+   "word": "ἀγορανόμος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "13853": {
+   "word": "ἱπποκόμος",
+   "was": 2793,
+   "was_word": "κομίζω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "κομέω"
+  },
+  "13871": {
+   "word": "διώνυμος",
+   "was": 7177,
+   "was_word": "εὐώνυμος",
+   "why": "sister word",
+   "to": 1112,
+   "to_word": "ὄνομα"
+  },
+  "13888": {
+   "word": "εὐχερής",
+   "was": 2129,
+   "was_word": "δυσχερής",
+   "why": "sister word",
+   "to": 879,
+   "to_word": "χείρ"
+  },
+  "13903": {
+   "word": "Διοσημία",
+   "was": 182,
+   "was_word": "σημεῖον",
+   "why": "wrong starting word",
+   "to": 3176,
+   "to_word": "σῆμα"
+  },
+  "14014": {
+   "word": "εὐχάριστος",
+   "was": 25672,
+   "was_word": "εὐχαριστέω",
+   "why": "backwards",
+   "to": null
+  },
+  "14085": {
+   "word": "στάλιξ",
+   "was": 2035,
+   "was_word": "στέλλω",
+   "why": "disputed",
+   "to": 2035
+  },
+  "14194": {
+   "word": "ἐπιστασία",
+   "was": 2893,
+   "was_word": "προστασία",
+   "why": "sister word",
+   "to": 11465,
+   "to_word": "ἐπιστάτης"
+  },
+  "14199": {
+   "word": "φιλαναγνώστης",
+   "was": 19772,
+   "was_word": "γνωστός",
+   "why": "wrong starting word",
+   "to": 42167,
+   "to_word": "ἀναγνώστης"
+  },
+  "14256": {
+   "word": "ὀψοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "14257": {
+   "word": "ἀρτοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "14259": {
+   "word": "ἀριστάω",
+   "was": 2345,
+   "was_word": "ἀριστεύω",
+   "why": "different word",
+   "to": 8324,
+   "to_word": "ἄριστον"
+  },
+  "14260": {
+   "word": "σιτοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "14264": {
+   "word": "ἀδολεσχία",
+   "was": null,
+   "to": 17908,
+   "to_word": "ἀδολέσχης",
+   "why": "backwards, turned around"
+  },
+  "14311": {
+   "word": "εὐπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "14359": {
+   "word": "εἰσαγγελεύς",
+   "was": 13593,
+   "was_word": "εἰσαγγελία",
+   "why": "sister word",
+   "to": 7609,
+   "to_word": "εἰσαγγέλλω"
+  },
+  "14453": {
+   "word": "δευσοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "14527": {
+   "word": "διθυραμβοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "14534": {
+   "word": "περιπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "14645": {
+   "word": "χαλκοβατής",
+   "was": 14234,
+   "was_word": "βατός",
+   "why": "wrong starting word",
+   "to": 1009,
+   "to_word": "βαίνω"
+  },
+  "14739": {
+   "word": "ἀτάρακτος",
+   "was": 12933,
+   "was_word": "ταρακτικός",
+   "why": "wrong starting word",
+   "to": 2439,
+   "to_word": "ταράσσω"
+  },
+  "14749": {
+   "word": "εὔστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "14759": {
+   "word": "ἰσχάς",
+   "was": 458,
+   "was_word": "ἴσχω",
+   "why": "different word",
+   "to": 12044,
+   "to_word": "ἰσχνός"
+  },
+  "14858": {
+   "word": "ἐποποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "14986": {
+   "word": "ἀπραξία",
+   "was": 7087,
+   "was_word": "εὐπραξία",
+   "why": "sister word",
+   "to": 974,
+   "to_word": "πρᾶξις"
+  },
+  "15055": {
+   "word": "εὐχερής",
+   "was": 2129,
+   "was_word": "δυσχερής",
+   "why": "sister word",
+   "to": 879,
+   "to_word": "χείρ"
+  },
+  "15121": {
+   "word": "ἐξορμενίζω",
+   "was": 21313,
+   "was_word": "Ὄρμενος",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ὄρμενος"
+  },
+  "15128": {
+   "word": "ἀνάκανθος",
+   "was": 9175,
+   "was_word": "Ἄκανθος",
+   "to": 6188,
+   "to_word": "ἄκανθα",
+   "why": "look-alike found while fixing names"
+  },
+  "15235": {
+   "word": "ἐκτενής",
+   "was": 39435,
+   "was_word": "Τένης",
+   "to": 2664,
+   "to_word": "ἐκτείνω",
+   "why": "look-alike found while fixing names"
+  },
+  "15354": {
+   "word": "εὐκατέργαστος",
+   "was": 15033,
+   "was_word": "δυσκατέργαστος",
+   "why": "sister word",
+   "to": 1789,
+   "to_word": "κατεργάζομαι"
+  },
+  "15416": {
+   "word": "ἀκάθαρτος",
+   "was": 30985,
+   "was_word": "καθαρτικός",
+   "why": "wrong starting word",
+   "to": 2503,
+   "to_word": "καθαίρω"
+  },
+  "15571": {
+   "word": "ἐπιθύμημα",
+   "was": 12531,
+   "was_word": "ἐνθύμημα",
+   "why": "sister word",
+   "to": 2190,
+   "to_word": "ἐπιθυμέω"
+  },
+  "15599": {
+   "word": "ὀψιμαθής",
+   "was": 15603,
+   "was_word": "μαθητός",
+   "why": "wrong starting word",
+   "to": 2913,
+   "to_word": "μανθάνω"
+  },
+  "15873": {
+   "word": "συνώνυμος",
+   "was": 7177,
+   "was_word": "εὐώνυμος",
+   "why": "sister word",
+   "to": 1112,
+   "to_word": "ὄνομα"
+  },
+  "15986": {
+   "word": "κρουνός",
+   "was": 7522,
+   "was_word": "Πηγαί",
+   "why": "different word",
+   "to": null
+  },
+  "16003": {
+   "word": "εἰροκόμος",
+   "was": 2793,
+   "was_word": "κομίζω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "κομέω"
+  },
+  "16015": {
+   "word": "πολυήρατος",
+   "was": 5537,
+   "was_word": "ἐπήρατος",
+   "why": "sister word",
+   "to": 5921,
+   "to_word": "ἐρατός"
+  },
+  "16153": {
+   "word": "δορκάς",
+   "was": 5333,
+   "was_word": "δέρκομαι",
+   "why": "disputed",
+   "to": 5333
+  },
+  "16218": {
+   "word": "εὐλόγιστος",
+   "was": 1279,
+   "was_word": "λογιστικός",
+   "why": "wrong starting word",
+   "to": 8751,
+   "to_word": "λογίζομαι"
+  },
+  "16324": {
+   "word": "ἀχρήματος",
+   "was": 7431,
+   "was_word": "χρηματίζω",
+   "why": "wrong starting word",
+   "to": 6,
+   "to_word": "χρῆμα"
+  },
+  "16350": {
+   "word": "εὐδαιμονικός",
+   "was": 13103,
+   "was_word": "δαιμονάω",
+   "why": "wrong starting word",
+   "to": 1168,
+   "to_word": "εὐδαίμων"
+  },
+  "16393": {
+   "word": "εὐόργητος",
+   "was": 26614,
+   "was_word": "ἀόργητος",
+   "why": "sister word",
+   "to": 1624,
+   "to_word": "ὀργή"
+  },
+  "16408": {
+   "word": "ἐναγισμός",
+   "was": 33491,
+   "was_word": "ἐνάγισμα",
+   "why": "sister word",
+   "to": 11243,
+   "to_word": "ἐναγίζω"
+  },
+  "16426": {
+   "word": "ἐπιτυχής",
+   "was": 2749,
+   "was_word": "εὐτυχής",
+   "why": "sister word",
+   "to": 2649,
+   "to_word": "ἐπιτυγχάνω"
+  },
+  "16454": {
+   "word": "ἀδέσποτος",
+   "was": 25578,
+   "was_word": "δεσποτικός",
+   "why": "wrong starting word",
+   "to": 845,
+   "to_word": "δεσπότης"
+  },
+  "16499": {
+   "word": "ἀλφηστής",
+   "was": 22175,
+   "was_word": "ἀλφάνω",
+   "why": "disputed",
+   "to": 22175
+  },
+  "16510": {
+   "word": "ὠκύαλος",
+   "was": 20704,
+   "was_word": "Ἄλος",
+   "why": "different word",
+   "to": 3972,
+   "to_word": "ἅλς"
+  },
+  "16528": {
+   "word": "ἀλαζονικός",
+   "was": 12732,
+   "was_word": "ἀλαζονεία",
+   "why": "wrong starting word",
+   "to": 13160,
+   "to_word": "ἀλαζών"
+  },
+  "16567": {
+   "word": "καταποντόω",
+   "was": 19952,
+   "was_word": "ποντίζω",
+   "why": "wrong starting word",
+   "to": 3146,
+   "to_word": "πόντος"
+  },
+  "16581": {
+   "word": "ἀκόλουθος",
+   "was": 1601,
+   "was_word": "ἀκολουθέω",
+   "why": "backwards",
+   "to": null
+  },
+  "16685": {
+   "word": "ἄστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "16722": {
+   "word": "ἀήθης",
+   "was": 2463,
+   "was_word": "συνήθης",
+   "why": "sister word",
+   "to": 901,
+   "to_word": "ἦθος"
+  },
+  "16988": {
+   "word": "εὔορμος",
+   "was": 1683,
+   "was_word": "ὁρμάω",
+   "why": "different word",
+   "to": 4395,
+   "to_word": "ὅρμος"
+  },
+  "17015": {
+   "word": "νεοθηλής",
+   "was": 5642,
+   "was_word": "θηλέω",
+   "why": "wrong starting word",
+   "to": 5596,
+   "to_word": "θάλλω"
+  },
+  "17054": {
+   "word": "ἀδηφάγος",
+   "was": 17078,
+   "was_word": "ἀδηφαγία",
+   "why": "backwards",
+   "to": null
+  },
+  "17072": {
+   "word": "ὠμόλινος",
+   "was": 9011,
+   "was_word": "λίνος",
+   "why": "different word",
+   "to": 5326,
+   "to_word": "λίνον"
+  },
+  "17078": {
+   "word": "ἀδηφαγία",
+   "was": null,
+   "to": 17054,
+   "to_word": "ἀδηφάγος",
+   "why": "backwards, turned around"
+  },
+  "17178": {
+   "word": "οἰνοφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "17236": {
+   "word": "ἐκπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "17265": {
+   "word": "θρόμβος",
+   "was": 748,
+   "was_word": "τρέφω",
+   "why": "disputed",
+   "to": 748
+  },
+  "17271": {
+   "word": "ἀμφίστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "17287": {
+   "word": "εὐρύστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "17363": {
+   "word": "ῥυτός",
+   "was": 479,
+   "was_word": "ῥέω",
+   "why": "different word",
+   "to": 3694,
+   "to_word": "ἐρύω"
+  },
+  "17368": {
+   "word": "πανάργυρος",
+   "was": 11901,
+   "was_word": "ἀργυρόω",
+   "why": "wrong starting word",
+   "to": 2107,
+   "to_word": "ἄργυρος"
+  },
+  "17379": {
+   "word": "κατάσκιος",
+   "was": 20201,
+   "was_word": "κατασκιάζω",
+   "why": "sister word",
+   "to": 10688,
+   "to_word": "σκιά"
+  },
+  "17458": {
+   "word": "ἀνδριαντοποιός",
+   "was": 13685,
+   "was_word": "Ἄνδρος",
+   "to": 100,
+   "to_word": "ποιέω",
+   "why": "look-alike found while fixing names"
+  },
+  "17515": {
+   "word": "μηχανοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "17531": {
+   "word": "τρικότυλος",
+   "was": 41476,
+   "was_word": "Κότυλος",
+   "why": "wrong starting word",
+   "to": 8973,
+   "to_word": "κοτύλη"
+  },
+  "17574": {
+   "word": "ἀλαζών",
+   "was": 22792,
+   "was_word": "ἄλη",
+   "why": "disputed",
+   "to": 22792
+  },
+  "17588": {
+   "word": "ὑποπόδιον",
+   "was": 29224,
+   "was_word": "ποδιαῖος",
+   "why": "wrong starting word",
+   "to": 1331,
+   "to_word": "πούς"
+  },
+  "17626": {
+   "word": "ἀτυχής",
+   "was": 2749,
+   "was_word": "εὐτυχής",
+   "why": "sister word",
+   "to": 673,
+   "to_word": "τύχη"
+  },
+  "17641": {
+   "word": "ἰσοστάσιος",
+   "was": 2355,
+   "was_word": "στασιάζω",
+   "why": "wrong starting word",
+   "to": 1613,
+   "to_word": "στάσις"
+  },
+  "17643": {
+   "word": "ἐκτενής",
+   "was": 39435,
+   "was_word": "Τένης",
+   "to": 2664,
+   "to_word": "ἐκτείνω",
+   "why": "look-alike found while fixing names"
+  },
+  "17667": {
+   "word": "αὐτόπτης",
+   "was": 14556,
+   "was_word": "ὀπτός",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ὄψομαι"
+  },
+  "17801": {
+   "word": "παρασκευαστικός",
+   "was": 33383,
+   "was_word": "σκευαστός",
+   "why": "wrong starting word",
+   "to": 1445,
+   "to_word": "παρασκευάζω"
+  },
+  "17816": {
+   "word": "πολυμαθία",
+   "was": 40,
+   "was_word": "μάθησις",
+   "why": "wrong starting word",
+   "to": 18119,
+   "to_word": "πολυμαθής"
+  },
+  "17818": {
+   "word": "κακοπινής",
+   "was": 14946,
+   "was_word": "πινάω",
+   "why": "wrong starting word",
+   "to": 4879,
+   "to_word": "πίνος"
+  },
+  "17895": {
+   "word": "αἰσχροποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "17908": {
+   "word": "ἀδολέσχης",
+   "was": 14264,
+   "was_word": "ἀδολεσχία",
+   "why": "backwards",
+   "to": null
+  },
+  "17937": {
+   "word": "ἀγαλματοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "17961": {
+   "word": "σελίς",
+   "was": 3920,
+   "was_word": "σέλμα",
+   "why": "wrong starting word",
+   "to": null
+  },
+  "18113": {
+   "word": "ἀκέφαλος",
+   "was": 13856,
+   "was_word": "Κέφαλος",
+   "to": 1336,
+   "to_word": "κεφαλή",
+   "why": "look-alike found while fixing names"
+  },
+  "18119": {
+   "word": "πολυμαθής",
+   "was": 15603,
+   "was_word": "μαθητός",
+   "why": "wrong starting word",
+   "to": 2913,
+   "to_word": "μανθάνω"
+  },
+  "18234": {
+   "word": "ἀκόλαστος",
+   "was": 42994,
+   "was_word": "κολαστικός",
+   "why": "wrong starting word",
+   "to": 7140,
+   "to_word": "κολάζω"
+  },
+  "18251": {
+   "word": "πρόθυρον",
+   "was": 12331,
+   "was_word": "θυραῖος",
+   "why": "wrong starting word",
+   "to": 836,
+   "to_word": "θύρα"
+  },
+  "18330": {
+   "word": "ἡδυπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "18416": {
+   "word": "Χρόμις",
+   "was": 20923,
+   "was_word": "Χρομίος",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "χρόμος"
+  },
+  "18487": {
+   "word": "συμφανής",
+   "was": 24121,
+   "was_word": "Φάνης",
+   "to": 564,
+   "to_word": "φαίνω",
+   "why": "look-alike found while fixing names"
+  },
+  "18541": {
+   "word": "ὑπόδικος",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "18582": {
+   "word": "ἀνώνυμος",
+   "was": 7177,
+   "was_word": "εὐώνυμος",
+   "why": "sister word",
+   "to": 1112,
+   "to_word": "ὄνομα"
+  },
+  "18596": {
+   "word": "ἀπεχθής",
+   "was": 13817,
+   "was_word": "ἀπεχθής",
+   "why": "same word twice",
+   "to": null
+  },
+  "18605": {
+   "word": "ἀχάριστος",
+   "was": 29006,
+   "was_word": "ἀχαριστέω",
+   "why": "backwards",
+   "to": null
+  },
+  "18637": {
+   "word": "εὐσεβής",
+   "was": 10987,
+   "was_word": "ἀσεβής",
+   "why": "sister word",
+   "to": null
+  },
+  "18813": {
+   "word": "ἐντριβής",
+   "was": 8934,
+   "was_word": "ἀτριβής",
+   "why": "sister word",
+   "to": 2373,
+   "to_word": "τρίβω"
+  },
+  "18829": {
+   "word": "εὐμαθής",
+   "was": 15603,
+   "was_word": "μαθητός",
+   "why": "wrong starting word",
+   "to": 2913,
+   "to_word": "μανθάνω"
+  },
+  "18870": {
+   "word": "ἀτυχής",
+   "was": 2749,
+   "was_word": "εὐτυχής",
+   "why": "sister word",
+   "to": 673,
+   "to_word": "τύχη"
+  },
+  "18919": {
+   "word": "εὐκρινής",
+   "was": 29174,
+   "was_word": "εὐκρινής",
+   "why": "same word twice",
+   "to": null
+  },
+  "18922": {
+   "word": "βούπρῳρος",
+   "was": 16144,
+   "was_word": "πρῳρεύς",
+   "why": "wrong starting word",
+   "to": 3712,
+   "to_word": "πρῷρα"
+  },
+  "18950": {
+   "word": "βουθερής",
+   "was": 704,
+   "was_word": "θερμός",
+   "why": "wrong starting word",
+   "to": 511,
+   "to_word": "θέρος"
+  },
+  "18953": {
+   "word": "ἀλαλαγή",
+   "was": 30242,
+   "was_word": "λαλαγέω",
+   "why": "different word",
+   "to": 10692,
+   "to_word": "ἀλαλάζω"
+  },
+  "18984": {
+   "word": "ἀφρόντιστος",
+   "was": 14889,
+   "was_word": "φροντιστικός",
+   "why": "wrong starting word",
+   "to": 1763,
+   "to_word": "φροντίζω"
+  },
+  "18995": {
+   "word": "ἔμπεδος",
+   "was": 14212,
+   "was_word": "πέδη",
+   "why": "wrong starting word",
+   "to": 3933,
+   "to_word": "πέδον"
+  },
+  "19001": {
+   "word": "τετράορος",
+   "was": 21488,
+   "was_word": "ἄορ",
+   "why": "sister word",
+   "to": 20857,
+   "to_word": "ἀείρω"
+  },
+  "19161": {
+   "word": "ἄναρθρος",
+   "was": 28986,
+   "was_word": "ἀρθρόω",
+   "why": "wrong starting word",
+   "to": 1359,
+   "to_word": "ἄρθρον"
+  },
+  "19177": {
+   "word": "πολύγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "19189": {
+   "word": "καινοπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "19226": {
+   "word": "δικρατής",
+   "was": 14970,
+   "was_word": "Κράτης",
+   "to": 962,
+   "to_word": "κράτος",
+   "why": "look-alike found while fixing names"
+  },
+  "19227": {
+   "word": "μεγαλώνυμος",
+   "was": 7177,
+   "was_word": "εὐώνυμος",
+   "why": "sister word",
+   "to": 1112,
+   "to_word": "ὄνομα"
+  },
+  "19228": {
+   "word": "πολυάρματος",
+   "was": 26323,
+   "was_word": "ἁρμάτειος",
+   "why": "wrong starting word",
+   "to": 1054,
+   "to_word": "ἅρμα"
+  },
+  "19322": {
+   "word": "ὑπέρτερος",
+   "was": 225,
+   "was_word": "πρότερος",
+   "why": "different word",
+   "to": null,
+   "better": "ὑπέρ"
+  },
+  "19351": {
+   "word": "εὐάρματος",
+   "was": 26323,
+   "was_word": "ἁρμάτειος",
+   "why": "wrong starting word",
+   "to": 1054,
+   "to_word": "ἅρμα"
+  },
+  "19358": {
+   "word": "αὐτογέννητος",
+   "was": 15286,
+   "was_word": "γεννητικός",
+   "why": "wrong starting word",
+   "to": 27725,
+   "to_word": "γεννητός"
+  },
+  "19367": {
+   "word": "κασίγνητος",
+   "was": 20299,
+   "was_word": "κάσις",
+   "why": "disputed",
+   "to": 20299
+  },
+  "19412": {
+   "word": "ἀμοιβός",
+   "was": 1461,
+   "was_word": "ἀμοιβή",
+   "why": "wrong starting word",
+   "to": 3357,
+   "to_word": "ἀμείβω"
+  },
+  "19442": {
+   "word": "ὀρθόκρανος",
+   "was": 13062,
+   "was_word": "κράνος",
+   "why": "wrong starting word",
+   "to": 13189,
+   "to_word": "κρανίον"
+  },
+  "19461": {
+   "word": "δυσκάθαρτος",
+   "was": 30985,
+   "was_word": "καθαρτικός",
+   "why": "wrong starting word",
+   "to": 2503,
+   "to_word": "καθαίρω"
+  },
+  "19476": {
+   "word": "ξιφοκτόνος",
+   "was": 10632,
+   "was_word": "παιδοκτόνος",
+   "why": "sister word",
+   "to": 6282,
+   "to_word": "κτείνω"
+  },
+  "19477": {
+   "word": "χαλκόστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "19484": {
+   "word": "δυσλόγιστος",
+   "was": 1279,
+   "was_word": "λογιστικός",
+   "why": "wrong starting word",
+   "to": 8751,
+   "to_word": "λογίζομαι"
+  },
+  "19522": {
+   "word": "βαρυάλγητος",
+   "was": 8603,
+   "was_word": "ἀνάλγητος",
+   "why": "sister word",
+   "to": 2457,
+   "to_word": "ἀλγέω"
+  },
+  "19557": {
+   "word": "εὐκάρδιος",
+   "was": 31371,
+   "was_word": "ἀκάρδιος",
+   "why": "sister word",
+   "to": 1139,
+   "to_word": "καρδία"
+  },
+  "19599": {
+   "word": "οἰοβώτας",
+   "was": 11735,
+   "was_word": "βούτης",
+   "why": "different word",
+   "to": 5211,
+   "to_word": "βόσκω"
+  },
+  "19617": {
+   "word": "χοροποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "19665": {
+   "word": "δυστράπελος",
+   "was": 18834,
+   "was_word": "εὐτραπελία",
+   "why": "sister word",
+   "to": 1892,
+   "to_word": "τρέπω"
+  },
+  "19681": {
+   "word": "κακανδρία",
+   "was": 37181,
+   "was_word": "Ἀνδρεύς",
+   "why": "wrong starting word",
+   "to": 840,
+   "to_word": "ἀνήρ"
+  },
+  "19706": {
+   "word": "ἐπαΐω",
+   "was": null,
+   "to": 3354,
+   "to_word": "ἀΐω",
+   "why": "look-alike found while fixing names"
+  },
+  "19721": {
+   "word": "δυσάλγητος",
+   "was": 8603,
+   "was_word": "ἀνάλγητος",
+   "why": "sister word",
+   "to": 2457,
+   "to_word": "ἀλγέω"
+  },
+  "19733": {
+   "word": "αὐτοέντης",
+   "was": 6300,
+   "was_word": "αὐθέντης",
+   "why": "backwards",
+   "to": null
+  },
+  "19735": {
+   "word": "δυστέκμαρτος",
+   "was": 9109,
+   "was_word": "ἀτέκμαρτος",
+   "why": "sister word",
+   "to": 3332,
+   "to_word": "τεκμαίρομαι"
+  },
+  "19783": {
+   "word": "ἄνορμος",
+   "was": 1683,
+   "was_word": "ὁρμάω",
+   "why": "different word",
+   "to": 4395,
+   "to_word": "ὅρμος"
+  },
+  "19801": {
+   "word": "ἐπίκλημα",
+   "was": 11483,
+   "was_word": "κλῆσις",
+   "why": "wrong starting word",
+   "to": 1700,
+   "to_word": "ἐπικαλέω"
+  },
+  "19815": {
+   "word": "λευκανθής",
+   "was": 36132,
+   "was_word": "Ἄνθης",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ἄνθος"
+  },
+  "19870": {
+   "word": "ἐπιπόδιος",
+   "was": 29224,
+   "was_word": "ποδιαῖος",
+   "why": "wrong starting word",
+   "to": 1331,
+   "to_word": "πούς"
+  },
+  "19886": {
+   "word": "λυκοκτόνος",
+   "was": 10632,
+   "was_word": "παιδοκτόνος",
+   "why": "sister word",
+   "to": 6282,
+   "to_word": "κτείνω"
+  },
+  "19918": {
+   "word": "ὑπεραλγής",
+   "was": 13389,
+   "was_word": "περιαλγής",
+   "why": "sister word",
+   "to": 3563,
+   "to_word": "ἄλγος"
+  },
+  "19993": {
+   "word": "χήλαργος",
+   "was": 1874,
+   "was_word": "Ἄργος",
+   "why": "wrong starting word",
+   "to": 7916,
+   "to_word": "ἀργός"
+  },
+  "19997": {
+   "word": "νεώρης",
+   "was": 3263,
+   "was_word": "ὄρνυμι",
+   "why": "different word",
+   "to": 26658,
+   "to_word": "ὥρα"
+  },
+  "20003": {
+   "word": "δυσκλεής",
+   "was": 2729,
+   "was_word": "εὐκλεής",
+   "why": "sister word",
+   "to": 3105,
+   "to_word": "κλέος"
+  },
+  "20032": {
+   "word": "ἀντίθυρος",
+   "was": 12331,
+   "was_word": "θυραῖος",
+   "why": "wrong starting word",
+   "to": 836,
+   "to_word": "θύρα"
+  },
+  "20066": {
+   "word": "τηλεφανής",
+   "was": 504,
+   "was_word": "ἀφανής",
+   "why": "sister word",
+   "to": 564,
+   "to_word": "φαίνω"
+  },
+  "20139": {
+   "word": "σιτονόμος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "20202": {
+   "word": "κονέω",
+   "was": 6624,
+   "was_word": "κόνις",
+   "why": "disputed",
+   "to": 6624
+  },
+  "20231": {
+   "word": "ἀχείρωτος",
+   "was": 28834,
+   "was_word": "εὐχείρωτος",
+   "why": "sister word",
+   "to": 7652,
+   "to_word": "χειρόω"
+  },
+  "20232": {
+   "word": "αὐτόποιος",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "20250": {
+   "word": "δίστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "20263": {
+   "word": "ῥιμφάρματος",
+   "was": 26323,
+   "was_word": "ἁρμάτειος",
+   "why": "wrong starting word",
+   "to": 1054,
+   "to_word": "ἅρμα"
+  },
+  "20315": {
+   "word": "δυσπινής",
+   "was": 14946,
+   "was_word": "πινάω",
+   "why": "wrong starting word",
+   "to": 4879,
+   "to_word": "πίνος"
+  },
+  "20319": {
+   "word": "δυσπόνητος",
+   "was": 20005,
+   "was_word": "ἀπόνητος",
+   "why": "sister word",
+   "to": 4158,
+   "to_word": "πονέω"
+  },
+  "20324": {
+   "word": "ἐπίσκιος",
+   "was": 19115,
+   "was_word": "ἐπισκιάζω",
+   "why": "sister word",
+   "to": 10688,
+   "to_word": "σκιά"
+  },
+  "20360": {
+   "word": "εὐπετής",
+   "was": 14452,
+   "was_word": "προπετής",
+   "why": "sister word",
+   "to": 742,
+   "to_word": "πίπτω"
+  },
+  "20517": {
+   "word": "ἐγχέσπαλος",
+   "was": 18323,
+   "was_word": "παλμός",
+   "why": "wrong starting word",
+   "to": 3424,
+   "to_word": "πάλλω"
+  },
+  "20545": {
+   "word": "πτολίπορθος",
+   "was": 7347,
+   "was_word": "πορθέω",
+   "why": "wrong starting word",
+   "to": 4247,
+   "to_word": "πέρθω"
+  },
+  "20586": {
+   "word": "πολύκνημος",
+   "was": 947,
+   "was_word": "κνημίς",
+   "why": "wrong starting word",
+   "to": 4939,
+   "to_word": "κνημός"
+  },
+  "20751": {
+   "word": "ἀργυροδίνης",
+   "was": 3505,
+   "was_word": "δινεύω",
+   "why": "wrong starting word",
+   "to": 4079,
+   "to_word": "δίνη"
+  },
+  "20769": {
+   "word": "κορυθαίολος",
+   "was": 595,
+   "was_word": "Αἴολος",
+   "why": "wrong starting word",
+   "to": 18116,
+   "to_word": "αἰόλος"
+  },
+  "20802": {
+   "word": "κεραΐζω",
+   "was": 5288,
+   "was_word": "κείρω",
+   "why": "disputed",
+   "to": 5288
+  },
+  "20873": {
+   "word": "ἐπιδινέω",
+   "was": 3505,
+   "was_word": "δινεύω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "δινέω"
+  },
+  "20917": {
+   "word": "ἰόμωροι",
+   "was": 9110,
+   "was_word": "μωρία",
+   "why": "different word",
+   "to": null
+  },
+  "21002": {
+   "word": "σακέσπαλος",
+   "was": 18323,
+   "was_word": "παλμός",
+   "why": "wrong starting word",
+   "to": 3424,
+   "to_word": "πάλλω"
+  },
+  "21119": {
+   "word": "κεντρηνεκής",
+   "was": 4083,
+   "was_word": "διηνεκής",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ἐνεγκεῖν"
+  },
+  "21223": {
+   "word": "ἀκαχίζω",
+   "was": 4864,
+   "was_word": "ἀχεύω",
+   "why": "wrong starting word",
+   "to": 3569,
+   "to_word": "ἄχος"
+  },
+  "21253": {
+   "word": "παρήορος",
+   "was": 21488,
+   "was_word": "ἄορ",
+   "why": "sister word",
+   "to": 20857,
+   "to_word": "ἀείρω"
+  },
+  "21292": {
+   "word": "τανηλεγής",
+   "was": 3386,
+   "was_word": "ἀλέγω",
+   "why": "disputed",
+   "to": 3386
+  },
+  "21304": {
+   "word": "Πόδαργος",
+   "was": 1874,
+   "was_word": "Ἄργος",
+   "why": "wrong starting word",
+   "to": 7916,
+   "to_word": "ἀργός"
+  },
+  "21357": {
+   "word": "μελάνυδρος",
+   "was": 12521,
+   "was_word": "ὑδρία",
+   "why": "wrong starting word",
+   "to": 322,
+   "to_word": "ὕδωρ"
+  },
+  "21469": {
+   "word": "δουρηνεκής",
+   "was": 4083,
+   "was_word": "διηνεκής",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ἐνεγκεῖν"
+  },
+  "21490": {
+   "word": "ἀσήμαντος",
+   "was": 32345,
+   "was_word": "σημαντικός",
+   "why": "wrong starting word",
+   "to": 1599,
+   "to_word": "σημαίνω"
+  },
+  "21562": {
+   "word": "ἀφυσγετός",
+   "was": 6093,
+   "was_word": "ἀφύσσω",
+   "why": "disputed",
+   "to": 6093
+  },
+  "21578": {
+   "word": "πολυκαγκής",
+   "was": 3792,
+   "was_word": "καίω",
+   "why": "different word",
+   "to": null,
+   "better": "κάγκανος"
+  },
+  "21631": {
+   "word": "ὁμοκλητήρ",
+   "was": 14855,
+   "was_word": "κλητήρ",
+   "why": "wrong starting word",
+   "to": 3878,
+   "to_word": "ὁμοκλάω"
+  },
+  "21637": {
+   "word": "ἀπείρητος",
+   "was": 21261,
+   "was_word": "πειρητίζω",
+   "why": "wrong starting word",
+   "to": 2041,
+   "to_word": "πειράω"
+  },
+  "21671": {
+   "word": "Μηδεσικάστη",
+   "was": 3391,
+   "was_word": "Κάστωρ",
+   "why": "wrong starting word",
+   "to": 3322,
+   "to_word": "καίνυμαι"
+  },
+  "21690": {
+   "word": "αὐτοσταδίη",
+   "was": 393,
+   "was_word": "στάδιον",
+   "why": "wrong starting word",
+   "to": 1739,
+   "to_word": "ἵστημι"
+  },
+  "21746": {
+   "word": "βουγάϊος",
+   "was": 33925,
+   "was_word": "γάϊος",
+   "why": "different word",
+   "to": 20466,
+   "to_word": "γαίω"
+  },
+  "21766": {
+   "word": "μορόεις",
+   "was": 3381,
+   "was_word": "μόρος",
+   "why": "disputed",
+   "to": 3381
+  },
+  "21842": {
+   "word": "ἰοδόκος",
+   "was": 11,
+   "was_word": "δοκέω",
+   "why": "wrong starting word",
+   "to": 1212,
+   "to_word": "δέχομαι"
+  },
+  "21868": {
+   "word": "κυανόπρῳρος",
+   "was": 16144,
+   "was_word": "πρῳρεύς",
+   "why": "wrong starting word",
+   "to": 3712,
+   "to_word": "πρῷρα"
+  },
+  "22000": {
+   "word": "Κυμοδόκη",
+   "was": 11,
+   "was_word": "δοκέω",
+   "why": "wrong starting word",
+   "to": 1212,
+   "to_word": "δέχομαι"
+  },
+  "22051": {
+   "word": "Κυλλοποδίων",
+   "was": 29224,
+   "was_word": "ποδιαῖος",
+   "why": "wrong starting word",
+   "to": 1331,
+   "to_word": "πούς"
+  },
+  "22093": {
+   "word": "ἀρείφατος",
+   "was": 2277,
+   "was_word": "φόνος",
+   "why": "wrong starting word",
+   "to": 3250,
+   "to_word": "θείνω"
+  },
+  "22136": {
+   "word": "δυσηλεγής",
+   "was": 3563,
+   "was_word": "ἄλγος",
+   "why": "disputed",
+   "to": 3563
+  },
+  "22189": {
+   "word": "μεσοπαγής",
+   "was": 295,
+   "was_word": "πηγή",
+   "why": "different word",
+   "to": 453,
+   "to_word": "πήγνυμι"
+  },
+  "22200": {
+   "word": "νεοαρδής",
+   "was": 35641,
+   "was_word": "ἀρδεία",
+   "why": "wrong starting word",
+   "to": 4045,
+   "to_word": "ἄρδω"
+  },
+  "22205": {
+   "word": "φλύω",
+   "was": 16259,
+   "was_word": "φλέω",
+   "why": "wrong starting word",
+   "to": null
+  },
+  "22547": {
+   "word": "ἀκλεής",
+   "was": 2729,
+   "was_word": "εὐκλεής",
+   "why": "sister word",
+   "to": 3105,
+   "to_word": "κλέος"
+  },
+  "22566": {
+   "word": "τανύγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "22597": {
+   "word": "ἀελπής",
+   "was": 2066,
+   "was_word": "ἐλπίζω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ἔλπομαι"
+  },
+  "22633": {
+   "word": "πολυάρατος",
+   "was": 15834,
+   "was_word": "Ἄρατος",
+   "why": "wrong starting word",
+   "to": 3410,
+   "to_word": "ἀράομαι"
+  },
+  "22897": {
+   "word": "ὑλακόμωρος",
+   "was": 9110,
+   "was_word": "μωρία",
+   "why": "different word",
+   "to": null,
+   "better": "ὑλακή"
+  },
+  "22955": {
+   "word": "πολυπαίπαλος",
+   "was": 16749,
+   "was_word": "παιπάλημα",
+   "why": "wrong starting word",
+   "to": 26800,
+   "to_word": "παιπάλη"
+  },
+  "23007": {
+   "word": "κακοείμων",
+   "was": 22480,
+   "was_word": "ἀνείμων",
+   "why": "sister word",
+   "to": 5472,
+   "to_word": "εἷμα"
+  },
+  "23109": {
+   "word": "ἔμπαιος",
+   "was": 9066,
+   "was_word": "παίω",
+   "why": "disputed",
+   "to": 9066
+  },
+  "23118": {
+   "word": "ὀρσοθύρη",
+   "was": 12331,
+   "was_word": "θυραῖος",
+   "why": "wrong starting word",
+   "to": 836,
+   "to_word": "θύρα"
+  },
+  "23187": {
+   "word": "ἀγαλλίς",
+   "was": 30841,
+   "was_word": "ἀναγαλλίς",
+   "why": "disputed",
+   "to": 30841
+  },
+  "23250": {
+   "word": "πυληδόκος",
+   "was": 11,
+   "was_word": "δοκέω",
+   "why": "wrong starting word",
+   "to": 1212,
+   "to_word": "δέχομαι"
+  },
+  "23259": {
+   "word": "φιλολήϊος",
+   "was": 20522,
+   "was_word": "λήϊον",
+   "why": "different word",
+   "to": 4126,
+   "to_word": "ληΐς"
+  },
+  "23328": {
+   "word": "ἀποπληξία",
+   "was": 28082,
+   "was_word": "πλήξ",
+   "why": "wrong starting word",
+   "to": 19436,
+   "to_word": "ἀποπλήσσω"
+  },
+  "23343": {
+   "word": "εὐπειθής",
+   "was": 16684,
+   "was_word": "ἀπειθής",
+   "why": "sister word",
+   "to": 2000,
+   "to_word": "πείθω"
+  },
+  "23346": {
+   "word": "ἐχέγγυος",
+   "was": 13522,
+   "was_word": "ἐγγυάω",
+   "why": "wrong starting word",
+   "to": 12326,
+   "to_word": "ἐγγύη"
+  },
+  "23366": {
+   "word": "εὐπειθής",
+   "was": 16684,
+   "was_word": "ἀπειθής",
+   "why": "sister word",
+   "to": 2000,
+   "to_word": "πείθω"
+  },
+  "23419": {
+   "word": "ἀνέργαστος",
+   "was": 29032,
+   "was_word": "ἐργαστικός",
+   "why": "wrong starting word",
+   "to": 464,
+   "to_word": "ἐργάζομαι"
+  },
+  "23447": {
+   "word": "εὐσταθής",
+   "was": 8401,
+   "was_word": "ἱστάω",
+   "why": "wrong starting word",
+   "to": 1739,
+   "to_word": "ἵστημι"
+  },
+  "23455": {
+   "word": "παλινδικία",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "23509": {
+   "word": "εὐχάριστος",
+   "was": 25672,
+   "was_word": "εὐχαριστέω",
+   "why": "backwards",
+   "to": null
+  },
+  "23521": {
+   "word": "βαρυσύμφορος",
+   "was": 7068,
+   "was_word": "σύμφορος",
+   "why": "sister word",
+   "to": 1932,
+   "to_word": "συμφορά"
+  },
+  "23542": {
+   "word": "πολυπλάνητος",
+   "was": 18302,
+   "was_word": "πλανήτης",
+   "why": "wrong starting word",
+   "to": 1961,
+   "to_word": "πλανάω"
+  },
+  "23551": {
+   "word": "ὁμόγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "23602": {
+   "word": "ἐπανάγκης",
+   "was": 1964,
+   "was_word": "ἀναγκάζω",
+   "why": "wrong starting word",
+   "to": 181,
+   "to_word": "ἀνάγκη"
+  },
+  "23866": {
+   "word": "πεντάστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "23924": {
+   "word": "Προμένεια",
+   "was": 12832,
+   "was_word": "δυσμένεια",
+   "why": "sister word",
+   "to": 3944,
+   "to_word": "μένος"
+  },
+  "23948": {
+   "word": "ἔνυδρις",
+   "was": 12521,
+   "was_word": "ὑδρία",
+   "why": "wrong starting word",
+   "to": 322,
+   "to_word": "ὕδωρ"
+  },
+  "23949": {
+   "word": "περιήγησις",
+   "was": 20506,
+   "was_word": "ἡγήτωρ",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "περιηγέομαι"
+  },
+  "23981": {
+   "word": "ὁμότεχνος",
+   "was": 16377,
+   "was_word": "τεχνικός",
+   "why": "wrong starting word",
+   "to": 683,
+   "to_word": "τέχνη"
+  },
+  "24060": {
+   "word": "πολυδάπανος",
+   "was": 7644,
+   "was_word": "δαπανάω",
+   "why": "wrong starting word",
+   "to": 2534,
+   "to_word": "δαπάνη"
+  },
+  "24076": {
+   "word": "τετραπάλαστος",
+   "was": 24288,
+   "was_word": "παλαιστέω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "παλαιστή"
+  },
+  "24078": {
+   "word": "ἀλλόγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "24242": {
+   "word": "δυσπετής",
+   "was": 14452,
+   "was_word": "προπετής",
+   "why": "sister word",
+   "to": 742,
+   "to_word": "πίπτω"
+  },
+  "24282": {
+   "word": "ὁμοτράπεζος",
+   "was": 18315,
+   "was_word": "τραπεζεύς",
+   "why": "sister word",
+   "to": 2573,
+   "to_word": "τράπεζα"
+  },
+  "24310": {
+   "word": "κεφαλαίωμα",
+   "was": 13856,
+   "was_word": "Κέφαλος",
+   "to": 1336,
+   "to_word": "κεφαλή",
+   "why": "look-alike found while fixing names"
+  },
+  "24531": {
+   "word": "καταρτιστήρ",
+   "was": 28328,
+   "was_word": "καταρτισμός",
+   "why": "sister word",
+   "to": 24633,
+   "to_word": "καταρτίζω"
+  },
+  "24558": {
+   "word": "περισφύριον",
+   "was": null,
+   "to": 24559,
+   "to_word": "περισφύριος",
+   "why": "backwards, turned around"
+  },
+  "24559": {
+   "word": "περισφύριος",
+   "was": 24558,
+   "was_word": "περισφύριον",
+   "why": "backwards",
+   "to": null
+  },
+  "24622": {
+   "word": "Ἑλλανοδίκαι",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "24671": {
+   "word": "Λειψύδριον",
+   "was": 12521,
+   "was_word": "ὑδρία",
+   "why": "wrong starting word",
+   "to": 322,
+   "to_word": "ὕδωρ"
+  },
+  "24814": {
+   "word": "Φίλαγρος",
+   "was": 5352,
+   "was_word": "ἄγρα",
+   "why": "different word",
+   "to": 1518,
+   "to_word": "ἀγρός"
+  },
+  "25135": {
+   "word": "δυσμεταχείριστος",
+   "was": 9830,
+   "was_word": "εὐμεταχείριστος",
+   "why": "sister word",
+   "to": 6897,
+   "to_word": "μεταχειρίζω"
+  },
+  "25229": {
+   "word": "δεκάμηνος",
+   "was": 213,
+   "was_word": "μήν",
+   "why": "different word",
+   "to": 213,
+   "to_word": "μήν"
+  },
+  "25232": {
+   "word": "αὐτοκελής",
+   "was": 2339,
+   "was_word": "κελεύω",
+   "why": "wrong starting word",
+   "to": 3637,
+   "to_word": "κέλομαι"
+  },
+  "25242": {
+   "word": "χρυσοχάλινος",
+   "was": 4181,
+   "was_word": "χαλάω",
+   "why": "different word",
+   "to": 13465,
+   "to_word": "χαλινός"
+  },
+  "25331": {
+   "word": "ἀταμίευτος",
+   "was": 32777,
+   "was_word": "εὐταμίευτος",
+   "why": "sister word",
+   "to": 9666,
+   "to_word": "ταμιεύω"
+  },
+  "25333": {
+   "word": "ἀσώματος",
+   "was": 1057,
+   "was_word": "σωματικός",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "σῶμα"
+  },
+  "25470": {
+   "word": "συνώνυμος",
+   "was": 7177,
+   "was_word": "εὐώνυμος",
+   "why": "sister word",
+   "to": 1112,
+   "to_word": "ὄνομα"
+  },
+  "25544": {
+   "word": "αὐτομαθής",
+   "was": 15603,
+   "was_word": "μαθητός",
+   "why": "wrong starting word",
+   "to": 2913,
+   "to_word": "μανθάνω"
+  },
+  "25582": {
+   "word": "περιδινέω",
+   "was": 3505,
+   "was_word": "δινεύω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "δινέω"
+  },
+  "25618": {
+   "word": "εὐμάθεια",
+   "was": 40,
+   "was_word": "μάθησις",
+   "why": "wrong starting word",
+   "to": 18829,
+   "to_word": "εὐμαθής"
+  },
+  "25626": {
+   "word": "παλιγγενεσία",
+   "was": 24356,
+   "was_word": "γενέσιος",
+   "why": "wrong starting word",
+   "to": 568,
+   "to_word": "γένεσις"
+  },
+  "25638": {
+   "word": "ἀφρόντιστος",
+   "was": 14889,
+   "was_word": "φροντιστικός",
+   "why": "wrong starting word",
+   "to": 1763,
+   "to_word": "φροντίζω"
+  },
+  "25653": {
+   "word": "ἀδιόρθωτος",
+   "was": 42914,
+   "was_word": "διορθωτικός",
+   "why": "sister word",
+   "to": 632,
+   "to_word": "διορθόω"
+  },
+  "25658": {
+   "word": "δυσόργητος",
+   "was": 26614,
+   "was_word": "ἀόργητος",
+   "why": "sister word",
+   "to": 1624,
+   "to_word": "ὀργή"
+  },
+  "25672": {
+   "word": "εὐχαριστέω",
+   "was": null,
+   "to": 14014,
+   "to_word": "εὐχάριστος",
+   "why": "backwards, turned around"
+  },
+  "25674": {
+   "word": "ἄζυμος",
+   "was": 27743,
+   "was_word": "ζυμόω",
+   "why": "wrong starting word",
+   "to": 15509,
+   "to_word": "ζύμη"
+  },
+  "25788": {
+   "word": "ἀνεμπόδιστος",
+   "was": 31540,
+   "was_word": "ἐμποδιστικός",
+   "why": "sister word",
+   "to": 16170,
+   "to_word": "ἐμποδίζω"
+  },
+  "25863": {
+   "word": "ὑπανίσταμαι",
+   "was": 8401,
+   "was_word": "ἱστάω",
+   "why": "wrong starting word",
+   "to": 1749,
+   "to_word": "ἀνίστημι"
+  },
+  "25966": {
+   "word": "ἀγενής",
+   "was": 7672,
+   "was_word": "εὐγενής",
+   "why": "sister word",
+   "to": 513,
+   "to_word": "γένος"
+  },
+  "26086": {
+   "word": "εὐθαλής",
+   "was": 30583,
+   "was_word": "θαλέω",
+   "why": "wrong starting word",
+   "to": 5596,
+   "to_word": "θάλλω"
+  },
+  "26094": {
+   "word": "φιλογυμναστής",
+   "was": 13624,
+   "was_word": "γυμναστικός",
+   "why": "wrong starting word",
+   "to": 28998,
+   "to_word": "γυμναστής"
+  },
+  "26106": {
+   "word": "ἀκαμπής",
+   "was": 6118,
+   "was_word": "εὐκαμπής",
+   "why": "sister word",
+   "to": 1349,
+   "to_word": "κάμπτω"
+  },
+  "26210": {
+   "word": "οἰκοδεσπότης",
+   "was": 25578,
+   "was_word": "δεσποτικός",
+   "why": "wrong starting word",
+   "to": 845,
+   "to_word": "δεσπότης"
+  },
+  "26228": {
+   "word": "κιονόκρανον",
+   "was": 13062,
+   "was_word": "κράνος",
+   "why": "wrong starting word",
+   "to": 13189,
+   "to_word": "κρανίον"
+  },
+  "26244": {
+   "word": "ὀλιγανδρία",
+   "was": 37181,
+   "was_word": "Ἀνδρεύς",
+   "why": "wrong starting word",
+   "to": 840,
+   "to_word": "ἀνήρ"
+  },
+  "26267": {
+   "word": "καταπειθής",
+   "was": 16684,
+   "was_word": "ἀπειθής",
+   "why": "sister word",
+   "to": 2000,
+   "to_word": "πείθω"
+  },
+  "26285": {
+   "word": "πολυπαιδία",
+   "was": 37431,
+   "was_word": "παιδία",
+   "why": "wrong starting word",
+   "to": 26331,
+   "to_word": "πολύπαις"
+  },
+  "26348": {
+   "word": "βαρύμηνις",
+   "was": 11332,
+   "was_word": "μήνιμα",
+   "why": "wrong starting word",
+   "to": 4704,
+   "to_word": "μῆνις"
+  },
+  "26398": {
+   "word": "ἀνεμπόδιστος",
+   "was": 31540,
+   "was_word": "ἐμποδιστικός",
+   "why": "sister word",
+   "to": 16170,
+   "to_word": "ἐμποδίζω"
+  },
+  "26401": {
+   "word": "ἀφανέω",
+   "was": 18361,
+   "was_word": "φανός",
+   "why": "wrong starting word",
+   "to": 504,
+   "to_word": "ἀφανής"
+  },
+  "26403": {
+   "word": "παράστημα",
+   "was": 37489,
+   "was_word": "παριστάω",
+   "why": "sister word",
+   "to": 1962,
+   "to_word": "παρίστημι"
+  },
+  "26475": {
+   "word": "φιλοδέσποτος",
+   "was": 25578,
+   "was_word": "δεσποτικός",
+   "why": "wrong starting word",
+   "to": 845,
+   "to_word": "δεσπότης"
+  },
+  "26510": {
+   "word": "παιδεραστής",
+   "was": 12111,
+   "was_word": "ἐραστός",
+   "why": "wrong starting word",
+   "to": 2726,
+   "to_word": "ἐραστής"
+  },
+  "26515": {
+   "word": "ἀστυνόμος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "26524": {
+   "word": "ἀγχιστεύς",
+   "was": 18737,
+   "was_word": "ἀγχιστεία",
+   "why": "backwards",
+   "to": null
+  },
+  "26543": {
+   "word": "ἀγρονόμος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "26566": {
+   "word": "ἀνηλεής",
+   "was": 26234,
+   "was_word": "ἀνηλεής",
+   "why": "same word twice",
+   "to": null
+  },
+  "26569": {
+   "word": "δυσγενής",
+   "was": 7672,
+   "was_word": "εὐγενής",
+   "why": "sister word",
+   "to": 513,
+   "to_word": "γένος"
+  },
+  "26587": {
+   "word": "ἀργυρισμός",
+   "was": 11901,
+   "was_word": "ἀργυρόω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ἀργυρίζομαι"
+  },
+  "26623": {
+   "word": "ἐπανόρθωμα",
+   "was": 30389,
+   "was_word": "ὀρθωτήρ",
+   "why": "wrong starting word",
+   "to": 1931,
+   "to_word": "ἐπανορθόω"
+  },
+  "26630": {
+   "word": "ἀζήμιος",
+   "was": 2004,
+   "was_word": "ζημιόω",
+   "why": "wrong starting word",
+   "to": 2955,
+   "to_word": "ζημία"
+  },
+  "26642": {
+   "word": "ἀντίτεχνος",
+   "was": 16377,
+   "was_word": "τεχνικός",
+   "why": "wrong starting word",
+   "to": 683,
+   "to_word": "τέχνη"
+  },
+  "26724": {
+   "word": "διαφθορεύς",
+   "was": 8129,
+   "was_word": "φθόρος",
+   "why": "wrong starting word",
+   "to": 657,
+   "to_word": "διαφθείρω"
+  },
+  "26804": {
+   "word": "δενδρόκομος",
+   "was": 2793,
+   "was_word": "κομίζω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "κομέω"
+  },
+  "26819": {
+   "word": "ἰατροτέχνης",
+   "was": 16377,
+   "was_word": "τεχνικός",
+   "why": "wrong starting word",
+   "to": 683,
+   "to_word": "τέχνη"
+  },
+  "26865": {
+   "word": "δυσμαθής",
+   "was": 15603,
+   "was_word": "μαθητός",
+   "why": "wrong starting word",
+   "to": 2913,
+   "to_word": "μανθάνω"
+  },
+  "26888": {
+   "word": "εὐσωματέω",
+   "was": 1057,
+   "was_word": "σωματικός",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "σῶμα"
+  },
+  "26963": {
+   "word": "ὀξύστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "26978": {
+   "word": "μαχαιροποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "27003": {
+   "word": "ἀριστίζω",
+   "was": 14259,
+   "was_word": "ἀριστάω",
+   "why": "wrong starting word",
+   "to": 8324,
+   "to_word": "ἄριστον"
+  },
+  "27054": {
+   "word": "ἀλαλή",
+   "was": 3084,
+   "was_word": "λαλέω",
+   "why": "different word",
+   "to": null,
+   "better": "ἀλαλά"
+  },
+  "27080": {
+   "word": "πλινθοφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "27361": {
+   "word": "πανόπτης",
+   "was": 14556,
+   "was_word": "ὀπτός",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ὄψομαι"
+  },
+  "27483": {
+   "word": "μεγήρατος",
+   "was": 37252,
+   "was_word": "Ἔρασος",
+   "to": 18456,
+   "to_word": "ἔραμαι",
+   "why": "look-alike found while fixing names"
+  },
+  "27563": {
+   "word": "γηροκόμος",
+   "was": 2793,
+   "was_word": "κομίζω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "κομέω"
+  },
+  "27604": {
+   "word": "ἰθυδίκης",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "27607": {
+   "word": "μαυρόω",
+   "was": null,
+   "to": 10438,
+   "to_word": "ἀμαυρός",
+   "why": "backwards, turned around"
+  },
+  "27697": {
+   "word": "ἐπιούσιος",
+   "was": 41332,
+   "was_word": "οὐσιάζω",
+   "why": "disputed",
+   "to": 41332
+  },
+  "27705": {
+   "word": "ἐξώτερος",
+   "was": 229,
+   "was_word": "ἀνώτερος",
+   "why": "wrong starting word",
+   "to": 1204,
+   "to_word": "ἔξω"
+  },
+  "27803": {
+   "word": "καταθεματίζω",
+   "was": 27865,
+   "was_word": "ἀναθεματίζω",
+   "why": "sister word",
+   "to": 28573,
+   "to_word": "κατάθεμα"
+  },
+  "27858": {
+   "word": "πιστικός",
+   "was": 3849,
+   "was_word": "πίνω",
+   "why": "disputed",
+   "to": 3849
+  },
+  "27860": {
+   "word": "ἐκπερισσῶς",
+   "was": 27836,
+   "was_word": "ὑπερπερισσῶς",
+   "why": "sister word",
+   "to": 5167,
+   "to_word": "περισσός"
+  },
+  "28069": {
+   "word": "καρδιογνώστης",
+   "was": 19772,
+   "was_word": "γνωστός",
+   "why": "wrong starting word",
+   "to": 28135,
+   "to_word": "γνώστης"
+  },
+  "28097": {
+   "word": "σκηνοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "28123": {
+   "word": "ἀποστασία",
+   "was": 2893,
+   "was_word": "προστασία",
+   "why": "sister word",
+   "to": 26,
+   "to_word": "ἀφίστημι"
+  },
+  "28193": {
+   "word": "ἀδιάλειπτος",
+   "was": 15766,
+   "was_word": "ἀδιάλειπτος",
+   "why": "same word twice",
+   "to": null
+  },
+  "28239": {
+   "word": "ὑπέρακμος",
+   "was": 757,
+   "was_word": "ἀκμάζω",
+   "why": "wrong starting word",
+   "to": 1946,
+   "to_word": "ἀκμή"
+  },
+  "28432": {
+   "word": "ἀκατάγνωστος",
+   "was": 26258,
+   "was_word": "καταγνωστέος",
+   "why": "sister word",
+   "to": 8622,
+   "to_word": "καταγιγνώσκω"
+  },
+  "28433": {
+   "word": "περιούσιος",
+   "was": 41332,
+   "was_word": "οὐσιάζω",
+   "why": "wrong starting word",
+   "to": 2907,
+   "to_word": "περίειμι"
+  },
+  "28480": {
+   "word": "ἀπείραστος",
+   "was": 35519,
+   "was_word": "πειραστικός",
+   "why": "wrong starting word",
+   "to": 3881,
+   "to_word": "πειράζω"
+  },
+  "28497": {
+   "word": "ἀρτιγέννητος",
+   "was": 15286,
+   "was_word": "γεννητικός",
+   "why": "wrong starting word",
+   "to": 27725,
+   "to_word": "γεννητός"
+  },
+  "28637": {
+   "word": "Πολυχάρης",
+   "was": 14062,
+   "was_word": "Χάρης",
+   "why": "wrong starting word",
+   "to": 2985,
+   "to_word": "χαίρω"
+  },
+  "28670": {
+   "word": "πελτοφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "28787": {
+   "word": "δυσπολιόρκητος",
+   "was": 16184,
+   "was_word": "πολιορκητικός",
+   "why": "wrong starting word",
+   "to": 1525,
+   "to_word": "πολιορκέω"
+  },
+  "28854": {
+   "word": "ὀρεωκόμος",
+   "was": 2793,
+   "was_word": "κομίζω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "κομέω"
+  },
+  "28859": {
+   "word": "κλινοπετής",
+   "was": 14452,
+   "was_word": "προπετής",
+   "why": "sister word",
+   "to": 742,
+   "to_word": "πίπτω"
+  },
+  "28865": {
+   "word": "ἀξιόσκεπτος",
+   "was": 16670,
+   "was_word": "περίσκεπτος",
+   "why": "sister word",
+   "to": 7086,
+   "to_word": "σκέπτομαι"
+  },
+  "29006": {
+   "word": "ἀχαριστέω",
+   "was": null,
+   "to": 12834,
+   "to_word": "ἀχάριστος",
+   "why": "backwards, turned around"
+  },
+  "29008": {
+   "word": "ἀνεπίσκεπτος",
+   "was": 23915,
+   "was_word": "ἀνεπίσκεπτος",
+   "why": "same word twice",
+   "to": null
+  },
+  "29049": {
+   "word": "καταρραθυμέω",
+   "was": 29058,
+   "was_word": "ἀπορρᾳθυμέω",
+   "why": "sister word",
+   "to": null,
+   "better": "ῥᾳθυμέω"
+  },
+  "29073": {
+   "word": "θωρακοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "29098": {
+   "word": "δυσπειθής",
+   "was": 16684,
+   "was_word": "ἀπειθής",
+   "why": "sister word",
+   "to": 2000,
+   "to_word": "πείθω"
+  },
+  "29103": {
+   "word": "ἀξιοτέκμαρτος",
+   "was": 9109,
+   "was_word": "ἀτέκμαρτος",
+   "why": "sister word",
+   "to": 3332,
+   "to_word": "τεκμαίρομαι"
+  },
+  "29170": {
+   "word": "δυστράπελος",
+   "was": 18834,
+   "was_word": "εὐτραπελία",
+   "why": "sister word",
+   "to": 1892,
+   "to_word": "τρέπω"
+  },
+  "29243": {
+   "word": "φιλογέωργος",
+   "was": 2699,
+   "was_word": "γεωργία",
+   "why": "wrong starting word",
+   "to": 7823,
+   "to_word": "γεωργός"
+  },
+  "29510": {
+   "word": "ἐπαίω",
+   "was": null,
+   "to": 3354,
+   "to_word": "ἀΐω",
+   "why": "look-alike found while fixing names"
+  },
+  "29591": {
+   "word": "καταρροφέω",
+   "was": 31987,
+   "was_word": "ἐπιρροφέω",
+   "why": "sister word",
+   "to": null,
+   "better": "ῥοφέω"
+  },
+  "29609": {
+   "word": "ἀναγώνιστος",
+   "was": 31594,
+   "was_word": "ἀγωνιστικός",
+   "why": "wrong starting word",
+   "to": 2539,
+   "to_word": "ἀγωνίζομαι"
+  },
+  "29819": {
+   "word": "εὐεπιβούλευτος",
+   "was": 8582,
+   "was_word": "ἀνεπιβούλευτος",
+   "why": "sister word",
+   "to": 2595,
+   "to_word": "ἐπιβουλεύω"
+  },
+  "29871": {
+   "word": "δυσεπιβούλευτος",
+   "was": 8582,
+   "was_word": "ἀνεπιβούλευτος",
+   "why": "sister word",
+   "to": 2595,
+   "to_word": "ἐπιβουλεύω"
+  },
+  "29962": {
+   "word": "ἀτάρακτος",
+   "was": 12933,
+   "was_word": "ταρακτικός",
+   "why": "wrong starting word",
+   "to": 2439,
+   "to_word": "ταράσσω"
+  },
+  "29978": {
+   "word": "εὐεξαπάτητος",
+   "was": 26218,
+   "was_word": "ἀνεξαπάτητος",
+   "why": "sister word",
+   "to": 3092,
+   "to_word": "ἐξαπατάω"
+  },
+  "29982": {
+   "word": "εὐποδία",
+   "was": 29224,
+   "was_word": "ποδιαῖος",
+   "why": "wrong starting word",
+   "to": 1331,
+   "to_word": "πούς"
+  },
+  "30066": {
+   "word": "ἐννεάλινος",
+   "was": 9011,
+   "was_word": "λίνος",
+   "why": "different word",
+   "to": 5326,
+   "to_word": "λίνον"
+  },
+  "30080": {
+   "word": "ἑτεροκλινής",
+   "was": 25493,
+   "was_word": "ἀκλινής",
+   "why": "sister word",
+   "to": 3273,
+   "to_word": "κλίνω"
+  },
+  "30148": {
+   "word": "ἀρκυστασία",
+   "was": 2355,
+   "was_word": "στασιάζω",
+   "why": "wrong starting word",
+   "to": 1739,
+   "to_word": "ἵστημι"
+  },
+  "30172": {
+   "word": "ὑπερπαγής",
+   "was": 295,
+   "was_word": "πηγή",
+   "why": "different word",
+   "to": 756,
+   "to_word": "πάγος"
+  },
+  "30203": {
+   "word": "λύγξ",
+   "was": 31564,
+   "was_word": "λύζω",
+   "why": "different word",
+   "to": null
+  },
+  "30231": {
+   "word": "παλιντράπελος",
+   "was": 18834,
+   "was_word": "εὐτραπελία",
+   "why": "sister word",
+   "to": 1892,
+   "to_word": "τρέπω"
+  },
+  "30361": {
+   "word": "ἀγλαόκουρος",
+   "was": 3471,
+   "was_word": "κουρίζω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "κοῦρος"
+  },
+  "30373": {
+   "word": "ἡδύγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "30416": {
+   "word": "εὐθύγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "30437": {
+   "word": "καταιθύσσω",
+   "was": 5514,
+   "was_word": "παραιθύσσω",
+   "why": "sister word",
+   "to": null,
+   "better": "αἰθύσσω"
+  },
+  "30440": {
+   "word": "ἐντράπελος",
+   "was": 18834,
+   "was_word": "εὐτραπελία",
+   "why": "sister word",
+   "to": 14522,
+   "to_word": "ἐντρέπω"
+  },
+  "30456": {
+   "word": "παμπειθής",
+   "was": 16684,
+   "was_word": "ἀπειθής",
+   "why": "sister word",
+   "to": 2000,
+   "to_word": "πείθω"
+  },
+  "30489": {
+   "word": "λαοσεβής",
+   "was": 10987,
+   "was_word": "ἀσεβής",
+   "why": "sister word",
+   "to": null,
+   "better": "σέβω"
+  },
+  "30510": {
+   "word": "ἀπήορος",
+   "was": 21488,
+   "was_word": "ἄορ",
+   "why": "sister word",
+   "to": 20857,
+   "to_word": "ἀείρω"
+  },
+  "30528": {
+   "word": "πολεμηδόκος",
+   "was": 11,
+   "was_word": "δοκέω",
+   "why": "wrong starting word",
+   "to": 1212,
+   "to_word": "δέχομαι"
+  },
+  "30537": {
+   "word": "δυσπενθής",
+   "was": 13895,
+   "was_word": "ἀπενθής",
+   "why": "sister word",
+   "to": 1567,
+   "to_word": "πένθος"
+  },
+  "30590": {
+   "word": "ἑπτάγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "30611": {
+   "word": "σύμπειρος",
+   "was": 2041,
+   "was_word": "πειράω",
+   "why": "wrong starting word",
+   "to": 5321,
+   "to_word": "πεῖρα"
+  },
+  "30616": {
+   "word": "μητρόδοκος",
+   "was": 11,
+   "was_word": "δοκέω",
+   "why": "wrong starting word",
+   "to": 1212,
+   "to_word": "δέχομαι"
+  },
+  "30628": {
+   "word": "κακοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "30636": {
+   "word": "παραπόδιος",
+   "was": 29224,
+   "was_word": "ποδιαῖος",
+   "why": "wrong starting word",
+   "to": 1331,
+   "to_word": "πούς"
+  },
+  "30638": {
+   "word": "νεοθαλής",
+   "was": 30583,
+   "was_word": "θαλέω",
+   "why": "wrong starting word",
+   "to": 5596,
+   "to_word": "θάλλω"
+  },
+  "30661": {
+   "word": "αὔχη",
+   "was": null,
+   "to": 8039,
+   "to_word": "αὐχέω",
+   "why": "backwards, turned around"
+  },
+  "30698": {
+   "word": "χρυσάρματος",
+   "was": 26323,
+   "was_word": "ἁρμάτειος",
+   "why": "wrong starting word",
+   "to": 1054,
+   "to_word": "ἅρμα"
+  },
+  "30700": {
+   "word": "παλίγγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "30703": {
+   "word": "οἰνοδόκος",
+   "was": 11,
+   "was_word": "δοκέω",
+   "why": "wrong starting word",
+   "to": 1212,
+   "to_word": "δέχομαι"
+  },
+  "30715": {
+   "word": "περιφάνεια",
+   "was": 231,
+   "was_word": "ἐπιφάνεια",
+   "why": "sister word",
+   "to": 2655,
+   "to_word": "περιφανής"
+  },
+  "30730": {
+   "word": "ἀφυΐα",
+   "was": 12345,
+   "was_word": "εὐφυΐα",
+   "why": "sister word",
+   "to": 11927,
+   "to_word": "ἀφυής"
+  },
+  "30942": {
+   "word": "ἀδολεσχέω",
+   "was": 14264,
+   "was_word": "ἀδολεσχία",
+   "why": "sister word",
+   "to": 17908,
+   "to_word": "ἀδολέσχης"
+  },
+  "31061": {
+   "word": "πολυαίμων",
+   "was": 11485,
+   "was_word": "Αἵμων",
+   "why": "wrong starting word",
+   "to": 1182,
+   "to_word": "αἷμα"
+  },
+  "31065": {
+   "word": "διαπύημα",
+   "was": 31738,
+   "was_word": "ἐκπύησις",
+   "why": "sister word",
+   "to": 31941,
+   "to_word": "διαπυέω"
+  },
+  "31105": {
+   "word": "ἰστέον",
+   "was": 4144,
+   "was_word": "εἴδομαι",
+   "why": "wrong starting word",
+   "to": 1315,
+   "to_word": "οἶδα"
+  },
+  "31117": {
+   "word": "ἀνάντης",
+   "was": 4374,
+   "was_word": "ἀντάω",
+   "why": "wrong starting word",
+   "to": 21673,
+   "to_word": "ἄντα"
+  },
+  "31136": {
+   "word": "ἀβασάνιστος",
+   "was": 6947,
+   "was_word": "ἀβασάνιστος",
+   "why": "same word twice",
+   "to": null
+  },
+  "31170": {
+   "word": "ῥινάω",
+   "was": 15671,
+   "was_word": "ῥίνη",
+   "why": "different word",
+   "to": 12658,
+   "to_word": "ῥίς"
+  },
+  "31200": {
+   "word": "δυσπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "31206": {
+   "word": "ἀβοήθητος",
+   "was": 11568,
+   "was_word": "βοηθητικός",
+   "why": "wrong starting word",
+   "to": 2336,
+   "to_word": "βοηθέω"
+  },
+  "31282": {
+   "word": "προσφυής",
+   "was": 23501,
+   "was_word": "προσφυής",
+   "why": "same word twice",
+   "to": null
+  },
+  "31346": {
+   "word": "ἐξάνθημα",
+   "was": 16120,
+   "was_word": "ἄνθη",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ἐξανθέω"
+  },
+  "31368": {
+   "word": "δυσκατάπαυστος",
+   "was": 31171,
+   "was_word": "ἀκατάπαυστος",
+   "why": "sister word",
+   "to": 7549,
+   "to_word": "καταπαύω"
+  },
+  "31387": {
+   "word": "ἡνιοχικός",
+   "was": 16449,
+   "was_word": "Ἡνίοχος",
+   "to": 1055,
+   "to_word": "ἡνίοχος",
+   "why": "look-alike found while fixing names"
+  },
+  "31451": {
+   "word": "ἀπερίσπαστος",
+   "was": 14573,
+   "was_word": "ἀπερίσπαστος",
+   "why": "same word twice",
+   "to": null
+  },
+  "31469": {
+   "word": "κατασκευαστικός",
+   "was": 33383,
+   "was_word": "σκευαστός",
+   "why": "wrong starting word",
+   "to": 995,
+   "to_word": "κατασκευάζω"
+  },
+  "31481": {
+   "word": "βαρύσταθμος",
+   "was": 1370,
+   "was_word": "ἀνάστασις",
+   "why": "sister word",
+   "to": 2138,
+   "to_word": "σταθμός"
+  },
+  "31616": {
+   "word": "παραπληξία",
+   "was": 28082,
+   "was_word": "πλήξ",
+   "why": "wrong starting word",
+   "to": 10673,
+   "to_word": "παραπλήσσω"
+  },
+  "31748": {
+   "word": "διαρθρέω",
+   "was": 12045,
+   "was_word": "διάρθρωσις",
+   "why": "sister word",
+   "to": 1359,
+   "to_word": "ἄρθρον"
+  },
+  "31765": {
+   "word": "ἀποσαφέω",
+   "was": 1235,
+   "was_word": "διασαφέω",
+   "why": "sister word",
+   "to": 2886,
+   "to_word": "σαφής"
+  },
+  "31802": {
+   "word": "δυσπραγέω",
+   "was": 30,
+   "was_word": "πρᾶγμα",
+   "why": "wrong starting word",
+   "to": 1453,
+   "to_word": "πράσσω"
+  },
+  "31831": {
+   "word": "ἀμβλυωπέω",
+   "was": 31355,
+   "was_word": "ἀμβλυωπία",
+   "why": "sister word",
+   "to": null,
+   "better": "ἀμβλυωπός"
+  },
+  "31834": {
+   "word": "ἐπιμηνάω",
+   "was": 213,
+   "was_word": "μήν",
+   "why": "different word",
+   "to": 187,
+   "to_word": "μένω"
+  },
+  "31857": {
+   "word": "δειλός",
+   "was": 2206,
+   "was_word": "δέος",
+   "why": "wrong starting word",
+   "to": 32,
+   "to_word": "δείδω"
+  },
+  "32156": {
+   "word": "στενόστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "32181": {
+   "word": "νεαλής",
+   "was": 565,
+   "was_word": "ἁλής",
+   "why": "different word",
+   "to": 1668,
+   "to_word": "ἁλίσκομαι"
+  },
+  "32218": {
+   "word": "ῥίνημα",
+   "was": 31170,
+   "was_word": "ῥινάω",
+   "why": "different word",
+   "to": null,
+   "better": "ῥινέω"
+  },
+  "32278": {
+   "word": "ἀντιπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "32335": {
+   "word": "ἀποφατικός",
+   "was": 27093,
+   "was_word": "φατός",
+   "why": "wrong starting word",
+   "to": 13634,
+   "to_word": "ἀπόφημι"
+  },
+  "32341": {
+   "word": "περαντικός",
+   "was": 387,
+   "was_word": "πέραν",
+   "why": "wrong starting word",
+   "to": 1164,
+   "to_word": "περαίνω"
+  },
+  "32362": {
+   "word": "ἱεροσκοπία",
+   "was": 3225,
+   "was_word": "σκοπιά",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ἱεροσκόπος"
+  },
+  "32394": {
+   "word": "ἀναριστέω",
+   "was": 14259,
+   "was_word": "ἀριστάω",
+   "why": "wrong starting word",
+   "to": 18032,
+   "to_word": "ἀνάριστος"
+  },
+  "32422": {
+   "word": "πολυφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "32618": {
+   "word": "ἐνδινέω",
+   "was": 3505,
+   "was_word": "δινεύω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "δινέω"
+  },
+  "32662": {
+   "word": "εὐήκοος",
+   "was": 13961,
+   "was_word": "ἀνήκοος",
+   "why": "sister word",
+   "to": 542,
+   "to_word": "ἀκοή"
+  },
+  "32736": {
+   "word": "ἀπάρτισις",
+   "was": 2386,
+   "was_word": "ἄρτι",
+   "why": "wrong starting word",
+   "to": 17471,
+   "to_word": "ἀπαρτίζω"
+  },
+  "32794": {
+   "word": "εὐαλθής",
+   "was": 32254,
+   "was_word": "δυσαλθής",
+   "why": "sister word",
+   "to": null,
+   "better": "ἀλθαίνω"
+  },
+  "32798": {
+   "word": "μυξοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "32842": {
+   "word": "περιρρεπής",
+   "was": 41355,
+   "was_word": "ἐπιρρεπής",
+   "why": "sister word",
+   "to": 12092,
+   "to_word": "ῥέπω"
+  },
+  "32986": {
+   "word": "γλωσσόκομον",
+   "was": 2793,
+   "was_word": "κομίζω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "κομέω"
+  },
+  "33057": {
+   "word": "εὐέλεγκτος",
+   "was": 13080,
+   "was_word": "ἐλεγκτικός",
+   "why": "wrong starting word",
+   "to": 7717,
+   "to_word": "ἐλέγχω"
+  },
+  "33088": {
+   "word": "εὐήθης",
+   "was": 2463,
+   "was_word": "συνήθης",
+   "why": "sister word",
+   "to": 901,
+   "to_word": "ἦθος"
+  },
+  "33093": {
+   "word": "διαφάνεια",
+   "was": 231,
+   "was_word": "ἐπιφάνεια",
+   "why": "sister word",
+   "to": 15364,
+   "to_word": "διαφανής"
+  },
+  "33110": {
+   "word": "τραγῳδοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "33152": {
+   "word": "ἀναρμοστέω",
+   "was": 25978,
+   "was_word": "ἀναρμοστία",
+   "why": "sister word",
+   "to": 10066,
+   "to_word": "ἀνάρμοστος"
+  },
+  "33231": {
+   "word": "ἀπορρητέον",
+   "was": 3564,
+   "was_word": "ἀγορεύω",
+   "why": "different word",
+   "to": null,
+   "better": "ἀπερῶ"
+  },
+  "33283": {
+   "word": "μυθοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "33313": {
+   "word": "παρακέλευμα",
+   "was": 29042,
+   "was_word": "κέλευσις",
+   "why": "wrong starting word",
+   "to": 8345,
+   "to_word": "παρακελεύομαι"
+  },
+  "33320": {
+   "word": "δυσεξαπάτητος",
+   "was": 26218,
+   "was_word": "ἀνεξαπάτητος",
+   "why": "sister word",
+   "to": 3092,
+   "to_word": "ἐξαπατάω"
+  },
+  "33352": {
+   "word": "ὁμοπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "33385": {
+   "word": "θαυματοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "33456": {
+   "word": "κλινοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "33480": {
+   "word": "δυσμαθία",
+   "was": 35030,
+   "was_word": "δυσμαθέω",
+   "why": "sister word",
+   "to": 26865,
+   "to_word": "δυσμαθής"
+  },
+  "33518": {
+   "word": "προμήθειος",
+   "was": null,
+   "to": 34330,
+   "to_word": "προμηθεύς",
+   "why": "backwards, turned around"
+  },
+  "33534": {
+   "word": "ἐπικαμπής",
+   "was": 6118,
+   "was_word": "εὐκαμπής",
+   "why": "sister word",
+   "to": 28757,
+   "to_word": "ἐπικάμπτω"
+  },
+  "33565": {
+   "word": "περιπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "33600": {
+   "word": "ἀδίκαστος",
+   "was": 13138,
+   "was_word": "δικαστικός",
+   "why": "wrong starting word",
+   "to": 5408,
+   "to_word": "δικάζω"
+  },
+  "33626": {
+   "word": "θεοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "33627": {
+   "word": "μορμολυκεῖον",
+   "was": 15412,
+   "was_word": "Λύκειον",
+   "why": "different word",
+   "to": 27104,
+   "to_word": "μορμολύττομαι"
+  },
+  "33638": {
+   "word": "κατάντης",
+   "was": 4374,
+   "was_word": "ἀντάω",
+   "why": "wrong starting word",
+   "to": 21673,
+   "to_word": "ἄντα"
+  },
+  "33720": {
+   "word": "δυσκαταγώνιστος",
+   "was": 38396,
+   "was_word": "εὐκαταγώνιστος",
+   "why": "sister word",
+   "to": 26271,
+   "to_word": "καταγωνίζομαι"
+  },
+  "33727": {
+   "word": "ὑπερόπτης",
+   "was": 14556,
+   "was_word": "ὀπτός",
+   "why": "wrong starting word",
+   "to": 2926,
+   "to_word": "ὑπεροράω"
+  },
+  "33795": {
+   "word": "ἄτολμος",
+   "was": 34299,
+   "was_word": "Τόλμος",
+   "to": 7444,
+   "to_word": "τόλμα",
+   "why": "look-alike found while fixing names"
+  },
+  "33863": {
+   "word": "λογχοφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "33903": {
+   "word": "ποιόνομος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "34019": {
+   "word": "μεγιστότιμος",
+   "was": 26491,
+   "was_word": "τῖμος",
+   "why": "wrong starting word",
+   "to": 1827,
+   "to_word": "τιμή"
+  },
+  "34089": {
+   "word": "ἀγάζω",
+   "was": 7357,
+   "was_word": "ἄγαν",
+   "why": "wrong starting word",
+   "to": 1833,
+   "to_word": "ἄγαμαι"
+  },
+  "34094": {
+   "word": "οὐρανόνικος",
+   "was": 23757,
+   "was_word": "νῖκος",
+   "why": "wrong starting word",
+   "to": 1481,
+   "to_word": "νίκη"
+  },
+  "34138": {
+   "word": "πεζονόμος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "34154": {
+   "word": "πατρωνύμιος",
+   "was": 7177,
+   "was_word": "εὐώνυμος",
+   "why": "sister word",
+   "to": 1112,
+   "to_word": "ὄνομα"
+  },
+  "34155": {
+   "word": "δορίκρανος",
+   "was": 13062,
+   "was_word": "κράνος",
+   "why": "wrong starting word",
+   "to": 3779,
+   "to_word": "κάρα"
+  },
+  "34159": {
+   "word": "εὐείμων",
+   "was": 22480,
+   "was_word": "ἀνείμων",
+   "why": "sister word",
+   "to": 5472,
+   "to_word": "εἷμα"
+  },
+  "34236": {
+   "word": "κροκόβαπτος",
+   "was": 11440,
+   "was_word": "βαπτίζω",
+   "why": "wrong starting word",
+   "to": 3451,
+   "to_word": "βάπτω"
+  },
+  "34255": {
+   "word": "τριτόσπορος",
+   "was": 10617,
+   "was_word": "σπαρτός",
+   "why": "wrong starting word",
+   "to": 5721,
+   "to_word": "σπόρος"
+  },
+  "34264": {
+   "word": "μέσακτος",
+   "was": 4201,
+   "was_word": "ἄγνυμι",
+   "why": "different word",
+   "to": 3531,
+   "to_word": "ἀκτή"
+  },
+  "34268": {
+   "word": "θεότρεπτος",
+   "was": 261,
+   "was_word": "ἄτρεπτος",
+   "why": "sister word",
+   "to": 1892,
+   "to_word": "τρέπω"
+  },
+  "34317": {
+   "word": "πάντεχνος",
+   "was": 16377,
+   "was_word": "τεχνικός",
+   "why": "wrong starting word",
+   "to": 683,
+   "to_word": "τέχνη"
+  },
+  "34318": {
+   "word": "ἐξωριάζω",
+   "was": 15296,
+   "was_word": "ὥριος",
+   "why": "different word",
+   "to": 15788,
+   "to_word": "ὤρα"
+  },
+  "34319": {
+   "word": "αἰπυμήτης",
+   "was": 43191,
+   "was_word": "Αἶπυ",
+   "why": "wrong starting word",
+   "to": 5273,
+   "to_word": "αἰπύς"
+  },
+  "34330": {
+   "word": "προμηθεύς",
+   "was": 33518,
+   "was_word": "προμήθειος",
+   "why": "backwards",
+   "to": null
+  },
+  "34353": {
+   "word": "ἐπιχαρής",
+   "was": 10091,
+   "was_word": "περιχαρής",
+   "why": "sister word",
+   "to": 18586,
+   "to_word": "ἐπιχαίρω"
+  },
+  "34357": {
+   "word": "μελίγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "34424": {
+   "word": "βούσταθμον",
+   "was": 1370,
+   "was_word": "ἀνάστασις",
+   "why": "sister word",
+   "to": 2138,
+   "to_word": "σταθμός"
+  },
+  "34426": {
+   "word": "αἰολόστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "34464": {
+   "word": "θηλύσπορος",
+   "was": 10617,
+   "was_word": "σπαρτός",
+   "why": "wrong starting word",
+   "to": 5958,
+   "to_word": "σπείρω"
+  },
+  "34466": {
+   "word": "θηλυκτόνος",
+   "was": 10632,
+   "was_word": "παιδοκτόνος",
+   "why": "sister word",
+   "to": 6282,
+   "to_word": "κτείνω"
+  },
+  "34514": {
+   "word": "κατόπτης",
+   "was": 53,
+   "was_word": "κατοπτεύω",
+   "why": "backwards",
+   "to": null
+  },
+  "34517": {
+   "word": "φιλαίματος",
+   "was": 30894,
+   "was_word": "αἱμάτωσις",
+   "why": "wrong starting word",
+   "to": 1182,
+   "to_word": "αἷμα"
+  },
+  "34523": {
+   "word": "εὔεδρος",
+   "was": 157,
+   "was_word": "ἑδραῖος",
+   "why": "wrong starting word",
+   "to": 215,
+   "to_word": "ἕδρα"
+  },
+  "34559": {
+   "word": "πεδιονόμος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "34584": {
+   "word": "ἑλκοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "34602": {
+   "word": "καλλίπρῳρος",
+   "was": 16144,
+   "was_word": "πρῳρεύς",
+   "why": "wrong starting word",
+   "to": 3712,
+   "to_word": "πρῷρα"
+  },
+  "34621": {
+   "word": "καινοπηγής",
+   "was": 295,
+   "was_word": "πηγή",
+   "why": "different word",
+   "to": 453,
+   "to_word": "πήγνυμι"
+  },
+  "34641": {
+   "word": "αὐτοκτόνος",
+   "was": 10632,
+   "was_word": "παιδοκτόνος",
+   "why": "sister word",
+   "to": 6282,
+   "to_word": "κτείνω"
+  },
+  "34643": {
+   "word": "μελαμπαγής",
+   "was": 295,
+   "was_word": "πηγή",
+   "why": "different word",
+   "to": 453,
+   "to_word": "πήγνυμι"
+  },
+  "34646": {
+   "word": "τρίχαλος",
+   "was": 4181,
+   "was_word": "χαλάω",
+   "why": "different word",
+   "to": 5190,
+   "to_word": "χηλή"
+  },
+  "34651": {
+   "word": "πικρόγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "34652": {
+   "word": "σιδηρονόμος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "34687": {
+   "word": "μελεοπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "34721": {
+   "word": "ἰσόπρεσβυς",
+   "was": 2038,
+   "was_word": "πρεσβεύω",
+   "why": "wrong starting word",
+   "to": 2469,
+   "to_word": "πρέσβυς"
+  },
+  "34722": {
+   "word": "ὑπέργηρως",
+   "was": 40664,
+   "was_word": "ὑπέργηρως",
+   "why": "same word twice",
+   "to": null
+  },
+  "34747": {
+   "word": "μάθος",
+   "was": 3100,
+   "was_word": "μαθητής",
+   "why": "wrong starting word",
+   "to": 2913,
+   "to_word": "μανθάνω"
+  },
+  "34798": {
+   "word": "παλιντυχής",
+   "was": 20216,
+   "was_word": "τύχος",
+   "why": "wrong starting word",
+   "to": 673,
+   "to_word": "τύχη"
+  },
+  "34812": {
+   "word": "οἰωνοκτόνος",
+   "was": 10632,
+   "was_word": "παιδοκτόνος",
+   "why": "sister word",
+   "to": 6282,
+   "to_word": "κτείνω"
+  },
+  "34841": {
+   "word": "δύσεδρος",
+   "was": 157,
+   "was_word": "ἑδραῖος",
+   "why": "wrong starting word",
+   "to": 215,
+   "to_word": "ἕδρα"
+  },
+  "34845": {
+   "word": "εὐθύδικος",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "34909": {
+   "word": "δυσαλγής",
+   "was": 13389,
+   "was_word": "περιαλγής",
+   "why": "sister word",
+   "to": 3563,
+   "to_word": "ἄλγος"
+  },
+  "34934": {
+   "word": "εὔτολμος",
+   "was": 34299,
+   "was_word": "Τόλμος",
+   "to": 7444,
+   "to_word": "τόλμα",
+   "why": "look-alike found while fixing names"
+  },
+  "34975": {
+   "word": "δομοσφαλής",
+   "was": 1017,
+   "was_word": "ἀσφαλής",
+   "why": "sister word",
+   "to": 2437,
+   "to_word": "σφάλλω"
+  },
+  "34990": {
+   "word": "δυστυχής",
+   "was": 2749,
+   "was_word": "εὐτυχής",
+   "why": "sister word",
+   "to": 673,
+   "to_word": "τύχη"
+  },
+  "35121": {
+   "word": "πολισσονόμος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "35129": {
+   "word": "βαρύδικος",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "35136": {
+   "word": "ἀπαιόλη",
+   "was": 595,
+   "was_word": "Αἴολος",
+   "why": "wrong starting word",
+   "to": 18116,
+   "to_word": "αἰόλος"
+  },
+  "35148": {
+   "word": "κελευθοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "35155": {
+   "word": "ὑψιγέννητος",
+   "was": 15286,
+   "was_word": "γεννητικός",
+   "why": "wrong starting word",
+   "to": 27725,
+   "to_word": "γεννητός"
+  },
+  "35185": {
+   "word": "χοιροκτόνος",
+   "was": 10632,
+   "was_word": "παιδοκτόνος",
+   "why": "sister word",
+   "to": 6282,
+   "to_word": "κτείνω"
+  },
+  "35187": {
+   "word": "ἀναίματος",
+   "was": 30894,
+   "was_word": "αἱμάτωσις",
+   "why": "wrong starting word",
+   "to": 1182,
+   "to_word": "αἷμα"
+  },
+  "35194": {
+   "word": "μελανείμων",
+   "was": 22480,
+   "was_word": "ἀνείμων",
+   "why": "sister word",
+   "to": 5472,
+   "to_word": "εἷμα"
+  },
+  "35197": {
+   "word": "δυσόμματος",
+   "was": 33980,
+   "was_word": "ὀμματόω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ὄμμα"
+  },
+  "35214": {
+   "word": "νεοπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "35216": {
+   "word": "ἀντίτολμος",
+   "was": 34299,
+   "was_word": "Τόλμος",
+   "to": 7444,
+   "to_word": "τόλμα",
+   "why": "look-alike found while fixing names"
+  },
+  "35224": {
+   "word": "νεόσπορος",
+   "was": 10617,
+   "was_word": "σπαρτός",
+   "why": "wrong starting word",
+   "to": 5958,
+   "to_word": "σπείρω"
+  },
+  "35230": {
+   "word": "πρωτοκτόνος",
+   "was": 10632,
+   "was_word": "παιδοκτόνος",
+   "why": "sister word",
+   "to": 6282,
+   "to_word": "κτείνω"
+  },
+  "35238": {
+   "word": "ἀντιπενθής",
+   "was": 13895,
+   "was_word": "ἀπενθής",
+   "why": "sister word",
+   "to": 1567,
+   "to_word": "πένθος"
+  },
+  "35257": {
+   "word": "ἀνδροτυχής",
+   "was": 20216,
+   "was_word": "τύχος",
+   "why": "different word",
+   "to": 106,
+   "to_word": "τυγχάνω"
+  },
+  "35258": {
+   "word": "ὀρθονόμος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "35261": {
+   "word": "ὀρθοδίκας",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "35264": {
+   "word": "φοινικόβαπτος",
+   "was": 11440,
+   "was_word": "βαπτίζω",
+   "why": "wrong starting word",
+   "to": 3451,
+   "to_word": "βάπτω"
+  },
+  "35273": {
+   "word": "καταφατικός",
+   "was": 27093,
+   "was_word": "φατός",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "κατάφημι"
+  },
+  "35314": {
+   "word": "διαπιστέω",
+   "was": 967,
+   "was_word": "πιστεύω",
+   "why": "wrong starting word",
+   "to": 6865,
+   "to_word": "ἀπιστέω"
+  },
+  "35340": {
+   "word": "δίθυρος",
+   "was": 12331,
+   "was_word": "θυραῖος",
+   "why": "wrong starting word",
+   "to": 836,
+   "to_word": "θύρα"
+  },
+  "35380": {
+   "word": "πρόεδρος",
+   "was": 157,
+   "was_word": "ἑδραῖος",
+   "why": "wrong starting word",
+   "to": 215,
+   "to_word": "ἕδρα"
+  },
+  "35404": {
+   "word": "λέπαργος",
+   "was": 1874,
+   "was_word": "Ἄργος",
+   "why": "different word",
+   "to": 7916,
+   "to_word": "ἀργός"
+  },
+  "35489": {
+   "word": "σκευοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "35492": {
+   "word": "ἰαμβοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "35541": {
+   "word": "δυσεπιχείρητος",
+   "was": 25654,
+   "was_word": "εὐεπιχείρητος",
+   "why": "sister word",
+   "to": 2224,
+   "to_word": "ἐπιχειρέω"
+  },
+  "35621": {
+   "word": "ἀγαθοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "35644": {
+   "word": "ἀλωπεκίζω",
+   "was": 29544,
+   "was_word": "ἀλωπέκειος",
+   "why": "wrong starting word",
+   "to": 12049,
+   "to_word": "ἀλώπηξ"
+  },
+  "35781": {
+   "word": "ἀφιλότιμος",
+   "was": 8189,
+   "was_word": "φιλοτιμία",
+   "why": "wrong starting word",
+   "to": 8084,
+   "to_word": "φιλότιμος"
+  },
+  "35782": {
+   "word": "ἀκαταφρόνητος",
+   "was": 2947,
+   "was_word": "εὐκαταφρόνητος",
+   "why": "sister word",
+   "to": 2394,
+   "to_word": "καταφρονέω"
+  },
+  "35783": {
+   "word": "ἀκαταγώνιστος",
+   "was": 38396,
+   "was_word": "εὐκαταγώνιστος",
+   "why": "sister word",
+   "to": 26271,
+   "to_word": "καταγωνίζομαι"
+  },
+  "35793": {
+   "word": "κακόστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "35804": {
+   "word": "ὑπερπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "35976": {
+   "word": "Περάντης",
+   "was": 387,
+   "was_word": "πέραν",
+   "why": "wrong starting word",
+   "to": 1164,
+   "to_word": "περαίνω"
+  },
+  "36013": {
+   "word": "πατρόνομος",
+   "was": 971,
+   "was_word": "νόμος",
+   "why": "wrong starting word",
+   "to": 1108,
+   "to_word": "νέμω"
+  },
+  "36021": {
+   "word": "λουτροφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "36216": {
+   "word": "Δίκτυννα",
+   "was": 12449,
+   "was_word": "δίκτυον",
+   "why": "disputed",
+   "to": 12449
+  },
+  "37018": {
+   "word": "προσάντης",
+   "was": 4374,
+   "was_word": "ἀντάω",
+   "why": "wrong starting word",
+   "to": 21673,
+   "to_word": "ἄντα"
+  },
+  "37148": {
+   "word": "ἱπποδέτης",
+   "was": 18363,
+   "was_word": "δετή",
+   "why": "wrong starting word",
+   "to": 815,
+   "to_word": "δέω"
+  },
+  "37364": {
+   "word": "μελεαγρίς",
+   "was": 27444,
+   "was_word": "μέλε",
+   "why": "different word",
+   "to": 3466,
+   "to_word": "Μελέαγρος"
+  },
+  "37413": {
+   "word": "ἀναζυγή",
+   "was": 19264,
+   "was_word": "ζυγέω",
+   "why": "wrong starting word",
+   "to": 10384,
+   "to_word": "ἀναζεύγνυμι"
+  },
+  "37429": {
+   "word": "ἀφαίρεμα",
+   "was": 11877,
+   "was_word": "ἀφαίρεσις",
+   "why": "sister word",
+   "to": 1503,
+   "to_word": "ἀφαιρέω"
+  },
+  "37484": {
+   "word": "διαβούλιον",
+   "was": 33998,
+   "was_word": "βούλιος",
+   "why": "wrong starting word",
+   "to": 1438,
+   "to_word": "βουλή"
+  },
+  "37503": {
+   "word": "ἐκκλινής",
+   "was": 25493,
+   "was_word": "ἀκλινής",
+   "why": "sister word",
+   "to": 9550,
+   "to_word": "ἐκκλίνω"
+  },
+  "37531": {
+   "word": "ἐπιπειθής",
+   "was": 16684,
+   "was_word": "ἀπειθής",
+   "why": "sister word",
+   "to": 2000,
+   "to_word": "πείθω"
+  },
+  "37537": {
+   "word": "διασχίς",
+   "was": 30966,
+   "was_word": "ἀποσχίς",
+   "why": "sister word",
+   "to": 6086,
+   "to_word": "σχίζω"
+  },
+  "37606": {
+   "word": "ἐκπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "37613": {
+   "word": "καταπλαγής",
+   "was": 33728,
+   "was_word": "ἐκπλαγής",
+   "why": "sister word",
+   "to": 7391,
+   "to_word": "καταπλήσσω"
+  },
+  "37702": {
+   "word": "ὑπερχαρής",
+   "was": 10091,
+   "was_word": "περιχαρής",
+   "why": "sister word",
+   "to": 28738,
+   "to_word": "ὑπερχαίρω"
+  },
+  "37774": {
+   "word": "δυσέλπιστος",
+   "was": 8128,
+   "was_word": "ἀνέλπιστος",
+   "why": "sister word",
+   "to": 2066,
+   "to_word": "ἐλπίζω"
+  },
+  "37891": {
+   "word": "αὐτοπαθής",
+   "was": 262,
+   "was_word": "ἀπαθής",
+   "why": "sister word",
+   "to": 620,
+   "to_word": "πάθος"
+  },
+  "37956": {
+   "word": "συνεξίσταμαι",
+   "was": 8401,
+   "was_word": "ἱστάω",
+   "why": "wrong starting word",
+   "to": 8168,
+   "to_word": "ἐξίστημι"
+  },
+  "37959": {
+   "word": "ἀπραγέω",
+   "was": 30,
+   "was_word": "πρᾶγμα",
+   "why": "wrong starting word",
+   "to": 1453,
+   "to_word": "πράσσω"
+  },
+  "38024": {
+   "word": "δωσίδικος",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "38050": {
+   "word": "ὑπερισθμίζω",
+   "was": 35960,
+   "was_word": "Ἰσθμικός",
+   "why": "wrong starting word",
+   "to": 404,
+   "to_word": "ἰσθμός"
+  },
+  "38353": {
+   "word": "ὑπερπετής",
+   "was": 14452,
+   "was_word": "προπετής",
+   "why": "sister word",
+   "to": 4987,
+   "to_word": "πέτομαι"
+  },
+  "38753": {
+   "word": "ἀπαρρησίαστος",
+   "was": 35795,
+   "was_word": "παρρησιαστικός",
+   "why": "sister word",
+   "to": null,
+   "better": "παρρησιάζομαι"
+  },
+  "38781": {
+   "word": "ἑτερόγλωσσος",
+   "was": 16973,
+   "was_word": "γλωσσός",
+   "why": "wrong starting word",
+   "to": 2614,
+   "to_word": "γλῶσσα"
+  },
+  "38808": {
+   "word": "διπάλαιστος",
+   "was": 24288,
+   "was_word": "παλαιστέω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "παλαιστή"
+  },
+  "39004": {
+   "word": "παραστάς",
+   "was": 37489,
+   "was_word": "παριστάω",
+   "why": "sister word",
+   "to": 1962,
+   "to_word": "παρίστημι"
+  },
+  "39011": {
+   "word": "παραδειγματικός",
+   "was": 28449,
+   "was_word": "παραδειγματίζω",
+   "why": "sister word",
+   "to": 2997,
+   "to_word": "παράδειγμα"
+  },
+  "39382": {
+   "word": "Φιλαίμων",
+   "was": 11485,
+   "was_word": "Αἵμων",
+   "why": "wrong starting word",
+   "to": 1182,
+   "to_word": "αἷμα"
+  },
+  "39507": {
+   "word": "καταχωνεύω",
+   "was": 38938,
+   "was_word": "χωνεία",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "χωνεύω"
+  },
+  "39582": {
+   "word": "πολυάργυρος",
+   "was": 11901,
+   "was_word": "ἀργυρόω",
+   "why": "wrong starting word",
+   "to": 2107,
+   "to_word": "ἄργυρος"
+  },
+  "39613": {
+   "word": "ἐπικερδής",
+   "was": 23437,
+   "was_word": "ἀκερδής",
+   "why": "sister word",
+   "to": 6799,
+   "to_word": "κέρδος"
+  },
+  "39624": {
+   "word": "περιώνυμος",
+   "was": 7177,
+   "was_word": "εὐώνυμος",
+   "why": "sister word",
+   "to": 1112,
+   "to_word": "ὄνομα"
+  },
+  "39640": {
+   "word": "διστάδιος",
+   "was": 6033,
+   "was_word": "στάδιος",
+   "why": "wrong starting word",
+   "to": 393,
+   "to_word": "στάδιον"
+  },
+  "39674": {
+   "word": "δυσπειθής",
+   "was": 16684,
+   "was_word": "ἀπειθής",
+   "why": "sister word",
+   "to": 2000,
+   "to_word": "πείθω"
+  },
+  "39741": {
+   "word": "γονυπετής",
+   "was": 14452,
+   "was_word": "προπετής",
+   "why": "sister word",
+   "to": 742,
+   "to_word": "πίπτω"
+  },
+  "39814": {
+   "word": "ἀλύμαντος",
+   "was": 26617,
+   "was_word": "λυμαντικός",
+   "why": "wrong starting word",
+   "to": 9581,
+   "to_word": "λυμαίνομαι"
+  },
+  "40077": {
+   "word": "συναποτίθεμαι",
+   "was": 2832,
+   "was_word": "ἐναποτίθεμαι",
+   "why": "sister word",
+   "to": 2714,
+   "to_word": "ἀποτίθημι"
+  },
+  "40242": {
+   "word": "νεκροφόρος",
+   "was": 1919,
+   "was_word": "φόρος",
+   "why": "wrong starting word",
+   "to": 449,
+   "to_word": "φέρω"
+  },
+  "40383": {
+   "word": "πολεμοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "40413": {
+   "word": "μεταγενής",
+   "was": 7672,
+   "was_word": "εὐγενής",
+   "why": "sister word",
+   "to": 513,
+   "to_word": "γένος"
+  },
+  "40437": {
+   "word": "φιλόδικος",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "40454": {
+   "word": "δυσσεβής",
+   "was": 10987,
+   "was_word": "ἀσεβής",
+   "why": "sister word",
+   "to": null
+  },
+  "40560": {
+   "word": "καταπλήξ",
+   "was": 28082,
+   "was_word": "πλήξ",
+   "why": "wrong starting word",
+   "to": 7391,
+   "to_word": "καταπλήσσω"
+  },
+  "40638": {
+   "word": "ἀνάδικος",
+   "was": 2243,
+   "was_word": "δίκαιος",
+   "why": "wrong starting word",
+   "to": 596,
+   "to_word": "δίκη"
+  },
+  "40866": {
+   "word": "ἀρτίστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "40929": {
+   "word": "σινάμωρος",
+   "was": 9110,
+   "was_word": "μωρία",
+   "why": "different word",
+   "to": null
+  },
+  "41016": {
+   "word": "ἀσκίον",
+   "was": 24829,
+   "was_word": "σκιάζω",
+   "why": "different word",
+   "to": null,
+   "better": "ἀσκός"
+  },
+  "41084": {
+   "word": "ἐξυδατόω",
+   "was": 32643,
+   "was_word": "ὑδάτινος",
+   "why": "wrong starting word",
+   "to": 322,
+   "to_word": "ὕδωρ"
+  },
+  "41099": {
+   "word": "νεόλουτος",
+   "was": 39759,
+   "was_word": "Λοῦτος",
+   "why": "different word",
+   "to": 3064,
+   "to_word": "λούω"
+  },
+  "41217": {
+   "word": "πολύκρανος",
+   "was": 13062,
+   "was_word": "κράνος",
+   "why": "wrong starting word",
+   "to": 13189,
+   "to_word": "κρανίον"
+  },
+  "41291": {
+   "word": "σύναρθρος",
+   "was": 28986,
+   "was_word": "ἀρθρόω",
+   "why": "wrong starting word",
+   "to": 1359,
+   "to_word": "ἄρθρον"
+  },
+  "41305": {
+   "word": "εἰδοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "41372": {
+   "word": "εὔτρεπτος",
+   "was": 261,
+   "was_word": "ἄτρεπτος",
+   "why": "sister word",
+   "to": 1892,
+   "to_word": "τρέπω"
+  },
+  "41444": {
+   "word": "πρατήρ",
+   "was": 2002,
+   "was_word": "πρᾶσις",
+   "why": "wrong starting word",
+   "to": 2116,
+   "to_word": "πιπράσκω"
+  },
+  "41592": {
+   "word": "εὐήτριος",
+   "was": 25438,
+   "was_word": "ἦτρον",
+   "why": "different word",
+   "to": null,
+   "better": "ἤτριον"
+  },
+  "41698": {
+   "word": "ἱερογραμματεύς",
+   "was": 697,
+   "was_word": "γραμματικός",
+   "why": "wrong starting word",
+   "to": 9913,
+   "to_word": "γραμματεύς"
+  },
+  "41720": {
+   "word": "ὑψίπρῳρος",
+   "was": 16144,
+   "was_word": "πρῳρεύς",
+   "why": "wrong starting word",
+   "to": 3712,
+   "to_word": "πρῷρα"
+  },
+  "41873": {
+   "word": "ψευδαπόστολος",
+   "was": 1937,
+   "was_word": "στόλος",
+   "why": "wrong starting word",
+   "to": 23494,
+   "to_word": "ἀπόστολος"
+  },
+  "41911": {
+   "word": "φιλοσώματος",
+   "was": 1057,
+   "was_word": "σωματικός",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "σῶμα"
+  },
+  "41937": {
+   "word": "προσωπολήπτης",
+   "was": 25663,
+   "was_word": "ληπτός",
+   "why": "wrong starting word",
+   "to": 59,
+   "to_word": "λαμβάνω"
+  },
+  "41951": {
+   "word": "ἀσύγχυτος",
+   "was": 42132,
+   "was_word": "ἀσύγχυτος",
+   "why": "same word twice",
+   "to": null
+  },
+  "41983": {
+   "word": "ἀνεξίκακος",
+   "was": 13744,
+   "was_word": "ἀνεξικακία",
+   "why": "backwards",
+   "to": null
+  },
+  "42043": {
+   "word": "ἀντικατάλλαγμα",
+   "was": 25780,
+   "was_word": "ἄλλαγμα",
+   "why": "wrong starting word",
+   "to": 18757,
+   "to_word": "ἀντικαταλλάσσομαι"
+  },
+  "42128": {
+   "word": "ἀνθρωποκτόνος",
+   "was": 10632,
+   "was_word": "παιδοκτόνος",
+   "why": "sister word",
+   "to": 6282,
+   "to_word": "κτείνω"
+  },
+  "42217": {
+   "word": "νεάω",
+   "was": 4118,
+   "was_word": "νειός",
+   "why": "disputed",
+   "to": 4118
+  },
+  "42251": {
+   "word": "ἰθυτενής",
+   "was": 13745,
+   "was_word": "ἀτενής",
+   "why": "sister word",
+   "to": 4996,
+   "to_word": "τείνω"
+  },
+  "42273": {
+   "word": "τειχοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "42358": {
+   "word": "κηροπαγής",
+   "was": 295,
+   "was_word": "πηγή",
+   "why": "different word",
+   "to": 453,
+   "to_word": "πήγνυμι"
+  },
+  "42440": {
+   "word": "ἀθαρσής",
+   "was": 29884,
+   "was_word": "εὐθαρσής",
+   "why": "sister word",
+   "to": 4269,
+   "to_word": "θάρσος"
+  },
+  "42460": {
+   "word": "ἀσταθής",
+   "was": 8401,
+   "was_word": "ἱστάω",
+   "why": "wrong starting word",
+   "to": 1739,
+   "to_word": "ἵστημι"
+  },
+  "42536": {
+   "word": "ἀρχιερατεύω",
+   "was": 41935,
+   "was_word": "ἀρχιερατικός",
+   "why": "sister word",
+   "to": 1981,
+   "to_word": "ἀρχιερεύς"
+  },
+  "42609": {
+   "word": "εἰρηνοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "42630": {
+   "word": "ἀνέμβατος",
+   "was": 19826,
+   "was_word": "ἐμβατεύω",
+   "why": "sister word",
+   "to": 5453,
+   "to_word": "ἐμβαίνω"
+  },
+  "42656": {
+   "word": "ἐπικλινής",
+   "was": 25493,
+   "was_word": "ἀκλινής",
+   "why": "sister word",
+   "to": 5045,
+   "to_word": "ἐπικλίνω"
+  },
+  "42760": {
+   "word": "ἐξίσωσις",
+   "was": 10325,
+   "was_word": "ἀνίσωσις",
+   "why": "sister word",
+   "to": 722,
+   "to_word": "ἐξισόω"
+  },
+  "42774": {
+   "word": "δυσέλεγκτος",
+   "was": 13080,
+   "was_word": "ἐλεγκτικός",
+   "why": "wrong starting word",
+   "to": 7717,
+   "to_word": "ἐλέγχω"
+  },
+  "42777": {
+   "word": "δυσπραγία",
+   "was": 30,
+   "was_word": "πρᾶγμα",
+   "why": "wrong starting word",
+   "to": 1453,
+   "to_word": "πράσσω"
+  },
+  "42841": {
+   "word": "ποδοκάκη",
+   "was": 1850,
+   "was_word": "κακός",
+   "why": "disputed",
+   "to": 1850
+  },
+  "42853": {
+   "word": "φιλάκρατος",
+   "was": 603,
+   "was_word": "κρᾶσις",
+   "why": "wrong starting word",
+   "to": 3794,
+   "to_word": "ἄκρατος"
+  },
+  "42872": {
+   "word": "τρίστομος",
+   "was": 12011,
+   "was_word": "στομόω",
+   "why": "wrong starting word",
+   "to": 341,
+   "to_word": "στόμα"
+  },
+  "42889": {
+   "word": "δασπλῆτις",
+   "was": 28082,
+   "was_word": "πλήξ",
+   "why": "disputed",
+   "to": 28082
+  },
+  "42969": {
+   "word": "ὠλέκρανον",
+   "was": 13062,
+   "was_word": "κράνος",
+   "why": "wrong starting word",
+   "to": 13189,
+   "to_word": "κρανίον"
+  },
+  "42975": {
+   "word": "ἠθοποιός",
+   "was": 42748,
+   "was_word": "ποιός",
+   "why": "different word",
+   "to": 100,
+   "to_word": "ποιέω"
+  },
+  "43159": {
+   "word": "πολυόμματος",
+   "was": 33980,
+   "was_word": "ὀμματόω",
+   "why": "wrong starting word",
+   "to": null,
+   "better": "ὄμμα"
+  },
+  "43262": {
+   "word": "περικλινής",
+   "was": 25493,
+   "was_word": "ἀκλινής",
+   "why": "sister word",
+   "to": 3273,
+   "to_word": "κλίνω"
+  },
+  "43356": {
+   "word": "προκώμιον",
+   "was": 30603,
+   "was_word": "ἐπικώμιος",
+   "why": "sister word",
+   "to": 11146,
+   "to_word": "κῶμος"
+  }
+ }
+}

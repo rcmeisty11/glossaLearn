@@ -46,6 +46,23 @@ Verify:
 
     cd ~/glossalearn && git pull origin main && docker restart backend
 
+## Word families file
+
+The API reads word families from `word_families.db` (5 MB, next to `serve_api.py`). Git ignores
+`*.db`, so a merge to `main` does not carry it: upload it separately. `morphology/build.py` makes
+it, or `python3 morphology/export_site.py` from an existing `morphology.db`.
+
+Upload under another name, compare checksums, then rename, so the API never sees half a file:
+
+    scp word_families.db <server>:glossalearn/radialviz/word_families.db.new
+    ssh <server> 'cd ~/glossalearn/radialviz && sha256sum word_families.db.new'
+    ssh <server> 'cd ~/glossalearn/radialviz && mv word_families.db.new word_families.db'
+
+No restart is needed. `/api/status` says `"word_families": true` when the file is in use.
+
+**Going back.** Rename the file and the API uses the old family tables in `greek_vocab.db`
+again at once. Those tables are never changed by the new build.
+
 ## Design notes
 
 **Poller, not webhook.** The timer checks `origin/main` every 5 minutes. A real

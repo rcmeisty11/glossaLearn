@@ -1,0 +1,1038 @@
+{
+ "_about": "Spellings are without accents. cons = before a consonant, vow = before a vowel.",
+ "prefixes": [
+  {
+   "form": "ἀμφί",
+   "gloss": "around, on both sides",
+   "cons": [
+    "αμφι"
+   ],
+   "vow": [
+    "αμφι",
+    "αμφ"
+   ]
+  },
+  {
+   "form": "ἀνά",
+   "gloss": "up, back, again",
+   "cons": [
+    "ανα",
+    "αμ"
+   ],
+   "vow": [
+    "ανα",
+    "αν"
+   ]
+  },
+  {
+   "form": "ἀντί",
+   "gloss": "against, in return",
+   "cons": [
+    "αντι"
+   ],
+   "vow": [
+    "αντι",
+    "αντ",
+    "ανθ"
+   ]
+  },
+  {
+   "form": "ἀπό",
+   "gloss": "away from",
+   "cons": [
+    "απο"
+   ],
+   "vow": [
+    "απ",
+    "αφ",
+    "απο"
+   ]
+  },
+  {
+   "form": "διά",
+   "gloss": "through, thoroughly",
+   "cons": [
+    "δια"
+   ],
+   "vow": [
+    "δι",
+    "δια"
+   ]
+  },
+  {
+   "form": "εἰς",
+   "gloss": "into",
+   "cons": [
+    "εισ",
+    "εσ"
+   ],
+   "vow": [
+    "εισ",
+    "εσ"
+   ]
+  },
+  {
+   "form": "ἐκ",
+   "gloss": "out of, from",
+   "cons": [
+    "εκ"
+   ],
+   "vow": [
+    "εξ"
+   ]
+  },
+  {
+   "form": "ἐν",
+   "gloss": "in, on",
+   "cons": [
+    "εν",
+    "εμ",
+    "εγ",
+    "ελ"
+   ],
+   "vow": [
+    "εν"
+   ]
+  },
+  {
+   "form": "ἐπί",
+   "gloss": "on, upon, toward",
+   "cons": [
+    "επι"
+   ],
+   "vow": [
+    "επ",
+    "εφ",
+    "επι"
+   ]
+  },
+  {
+   "form": "κατά",
+   "gloss": "down, thoroughly",
+   "cons": [
+    "κατα"
+   ],
+   "vow": [
+    "κατ",
+    "καθ",
+    "κατα"
+   ]
+  },
+  {
+   "form": "μετά",
+   "gloss": "among, after; often change",
+   "cons": [
+    "μετα"
+   ],
+   "vow": [
+    "μετ",
+    "μεθ",
+    "μετα"
+   ]
+  },
+  {
+   "form": "παρά",
+   "gloss": "beside, beyond",
+   "cons": [
+    "παρα"
+   ],
+   "vow": [
+    "παρ",
+    "παρα"
+   ]
+  },
+  {
+   "form": "περί",
+   "gloss": "around, about",
+   "cons": [
+    "περι"
+   ],
+   "vow": [
+    "περι"
+   ]
+  },
+  {
+   "form": "πρό",
+   "gloss": "before, forward",
+   "cons": [
+    "προ"
+   ],
+   "vow": [
+    "προ"
+   ]
+  },
+  {
+   "form": "πρός",
+   "gloss": "toward, in addition",
+   "cons": [
+    "προσ"
+   ],
+   "vow": [
+    "προσ"
+   ]
+  },
+  {
+   "form": "σύν",
+   "gloss": "with, together",
+   "cons": [
+    "συν",
+    "συμ",
+    "συγ",
+    "συλ",
+    "συσ",
+    "συ",
+    "ξυν",
+    "ξυμ",
+    "ξυγ",
+    "ξυλ"
+   ],
+   "vow": [
+    "συν",
+    "ξυν"
+   ]
+  },
+  {
+   "form": "ὑπέρ",
+   "gloss": "over, beyond",
+   "cons": [
+    "υπερ"
+   ],
+   "vow": [
+    "υπερ"
+   ]
+  },
+  {
+   "form": "ὑπό",
+   "gloss": "under",
+   "cons": [
+    "υπο"
+   ],
+   "vow": [
+    "υπ",
+    "υφ",
+    "υπο"
+   ]
+  },
+  {
+   "form": "εὐ-",
+   "gloss": "well, good",
+   "cons": [
+    "ευ"
+   ],
+   "vow": [
+    "ευ"
+   ]
+  },
+  {
+   "form": "δυσ-",
+   "gloss": "bad, hard",
+   "cons": [
+    "δυσ",
+    "δυ"
+   ],
+   "vow": [
+    "δυσ"
+   ]
+  },
+  {
+   "form": "ἀ-",
+   "gloss": "not, without",
+   "cons": [
+    "α"
+   ],
+   "vow": [
+    "αν",
+    "α"
+   ]
+  }
+ ],
+ "elements": [["κριο","κριός","ram"],
+  [
+   "πολυ",
+   "πολύς",
+   "many"
+  ],
+  [
+   "αυτο",
+   "αὐτός",
+   "self"
+  ],
+  [
+   "αυθ",
+   "αὐτός",
+   "self"
+  ],
+  [
+   "αυτ",
+   "αὐτός",
+   "self"
+  ],
+  [
+   "ομο",
+   "ὁμός",
+   "same"
+  ],
+  [
+   "ομοιο",
+   "ὅμοιος",
+   "like"
+  ],
+  [
+   "νεο",
+   "νέος",
+   "new"
+  ],
+  [
+   "μονο",
+   "μόνος",
+   "only, single"
+  ],
+  [
+   "αρτι",
+   "ἄρτι",
+   "just now"
+  ],
+  [
+   "ισο",
+   "ἴσος",
+   "equal"
+  ],
+  [
+   "τρι",
+   "τρεῖς",
+   "three"
+  ],
+  [
+   "τετρα",
+   "τέτταρες",
+   "four"
+  ],
+  [
+   "δι",
+   "δύο",
+   "two"
+  ],
+  [
+   "δισ",
+   "δύο",
+   "two"
+  ],
+  [
+   "παν",
+   "πᾶς",
+   "all"
+  ],
+  [
+   "παμ",
+   "πᾶς",
+   "all"
+  ],
+  [
+   "παγ",
+   "πᾶς",
+   "all"
+  ],
+  [
+   "παλ",
+   "πάλαι",
+   "long ago"
+  ],
+  [
+   "φιλο",
+   "φίλος",
+   "loving"
+  ],
+  [
+   "μισο",
+   "μισέω",
+   "hating"
+  ],
+  [
+   "ψευδο",
+   "ψευδής",
+   "false"
+  ],
+  [
+   "ακρο",
+   "ἄκρος",
+   "topmost, outer"
+  ],
+  [
+   "ορθο",
+   "ὀρθός",
+   "straight, right"
+  ],
+  [
+   "ημι",
+   "ἡμι-",
+   "half"
+  ],
+  [
+   "αει",
+   "ἀεί",
+   "always"
+  ],
+  [
+   "παλιν",
+   "πάλιν",
+   "back, again"
+  ],
+  [
+   "παλιλ",
+   "πάλιν",
+   "back, again"
+  ],
+  [
+   "κακο",
+   "κακός",
+   "bad"
+  ],
+  [
+   "καλο",
+   "καλός",
+   "fine"
+  ],
+  [
+   "πρωτο",
+   "πρῶτος",
+   "first"
+  ],
+  [
+   "λιθο",
+   "λίθος",
+   "stone"
+  ],
+  [
+   "ολιγο",
+   "ὀλίγος",
+   "little, few"
+  ],
+  [
+   "μακρο",
+   "μακρός",
+   "long"
+  ],
+  [
+   "μικρο",
+   "μικρός",
+   "small"
+  ],
+  [
+   "βραχυ",
+   "βραχύς",
+   "short"
+  ],
+  [
+   "ετερο",
+   "ἕτερος",
+   "other"
+  ],
+  [
+   "αλλο",
+   "ἄλλος",
+   "other"
+  ],
+  [
+   "ιερο",
+   "ἱερός",
+   "holy"
+  ],
+  [
+   "θεο",
+   "θεός",
+   "god"
+  ],
+  [
+   "ζωο",
+   "ζῷον",
+   "animal"
+  ],
+  [
+   "χειρο",
+   "χείρ",
+   "hand"
+  ],
+  [
+   "λαμπαδη",
+   "λαμπάς",
+   "torch"
+  ],
+  [
+   "τηλε",
+   "τῆλε",
+   "far"
+  ],
+  [
+   "εναντιο",
+   "ἐναντίος",
+   "opposite"
+  ],
+  [
+   "συλλογο",
+   "σύλλογος",
+   "gathering"
+  ],
+  [
+   "γεω",
+   "γῆ",
+   "earth"
+  ],
+  [
+   "ζω",
+   "ζῷον",
+   "animal"
+  ],
+  [
+   "νου",
+   "νοῦς",
+   "mind"
+  ],
+  [
+   "υιο",
+   "υἱός",
+   "son"
+  ],
+  [
+   "οδο",
+   "ὁδός",
+   "road"
+  ],
+  [
+   "οψο",
+   "ὄψον",
+   "cooked food"
+  ],
+  [
+   "επο",
+   "ἔπος",
+   "word, verse"
+  ],
+  [
+   "ηθο",
+   "ἦθος",
+   "character"
+  ],
+  [
+   "ναυ",
+   "ναῦς",
+   "ship"
+  ],
+  [
+   "ναυσι",
+   "ναῦς",
+   "ship"
+  ],
+  [
+   "βου",
+   "βοῦς",
+   "ox"
+  ],
+  [
+   "ποδ",
+   "πούς",
+   "foot"
+  ],
+  [
+   "ποδι",
+   "πούς",
+   "foot"
+  ],
+  [
+   "λαο",
+   "λαός",
+   "people"
+  ],
+  [
+   "ιο",
+   "ἰός",
+   "arrow"
+  ],
+  [
+   "ταυτο",
+   "ταὐτό",
+   "the same"
+  ],
+  [
+   "εωσ",
+   "ἕως",
+   "dawn"
+  ],
+  [
+   "φαεσ",
+   "φάος",
+   "light"
+  ],
+  [
+   "τελεσ",
+   "τέλος",
+   "end, fulfilment"
+  ],
+  [
+   "ανδριαντο",
+   "ἀνδριάς",
+   "statue"
+  ],
+  [
+   "ωκυ",
+   "ὠκύς",
+   "swift"
+  ],
+  [
+   "εκη",
+   "ἑκάς",
+   "far off"
+  ],
+  [
+   "δευσο",
+   "δεύω",
+   "wet, dye"
+  ],
+  [
+   "σελασ",
+   "σέλας",
+   "bright light"
+  ],
+  [
+   "ωρη",
+   "ὥρα",
+   "season"
+  ],
+  [
+   "αρχι",
+   "ἀρχή",
+   "chief"
+  ],
+  [
+   "παλιμ",
+   "πάλιν",
+   "back, again"
+  ],
+  [
+   "οπλο",
+   "ὅπλον",
+   "tool, weapon"
+  ]
+ ],
+ "suffixes": [
+  {
+   "form": "-άζω",
+   "gloss": "makes a verb",
+   "spell": [
+    "αζ",
+    "ασ"
+   ]
+  },
+  {
+   "form": "-ίζω",
+   "gloss": "makes a verb",
+   "spell": [
+    "ιζ",
+    "ισ"
+   ]
+  },
+  {
+   "form": "-εύω",
+   "gloss": "makes a verb",
+   "spell": [
+    "ευ"
+   ],
+   "next": "ω|ομαι|σ|τ|μ"
+  },
+  {
+   "form": "-έω",
+   "gloss": "makes a verb",
+   "spell": [
+    "ε",
+    "η"
+   ]
+  },
+  {
+   "form": "-άω",
+   "gloss": "makes a verb",
+   "spell": [
+    "α"
+   ],
+   "next": "ω|ομαι"
+  },
+  {
+   "form": "-όω",
+   "gloss": "makes a verb",
+   "spell": [
+    "ο",
+    "ω"
+   ],
+   "next": "ω|ομαι|σι|τ|μα"
+  },
+  {
+   "form": "-αίνω",
+   "gloss": "makes a verb",
+   "spell": [
+    "αιν"
+   ]
+  },
+  {
+   "form": "-ύνω",
+   "gloss": "makes a verb",
+   "spell": [
+    "υν"
+   ]
+  },
+  {
+   "form": "-άνω",
+   "gloss": "makes a verb",
+   "spell": [
+    "αν"
+   ],
+   "next": "ω|ομαι"
+  },
+  {
+   "form": "-σις",
+   "gloss": "the action",
+   "spell": [
+    "σ"
+   ],
+   "next": "ισ"
+  },
+  {
+   "form": "-σία",
+   "gloss": "the action",
+   "spell": [
+    "σ"
+   ],
+   "next": "ια|ιμ|ιοσ"
+  },
+  {
+   "form": "-μα",
+   "gloss": "the result",
+   "spell": [
+    "μ"
+   ],
+   "next": "α$|ατ|ικ"
+  },
+  {
+   "form": "-μα",
+   "gloss": "the result",
+   "spell": [
+    "ματ"
+   ]
+  },
+  {
+   "form": "-μός",
+   "gloss": "the action or result",
+   "spell": [
+    "μ",
+    "σμ"
+   ],
+   "next": "οσ|η|ον"
+  },
+  {
+   "form": "-της",
+   "gloss": "the person who does it",
+   "spell": [
+    "τ"
+   ],
+   "next": "ησ$"
+  },
+  {
+   "form": "-τήρ",
+   "gloss": "the person or tool that does it",
+   "spell": [
+    "τηρ"
+   ]
+  },
+  {
+   "form": "-τωρ",
+   "gloss": "the person who does it",
+   "spell": [
+    "τωρ",
+    "τορ"
+   ]
+  },
+  {
+   "form": "-εύς",
+   "gloss": "the person who does it",
+   "spell": [
+    "ευ"
+   ],
+   "next": "σ$"
+  },
+  {
+   "form": "-τρον",
+   "gloss": "tool or means",
+   "spell": [
+    "τρ"
+   ]
+  },
+  {
+   "form": "-τρια",
+   "gloss": "the woman who does it",
+   "spell": [
+    "τρι"
+   ],
+   "next": "α$"
+  },
+  {
+   "form": "-τός",
+   "gloss": "done, or able to be done",
+   "spell": [
+    "τ"
+   ]
+  },
+  {
+   "form": "-τέος",
+   "gloss": "must be done",
+   "spell": [
+    "τε"
+   ],
+   "next": "οσ|ον"
+  },
+  {
+   "form": "-ικός",
+   "gloss": "related to, suited to",
+   "spell": [
+    "ικ"
+   ]
+  },
+  {
+   "form": "-ιμος",
+   "gloss": "fit for",
+   "spell": [
+    "ιμ"
+   ]
+  },
+  {
+   "form": "-ιος",
+   "gloss": "belonging to",
+   "spell": [
+    "ι"
+   ]
+  },
+  {
+   "form": "-ώδης",
+   "gloss": "like, full of",
+   "spell": [
+    "ωδ"
+   ],
+   "next": "ησ$"
+  },
+  {
+   "form": "-ηρός",
+   "gloss": "having the quality",
+   "spell": [
+    "ηρ"
+   ]
+  },
+  {
+   "form": "-αλος",
+   "gloss": "the person who does it",
+   "spell": [
+    "αλ"
+   ]
+  },
+  {
+   "form": "-ίδιον",
+   "gloss": "small",
+   "spell": [
+    "ιδι",
+    "αρι"
+   ],
+   "next": "ον$"
+  },
+  {
+   "form": "-ίσκος",
+   "gloss": "small",
+   "spell": [
+    "ισκ"
+   ]
+  },
+  {
+   "form": "-ότης",
+   "gloss": "the quality",
+   "spell": [
+    "οτ"
+   ],
+   "next": "ησ$"
+  },
+  {
+   "form": "-σύνη",
+   "gloss": "the quality",
+   "spell": [
+    "οσυν",
+    "συν"
+   ],
+   "next": "η$"
+  },
+  {
+   "form": "-ώτης",
+   "gloss": "a person connected with it",
+   "spell": [
+    "ωτ",
+    "ιωτ"
+   ]
+  },
+  {
+   "form": "-άς",
+   "gloss": "noun ending in -άς, -άδος",
+   "spell": [
+    "αδ"
+   ]
+  },
+  {
+   "form": "-δην",
+   "gloss": "in that way",
+   "spell": [
+    "δ"
+   ],
+   "next": "ην$|ον$"
+  },
+  {
+   "form": "-δην",
+   "gloss": "in that way",
+   "spell": [
+    "αδ"
+   ],
+   "next": "ην$|ον$"
+  },
+  {
+   "form": "-θ-",
+   "gloss": "stem in -θ-",
+   "spell": [
+    "θ"
+   ]
+  },
+  {
+   "form": "-δ-",
+   "gloss": "stem in -δ-",
+   "spell": [
+    "δ"
+   ]
+  },
+  {
+   "form": "-κη",
+   "gloss": "noun",
+   "spell": [
+    "κ"
+   ],
+   "next": "η$|α"
+  },
+  {
+   "form": "-ν-",
+   "gloss": "stem in -ν-",
+   "spell": [
+    "ν"
+   ]
+  },
+  {
+   "form": "-θμός",
+   "gloss": "place or means",
+   "spell": [
+    "θμ"
+   ]
+  },
+  {
+   "form": "-μων",
+   "gloss": "having the quality",
+   "spell": [
+    "μ"
+   ],
+   "next": "ων|ην|ιν|ον"
+  },
+  {
+   "form": "-αῖος",
+   "gloss": "belonging to",
+   "spell": [
+    "αι"
+   ],
+   "next": "οσ|α"
+  },
+  {
+   "form": "-εία",
+   "gloss": "makes an abstract noun",
+   "spell": [
+    "ει"
+   ],
+   "next": "α$|οσ|ν"
+  },
+  {
+   "form": "-εῖον",
+   "gloss": "place or tool",
+   "spell": [
+    "ει"
+   ],
+   "next": "ον$"
+  }
+ ],
+ "endings": {
+  "verb": [
+   "ω",
+   "ομαι",
+   "μι",
+   "μαι",
+   "ον",
+   "α"
+  ],
+  "noun": [
+   "οσ",
+   "η",
+   "α",
+   "ον",
+   "ησ",
+   "ασ",
+   "ισ",
+   "υσ",
+   "σ",
+   "ι",
+   "ω",
+   "ωσ",
+   "ων",
+   "ωρ",
+   "ηρ",
+   "ευσ",
+   "μα",
+   "οι",
+   "αι",
+   "υ",
+   "",
+   "εσ",
+   "ουσ"
+  ],
+  "adjective": [
+   "οσ",
+   "η",
+   "ον",
+   "ησ",
+   "υσ",
+   "ων",
+   "ουσ",
+   "ισ",
+   "οι",
+   "εσ",
+   "ασ",
+   "α"
+  ],
+  "adverb": [
+   "ωσ",
+   "οσ",
+   "ησ",
+   "ην",
+   "ον",
+   "α",
+   "ω",
+   "ι",
+   "εν",
+   "η",
+   "υσ"
+  ],
+  "other": [
+   "οσ",
+   "η",
+   "ον",
+   "ησ",
+   "ωσ",
+   "ω",
+   "ι",
+   "α",
+   ""
+  ]
+ }
+}

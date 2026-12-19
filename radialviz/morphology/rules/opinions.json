@@ -1,0 +1,432 @@
+{
+ "_about": "Second opinions from Claude Opus 5.5, given without seeing the rules' answer. Shown on the review page only; the build never applies them.",
+ "words": {
+  "18581": {
+   "split": "συμ+[φερ]όντως",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Adverb from the participle of συμφέρω \"be advantageous\": συν- plus φέρω \"carry\".",
+   "usable": true
+  },
+  "4845": {
+   "split": "[δάφν]η",
+   "verdict": "no root",
+   "sure": true,
+   "why": "The laurel word itself, first element of δαφνηφόρος; probably a pre-Greek or Mediterranean loan.",
+   "usable": false
+  },
+  "28094": {
+   "split": "ὁρο=[θε]σία",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "ὅρος \"boundary\" plus the root θε- of τίθημι \"place\", with suffix -σία.",
+   "usable": true
+  },
+  "17694": {
+   "split": "περι+[βόλ]αιον",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Something thrown round; βολ- is the o-grade of βάλλω.",
+   "usable": true
+  },
+  "30682": {
+   "split": "Ἑωσ=[φόρ]ος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "\"Dawn-bringer\": ἕως \"dawn\" plus the o-grade of φέρω \"carry\".",
+   "usable": true
+  },
+  "915": {
+   "split": "Φωσ=[φόρ]ος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "φῶς \"light\" plus φορ-, the o-grade of φέρω \"bring\".",
+   "usable": true
+  },
+  "9326": {
+   "split": "[στα]σιωτικός",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "From στασιώτης, from στάσις \"standing, faction\", root στα- of ἵστημι.",
+   "usable": true
+  },
+  "2415": {
+   "split": "[Δάφν]η",
+   "verdict": "no root",
+   "sure": true,
+   "why": "The proper name is simply δάφνη \"laurel\", first element of δαφνηφόρος.",
+   "usable": false
+  },
+  "20301": {
+   "split": "Διό=[βολ]ος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Διο- \"of Zeus\" plus βολ-, the o-grade of βάλλω \"throw\": hurled by Zeus.",
+   "usable": true
+  },
+  "37679": {
+   "split": "ἐπ+αν+[οισ]τέον",
+   "verdict": "agrees",
+   "sure": false,
+   "why": "Verbal adjective of ἐπαναφέρω; οἰσ- supplies φέρω's future but is a different root of disputed origin.",
+   "usable": true
+  },
+  "38556": {
+   "split": "παρα+δοξο=[λόγ]ος",
+   "verdict": "differs",
+   "sure": true,
+   "why": "παράδοξος \"contrary to expectation\" plus λόγος, the o-grade of λέγω \"tell\".",
+   "usable": true
+  },
+  "15767": {
+   "split": "προ+[θε]σμία",
+   "verdict": "differs",
+   "sure": true,
+   "why": "πρό \"before\" plus θε- of τίθημι \"set\": a day set beforehand.",
+   "usable": true
+  },
+  "9479": {
+   "split": "θεσμο=[φύλαξ]",
+   "verdict": "other half",
+   "sure": true,
+   "why": "Guardian of the law; root φυλακ-, its final κ merged with nominative -ς in ξ.",
+   "usable": false
+  },
+  "23622": {
+   "split": "ἀντι+[στα]σιώτης",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "From στάσις \"faction\", root στα- \"stand\", with agent suffix -ώτης.",
+   "usable": true
+  },
+  "23483": {
+   "split": "[στα]σιώτης",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "From στάσις \"faction, standing\", built on στα- of ἵστημι, plus agent suffix -ώτης.",
+   "usable": true
+  },
+  "26718": {
+   "split": "φορτ=[ηγ]ός",
+   "verdict": "other half",
+   "sure": true,
+   "why": "Load-carrier: φόρτος plus ἄγω, lengthened as in στρατηγός; φόρτος itself comes from φέρω.",
+   "usable": false
+  },
+  "36030": {
+   "split": "Τελεσ=[φόρ]ος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "τέλος \"fulfilment\", with stem τελεσ-, plus the o-grade of φέρω \"bring\".",
+   "usable": true
+  },
+  "37046": {
+   "split": "Ἀ+κρατο=[φόρ]ος",
+   "verdict": "differs",
+   "sure": true,
+   "why": "ἄκρατος \"unmixed\" (ἀ- \"not\" plus κρατο- \"mixed\") plus φορ- from φέρω \"carry\".",
+   "usable": true
+  },
+  "5961": {
+   "split": "ὠμο=[θε]τέω",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Place raw pieces: ὠμός \"raw\" plus θε- of τίθημι, with suffixes -τ-έω.",
+   "usable": true
+  },
+  "41987": {
+   "split": "δια+θεσμο=[θε]τέω",
+   "verdict": "other half",
+   "sure": true,
+   "why": "From θεσμοθέτης \"lawgiver\"; θε- is the root of τίθημι; θεσμός shares it.",
+   "usable": true
+  },
+  "33341": {
+   "split": "ἀν+ομο=[λογ]ητέον",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Verbal adjective of ἀνομολογέομαι: ἀνά plus ὁμο- \"same\" plus λογ- from λέγω.",
+   "usable": true
+  },
+  "3665": {
+   "split": "[ἱστ]ός",
+   "verdict": "no root",
+   "sure": true,
+   "why": "Built on the reduplicated present stem of ἵστημι: a thing set upright.",
+   "usable": false
+  },
+  "38469": {
+   "split": "[Λάβ]ος",
+   "verdict": "agrees",
+   "sure": false,
+   "why": "No meaning given; the form matches λαβ- of λαμβάνω, but a name could have another origin.",
+   "usable": true
+  },
+  "6737": {
+   "split": "ἐπεσ=[βόλ]ος",
+   "verdict": "differs",
+   "sure": true,
+   "why": "ἔπος \"word\" in its stem form ἐπεσ- plus βολ- from βάλλω \"throw\".",
+   "usable": true
+  },
+  "28414": {
+   "split": "λογο=[μαχ]έω",
+   "verdict": "other half",
+   "sure": true,
+   "why": "Fight about words: λόγος plus μαχ- of μάχομαι.",
+   "usable": false
+  },
+  "2941": {
+   "split": "[ἀστήρ]",
+   "verdict": "no root",
+   "sure": true,
+   "why": "Inherited Indo-European word for \"star\"; the family's ἀστρολογ- contains the same root as ἀστρ-.",
+   "usable": false
+  },
+  "9842": {
+   "split": "φορτ=[ηγ]ικός",
+   "verdict": "other half",
+   "sure": false,
+   "why": "φόρτος \"load\" plus ἄγω \"lead\"; the family name covers both roots, so the choice is uncertain.",
+   "usable": false
+  },
+  "20103": {
+   "split": "ἀντιο=[στα]τέω",
+   "verdict": "differs",
+   "sure": true,
+   "why": "Stand opposite: ἀντίος, an adjective stem, plus στα- of ἵστημι.",
+   "usable": true
+  },
+  "36072": {
+   "split": "Νικη=[φόρ]ος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "νίκη \"victory\" plus the o-grade of φέρω \"carry\".",
+   "usable": true
+  },
+  "31380": {
+   "split": "καθ+[ίστη]μι",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "κατά, aspirated to καθ-, plus ἵστημι \"set up\"; the reduplicated present stem is kept whole.",
+   "usable": true
+  },
+  "9286": {
+   "split": "Ἐλαφη=[βολ]ιών",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Month of the Elaphebolia, \"deer-shooting\": ἔλαφος plus βολ- of βάλλω.",
+   "usable": true
+  },
+  "42748": {
+   "split": "X",
+   "verdict": "not in family",
+   "sure": true,
+   "why": "Built on the interrogative stem πο- (Indo-European *kʷo-), unrelated to ποιέω \"make\".",
+   "usable": true
+  },
+  "41660": {
+   "split": "Φοιβό=[ληπ]τος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Φοῖβος plus ληπ- from λαμβάνω \"seize\", with suffix -τος: seized by Phoebus.",
+   "usable": true
+  },
+  "28255": {
+   "split": "ζωο=[ποι]έω2",
+   "verdict": "agrees",
+   "sure": false,
+   "why": "ποιέω is the main verb, but ζωο- also fits the listed ζήω; final 2 is a dictionary number.",
+   "usable": true
+  },
+  "27862": {
+   "split": "ἀ+χειρο=[ποί]ητος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Negative ἀ-, χείρ \"hand\", and the verbal adjective of ποιέω \"make\".",
+   "usable": true
+  },
+  "28830": {
+   "split": "[θε]σμοφοριάζω",
+   "verdict": "differs",
+   "sure": true,
+   "why": "First element θεσμός comes from θε- of τίθημι \"lay down\"; the second is from φέρω.",
+   "usable": true
+  },
+  "37193": {
+   "split": "θεσμο=[θε]τέω",
+   "verdict": "other half",
+   "sure": true,
+   "why": "From θεσμοθέτης \"lawgiver\"; θε- of τίθημι is the head, though θεσμός probably shares this root.",
+   "usable": true
+  },
+  "39527": {
+   "split": "[φερ]επονία",
+   "verdict": "agrees",
+   "sure": false,
+   "why": "Verb-first compound of φέρω \"bear\" and πόνος \"toil\"; the family could mean either root.",
+   "usable": true
+  },
+  "28154": {
+   "split": "[Φόρ]ος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "φόρος \"tribute, payment\" is the o-grade noun of φέρω \"bring\".",
+   "usable": true
+  },
+  "24684": {
+   "split": "συ+[στα]σιώτης",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Fellow στασιώτης; συν- loses its ν before στ; root στα- of ἵστημι.",
+   "usable": true
+  },
+  "22187": {
+   "split": "ἐπι+[γράβ]δην",
+   "verdict": "no root",
+   "sure": true,
+   "why": "γράφω \"scratch, write\" with adverbial -δην; φ becomes β before δ.",
+   "usable": false
+  },
+  "24190": {
+   "split": "ἐπί+[λαμπ]τος",
+   "verdict": "differs",
+   "sure": true,
+   "why": "Ionic form of ἐπίληπτος, from nasalised λαμβ- of λαμβάνω; β becomes π before τ.",
+   "usable": false
+  },
+  "15290": {
+   "split": "[Στη]σίχορος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "\"Establishing the chorus\": στησι- is from ἵστημι; χορός is the second member.",
+   "usable": true
+  },
+  "4588": {
+   "split": "[φαρ]έτρα",
+   "verdict": "no root",
+   "sure": false,
+   "why": "Traditionally from φέρω \"carry\" with instrument suffix -τρα, but the α is irregular and borrowing has been suggested.",
+   "usable": false
+  },
+  "33890": {
+   "split": "[στα]σίαρχος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "στάσις \"band, faction\" from ἵστημι, plus ἀρχός \"leader\"; marked for the first-listed family.",
+   "usable": true
+  },
+  "27765": {
+   "split": "ἀπο+[στα]σίου",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Genitive of ἀποστάσιον, from ἀφίσταμαι \"stand off\", root στα-.",
+   "usable": true
+  },
+  "41376": {
+   "split": "ἀν+ομο=[λογ]ούμενος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "ἀν- \"not\" plus participle of ὁμολογέω \"agree\": ὁμο- \"same\" and λογ- from λέγω.",
+   "usable": true
+  },
+  "6174": {
+   "split": "[θέ]μεθλα",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Things laid down, foundations; θε- of τίθημι with suffixes -με-θλα.",
+   "usable": true
+  },
+  "37326": {
+   "split": "σκευ=[αγωγ]έω",
+   "verdict": "other half",
+   "sure": true,
+   "why": "σκεῦος \"gear\" plus ἀγωγ-, the reduplicated stem of ἄγω \"lead, carry\".",
+   "usable": false
+  },
+  "4731": {
+   "split": "[θέ]σμιος",
+   "verdict": "differs",
+   "sure": true,
+   "why": "From θεσμός \"law, what is laid down\", built on θε- of τίθημι.",
+   "usable": true
+  },
+  "30405": {
+   "split": "φερέ=[πον]ος",
+   "verdict": "other half",
+   "sure": true,
+   "why": "Bringing or bearing toil: verbal first member from φέρω plus πόνος.",
+   "usable": false
+  },
+  "16238": {
+   "split": "[λογ]οποίημα",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "λόγος \"tale\" is the first element, followed by ποίημα \"thing made\".",
+   "usable": true
+  },
+  "17853": {
+   "split": "φορτ=[ηγ]ός",
+   "verdict": "other half",
+   "sure": true,
+   "why": "Load-carrier: φόρτος plus ἄγω, lengthened as in στρατηγός; φόρτος itself comes from φέρω.",
+   "usable": false
+  },
+  "35231": {
+   "split": "[Φέρ]ης",
+   "verdict": "agrees",
+   "sure": false,
+   "why": "Mythical name, usually linked to φέρω or the town Pherae; the origin is uncertain.",
+   "usable": true
+  },
+  "41677": {
+   "split": "[λογ]οειδής",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "λόγος \"speech, reason\" is the first element; the second is -ειδής \"having the form of\".",
+   "usable": true
+  },
+  "37100": {
+   "split": "Αἰγο=[βόλ]ος",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Goat-striker: αἴξ, αἰγός plus βολ- of βάλλω.",
+   "usable": true
+  },
+  "35135": {
+   "split": "X",
+   "verdict": "not in family",
+   "sure": true,
+   "why": "From ποδίζω \"bind the feet\", from πούς \"foot\", plus agent suffix -τήρ; not ἵστημι.",
+   "usable": true
+  },
+  "41442": {
+   "split": "[σκευ]ωρέομαι",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "σκεῦος \"gear, baggage\" is the first element; the second is -ωρ- \"watch over\", as in σκευωρός.",
+   "usable": true
+  },
+  "22583": {
+   "split": "[στα]μίν",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "Upright ship's timber; στα- of ἵστημι with a suffix in -μιν-.",
+   "usable": true
+  },
+  "22837": {
+   "split": "ἱστο=[πέδ]η",
+   "verdict": "no root",
+   "sure": true,
+   "why": "ἱστός \"mast\" (itself from ἵστημι) plus πέδη \"fetter\", from the \"foot\" root.",
+   "usable": false
+  },
+  "31665": {
+   "split": "παρα+[γράφ]ει",
+   "verdict": "agrees",
+   "sure": true,
+   "why": "παρά \"beside\" plus γράφω \"write\", third person singular present.",
+   "usable": true
+  }
+ }
+}
