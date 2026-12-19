@@ -962,6 +962,14 @@
    "to": 4583,
    "to_word": "ὄζω"
   },
+  "8132": {
+   "word": "οἰκτίζω",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 8583,
+   "to_word": "οἶκτος"
+  },
   "8160": {
    "word": "εὐπραγέω",
    "was": 30,
@@ -1240,6 +1248,14 @@
    "to": 20857,
    "to_word": "ἀείρω"
   },
+  "10483": {
+   "word": "οἰκτρός",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 8583,
+   "to_word": "οἶκτος"
+  },
   "10513": {
    "word": "μηλοφόρος",
    "was": 1919,
@@ -1342,6 +1358,14 @@
    "to": 341,
    "to_word": "στόμα"
   },
+  "10964": {
+   "word": "καλλιστεύω",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 34,
+   "to_word": "καλός"
+  },
   "10986": {
    "word": "ἀγύμναστος",
    "was": 13624,
@@ -1420,6 +1444,14 @@
    "why": "sister word",
    "to": 901,
    "to_word": "ἦθος"
+  },
+  "11746": {
+   "word": "φαρμακεία",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 24995,
+   "to_word": "φαρμακεύω"
   },
   "11761": {
    "word": "ἄπειρος",
@@ -1884,6 +1916,14 @@
    "to": 100,
    "to_word": "ποιέω"
   },
+  "14466": {
+   "word": "φαρμάκεια",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 24995,
+   "to_word": "φαρμακεύω"
+  },
   "14527": {
    "word": "διθυραμβοποιός",
    "was": 42748,
@@ -2332,6 +2372,14 @@
    "to": null,
    "better": "ὄψομαι"
   },
+  "17702": {
+   "word": "οἰκτρός",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 8583,
+   "to_word": "οἶκτος"
+  },
   "17801": {
    "word": "παρασκευαστικός",
    "was": 33383,
@@ -2700,6 +2748,14 @@
    "why": "sister word",
    "to": 1139,
    "to_word": "καρδία"
+  },
+  "19566": {
+   "word": "καλλιστεῖον",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 10964,
+   "to_word": "καλλιστεύω"
   },
   "19599": {
    "word": "οἰοβώτας",
@@ -3517,6 +3573,14 @@
    "why": "different word",
    "to": 1518,
    "to_word": "ἀγρός"
+  },
+  "24995": {
+   "word": "φαρμακεύω",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 2170,
+   "to_word": "φάρμακον"
   },
   "25135": {
    "word": "δυσμεταχείριστος",
@@ -4474,6 +4538,22 @@
    "to": 11927,
    "to_word": "ἀφυής"
   },
+  "30878": {
+   "word": "φαρμακάω",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 2170,
+   "to_word": "φάρμακον"
+  },
+  "30891": {
+   "word": "φαρμακόω",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 2170,
+   "to_word": "φάρμακον"
+  },
   "30942": {
    "word": "ἀδολεσχέω",
    "was": 14264,
@@ -4520,6 +4600,14 @@
    "was_word": "ἀβασάνιστος",
    "why": "same word twice",
    "to": null
+  },
+  "31168": {
+   "word": "φαρμακώδης",
+   "was": null,
+   "was_word": null,
+   "why": "kept apart from a new word",
+   "to": 2170,
+   "to_word": "φάρμακον"
   },
   "31170": {
    "word": "ῥινάω",
@@ -6290,6 +6378,30 @@
    "why": "sister word",
    "to": 11146,
    "to_word": "κῶμος"
+  },
+  "1254": {
+   "word": "πλῆθος",
+   "was": 5567,
+   "was_word": "πλήθω",
+   "why": "kept apart from a new word",
+   "to": 5567,
+   "to_word": "πλήθω"
+  },
+  "36356": {
+   "word": "πρόθυμα",
+   "was": 12093,
+   "was_word": "προθύω",
+   "why": "kept apart from a new word",
+   "to": 12093,
+   "to_word": "προθύω"
+  },
+  "15030": {
+   "word": "προσῳδία",
+   "was": 11846,
+   "was_word": "ᾠδή",
+   "why": "kept apart from a new word",
+   "to": 11846,
+   "to_word": "ᾠδή"
   }
  }
 }
