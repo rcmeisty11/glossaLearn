@@ -46,6 +46,7 @@ from collections import defaultdict
 import random
 
 from lti.lti import lti_bp, interactive_bp, app
+import word_families
 
 
 try:
@@ -175,7 +176,8 @@ def status():
     ).fetchone()
     stats["lemmas_with_definitions"] = row["c"]
 
-    return jsonify({"status": "ok", "database": str(DB_PATH), "stats": stats, "superuser": SUPERUSER_MODE})
+    return jsonify({"status": "ok", "database": str(DB_PATH), "stats": stats, "superuser": SUPERUSER_MODE,
+                    "word_families": word_families.ready()})
 
 
 # ─────────────────────────────────────────────
@@ -421,7 +423,8 @@ def get_lemma(lemma_id):
     # Derivational families (a lemma can belong to more than one)
     family = None
     all_families = []
-    fam_rows = db.execute(
+    new_families = word_families.ready()
+    fam_rows = [] if new_families else db.execute(
         """SELECT df.id, df.root, df.label, df.kind, df.gloss, lf.relation
            FROM lemma_families lf
            JOIN derivational_families df ON df.id = lf.family_id
@@ -491,6 +494,9 @@ def get_lemma(lemma_id):
             ).fetchall())
             family["members_omitted"] = False
 
+    if new_families:
+        family, all_families = word_families.for_word(lemma)
+
     # Top works this lemma appears in
     top_works = rows_to_list(db.execute(
         """SELECT w.id, w.author, w.title, w.cts_urn, wlc.count
@@ -539,6 +545,8 @@ def get_lemma(lemma_id):
 # ─────────────────────────────────────────────
 @app.route("/api/lemma/<int:lemma_id>/prefixes")
 def get_lemma_prefixes(lemma_id):
+    if word_families.ready():
+        return jsonify({"lemma_id": lemma_id, "prefixes": word_families.prefixes(lemma_id)})
     db = get_db()
     rows = rows_to_list(db.execute(
         """SELECT df.id, df.root, df.label, df.gloss, df.kind, lf.relation,
@@ -694,6 +702,9 @@ def get_lemma_sentences(lemma_id):
 # ─────────────────────────────────────────────
 @app.route("/api/family/<int:family_id>")
 def get_family(family_id):
+    found = word_families.family(family_id) if word_families.ready() else None
+    if found is not None:
+        return app.response_class(found, mimetype="application/json")
     db = get_db()
 
     family = row_to_dict(db.execute(
@@ -1715,6 +1726,9 @@ def delete_family_link(family_id, other_id):
 # ─────────────────────────────────────────────
 @app.route("/api/family/<int:family_id>/linked")
 def get_linked_families(family_id):
+    found = word_families.linked(family_id, request.args.get("brief") == "1") if word_families.ready() else None
+    if found is not None:
+        return app.response_class(found, mimetype="application/json")
     db = get_db()
 
     seen_ids = {family_id}

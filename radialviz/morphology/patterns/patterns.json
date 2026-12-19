@@ -1,0 +1,6374 @@
+[
+ {
+  "id": 10,
+  "name": "-τέον beside other words from the same verb",
+  "why": "A form in -τέον stands beside the -σις, -μα, -τικός, -τής, -τός, -ία or -ος word that shares its verb or base.",
+  "trap": "The risk is greatest beside plain -ος adjectives, as with ἀποτμητέον (one must cut off) / ἄποτμος (ill-starred).",
+  "pairs": 707,
+  "yes": 698,
+  "no": 9,
+  "split": 210,
+  "known": 577,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "ζήτησις",
+    "seeking, search for, quest, searching, examin",
+    "ζητητέον",
+    "seek, seek for, seeking, what is sought for, "
+   ],
+   [
+    "ζήτημα",
+    "that which is sought, a thing, to find, inqui",
+    "ζητητέον",
+    "seek, seek for, seeking, what is sought for, "
+   ],
+   [
+    "ποίησις",
+    "fabrication, creation, production,, action,, ",
+    "ποιητέον",
+    "make, do., make, produce,, h', made"
+   ],
+   [
+    "ποιητέον",
+    "make, do., make, produce,, h', made",
+    "ποίημα",
+    "anything made, done, work,, invention,, produ"
+   ],
+   [
+    "ποιητέον",
+    "make, do., make, produce,, h', made",
+    "ποιητικός",
+    "capable of making, creative, productive,, act"
+   ],
+   [
+    "ποιητής",
+    "maker,, inventor,, lawgiver,, workman, compos",
+    "ποιητέον",
+    "make, do., make, produce,, h', made"
+   ]
+  ],
+  "out": [
+   [
+    "ποιός",
+    "of a certain nature, kind,, quality,, such-an",
+    "ποιητέον",
+    "make, do., make, produce,, h', made"
+   ],
+   [
+    "κλητέον",
+    "call, summon, they had been summoned, demand,",
+    "κλῆμα",
+    "twig, branch, vinetwig, cutting, slip, vine-s"
+   ],
+   [
+    "ἀρκτέον",
+    "to be first,, begin, make a beginning,, to be",
+    "ἀρκτικός",
+    "near the Bear, arctic, northern,, the norther"
+   ],
+   [
+    "ποιητέον",
+    "make, do., make, produce,, h', made",
+    "ποῖος",
+    "of what kind?, what manner of, what sort, eve"
+   ],
+   [
+    "ἐκτός",
+    "without, outside, out of, far from, beyond, b",
+    "ἑκτέον",
+    "check, lon, seĝh, sáhate, sigis"
+   ],
+   [
+    "ἕκτος",
+    "sixth",
+    "ἑκτέον",
+    "check, lon, seĝh, sáhate, sigis"
+   ],
+   [
+    "ἑκτός",
+    "qualities",
+    "ἑκτέον",
+    "check, lon, seĝh, sáhate, sigis"
+   ],
+   [
+    "ἀστικός",
+    "of a city, town,, country,, home,, foreign",
+    "ᾀστέον",
+    "Il.Parv.., sing, crow, Smp.., hoot"
+   ],
+   [
+    "μελία",
+    "manna ash, Fraxinus Ornus, ashen spear",
+    "μελητέον",
+    "to be an object of care, thought, care for, t"
+   ]
+  ],
+  "dis": [
+   [
+    "ποιητέον",
+    "make, do., make, produce,, h', made",
+    "ποιητικός",
+    "capable of making, creative, productive,, act"
+   ],
+   [
+    "χρηστός",
+    "ill-used",
+    "χρηστέον",
+    "exploit together, join in peculation,"
+   ],
+   [
+    "δεικτέον",
+    "bring to light, show forth,, portray, represe",
+    "δεικτικός",
+    "able to show, those which can be directly red"
+   ],
+   [
+    "νόησις",
+    "intelligence, understanding,, processes of th",
+    "νοητέον",
+    "Excerpta e libris Herodiani, perceive by the "
+   ],
+   [
+    "νοητός",
+    "falling within the province of, mental,, care",
+    "νοητέον",
+    "Excerpta e libris Herodiani, perceive by the "
+   ],
+   [
+    "θεωρητικός",
+    "able to perceive, contemplative, speculative,",
+    "θεωρητέον",
+    "to be a, to be sent to consult an oracle, to "
+   ],
+   [
+    "πράκτης",
+    "treacherous person,",
+    "πρακτέον",
+    "pass through, pass over,, experience certain "
+   ],
+   [
+    "σκεπτέον",
+    "behold, contemplate, examine, inspect, look o",
+    "σκεπτικός",
+    "thoughtful, reflective, philosophers who asse"
+   ]
+  ]
+ },
+ {
+  "id": 12,
+  "name": "-τικός, -τής, -σις and -μα from one verb",
+  "why": "One verb can give a doer in -τής, an action in -σις, a result in -μα and an adjective in -τικός, so any two of these may be sisters.",
+  "trap": "Nouns in -ίτης meaning someone from a place are not doers of a verb, as with χωρίτης (countryman) / χώρισις (separation).",
+  "pairs": 704,
+  "yes": 697,
+  "no": 7,
+  "split": 181,
+  "known": 514,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "ποιητής",
+    "maker,, inventor,, lawgiver,, workman, compos",
+    "ποιητικός",
+    "capable of making, creative, productive,, act"
+   ],
+   [
+    "αἴσθησις",
+    "sense-perception, sensation, perceptibly, the",
+    "αἰσθητικός",
+    "of, for sense-perception, sensitive, percepti"
+   ],
+   [
+    "ἀπόφασις",
+    "denial, negation,, a predication, away from, ",
+    "ἀποφατικός",
+    "negative,, conclusive,"
+   ],
+   [
+    "αἰσθητικός",
+    "of, for sense-perception, sensitive, percepti",
+    "αἰσθητής",
+    "one who perceives"
+   ],
+   [
+    "αἴσθησις",
+    "sense-perception, sensation, perceptibly, the",
+    "αἰσθητής",
+    "one who perceives"
+   ],
+   [
+    "πολιτικός",
+    "of, for,, relating to citizens,, ager publicu",
+    "πολίτης",
+    "citizen, freeman,, fellow-citizen, belonging "
+   ]
+  ],
+  "out": [
+   [
+    "χάρμα",
+    "source of joy, delight,, source of malignant ",
+    "χάρτης",
+    "papyrus,, roll, any leaf, thin plate,, sheets"
+   ],
+   [
+    "πλάτης",
+    "",
+    "πλάσις",
+    "moulding, conformation, Rev.Ét.Anc., training"
+   ],
+   [
+    "πέλτης",
+    "the Nile-fish, salted",
+    "πέλμα",
+    "sole of the foot, tips, sole of the shoe, sta"
+   ],
+   [
+    "μανικός",
+    "of, for madness, mad, madwoman's, madness, sy",
+    "μάνης",
+    "cup, small bronze figure, Phrygian slave, sla"
+   ],
+   [
+    "μανικός",
+    "of, for madness, mad, madwoman's, madness, sy",
+    "μάνης",
+    "cup, small bronze figure, Phrygian slave, sla"
+   ],
+   [
+    "ἔνοσις",
+    "shaking, quake,",
+    "ἑνότης",
+    "unity,, union,"
+   ],
+   [
+    "πλανήτης",
+    ", , (lyr.), (lyr.), etc.; ] ; , of hares, .",
+    "πλάνημα",
+    "wandering"
+   ]
+  ],
+  "dis": [
+   [
+    "μαθητής",
+    "learner, pupil, pupils, studento, student, ap",
+    "μάθημα",
+    "that which is learnt, lesson, learning, knowl"
+   ],
+   [
+    "ποίησις",
+    "fabrication, creation, production,, action,, ",
+    "ποιητικός",
+    "capable of making, creative, productive,, act"
+   ],
+   [
+    "πάθημα",
+    "that which befalls one, suffering, misfortune",
+    "παθητικός",
+    "capable of emotion, capable of feeling, sensu"
+   ],
+   [
+    "ποίημα",
+    "anything made, done, work,, invention,, produ",
+    "ποιητικός",
+    "capable of making, creative, productive,, act"
+   ],
+   [
+    "μάθησις",
+    "the act of learning, getting of knowledge, in",
+    "μαθητής",
+    "learner, pupil, pupils, studento, student, ap"
+   ],
+   [
+    "ἐξήγησις",
+    "statement, narrative,, explanation, interpret",
+    "ἐξηγητής",
+    "one who leads on, adviser,, expounder, interp"
+   ],
+   [
+    "γεννητικός",
+    "generative, productive, generative, productiv",
+    "γέννημα",
+    "that which is produced, born, child, product,"
+   ],
+   [
+    "κίνημα",
+    "movement, movements, political movement, upro",
+    "κινητικός",
+    "of, for putting in motion, motor, spontaneous"
+   ]
+  ]
+ },
+ {
+  "id": 0,
+  "name": "-ος word and -ία noun",
+  "why": "An adjective or agent noun in -ος, very often a compound, makes an abstract noun in -ία for the quality, activity or office.",
+  "trap": "A concrete name in -ία can look like the abstract noun, as with δολία (a name for hemlock) / δόλος (trickery).",
+  "pairs": 895,
+  "yes": 880,
+  "no": 15,
+  "split": 147,
+  "known": 753,
+  "opus": [
+   8,
+   10
+  ],
+  "ex": [
+   [
+    "οἶκος",
+    "house,, built houses,, any dwelling-place,, c",
+    "οἰκία",
+    "building, house, dwelling,, home,, home,, hou"
+   ],
+   [
+    "σοφός",
+    "skilled in any handicraft, art, clever, cleve",
+    "σοφία",
+    "cleverness, skill, skill, sound judgement, in"
+   ],
+   [
+    "κακός",
+    "bad, ugly, ill-born, mean, craven, base, bad",
+    "κακία",
+    "badness, incapacity, defects, cowardice, fain"
+   ],
+   [
+    "κακός",
+    "bad, ugly, ill-born, mean, craven, base, bad",
+    "κακία",
+    "badness, incapacity, defects, cowardice, fain"
+   ],
+   [
+    "φιλοσοφία",
+    "love of knowledge, pursuit there of, speculat",
+    "φιλόσοφος",
+    "lover of wisdom, men of education and learnin"
+   ],
+   [
+    "φιλία",
+    "affectionate regard, friendship, loving, affe",
+    "φίλος",
+    "beloved, dear,, dear, friend,, friends, kith "
+   ]
+  ],
+  "out": [
+   [
+    "μανία",
+    "madness, enthusiasm, inspired frenzy, passion",
+    "μανός",
+    "loose, open in texture, rare, rare, sparse, i"
+   ],
+   [
+    "μόρος",
+    "fate, destiny, doom, destiny, doom, death, vi",
+    "μορία",
+    "the sacred olives, olives that grew in the pr"
+   ],
+   [
+    "ἀγρός",
+    "field, fields, lands, farm, tilled land, coun",
+    "ἀγρία",
+    "see ἄγρα II"
+   ],
+   [
+    "πόλος",
+    "piuot, axis, axis of the celestial sphere,, p",
+    "πολιά",
+    "greyness of hair,"
+   ],
+   [
+    "μέλος",
+    "limb, bodily frame, limb by limb, dismember, ",
+    "μελία",
+    "manna ash, Fraxinus Ornus, ashen spear"
+   ],
+   [
+    "καλός",
+    "ka/los, o(, \n                  \n             ",
+    "καλιά",
+    "wooden dwelling, hut, barn, granary, nest, la"
+   ],
+   [
+    "καλός",
+    "ka/los, o(, \n                  \n             ",
+    "καλιά",
+    "wooden dwelling, hut, barn, granary, nest, la"
+   ],
+   [
+    "ἁπλόος",
+    "twofold,, single,, single-soled shoes,, simpl",
+    "ἄπλοια",
+    "impossibility of sailing, detention in port,"
+   ],
+   [
+    "ἁπλόος",
+    "twofold,, single,, single-soled shoes,, simpl",
+    "ἄπλοια",
+    "impossibility of sailing, detention in port,"
+   ],
+   [
+    "ἄκακος",
+    "unknowing of ill, guileless, innocent, simple",
+    "ἀκακία",
+    "shittah tree, Acacia arabica, Genista acantho"
+   ],
+   [
+    "ἀμαθία",
+    "ignorance, stupidity,, boorishness, lack of c",
+    "ἄμαθος",
+    "sand; links, dunes; sandy soil; dust"
+   ],
+   [
+    "μελία",
+    "manna ash, Fraxinus Ornus, ashen spear",
+    "μέλος",
+    "limb, bodily frame, limb by limb, dismember, "
+   ]
+  ],
+  "dis": [
+   [
+    "στρατιά",
+    "army, a land force, host, company, band, coho",
+    "στρατός",
+    "army, host., the commons, people, band, body"
+   ],
+   [
+    "ἀνάλογος",
+    "according to a due, proportionate, conformabl",
+    "ἀναλογία",
+    "mathematical proportion,, comparing the ratio"
+   ],
+   [
+    "προθυμία",
+    "readiness, willingness, eagerness,, zeal,, ea",
+    "πρόθυμος",
+    "ready, willing, eager,, eager, eager for,, be"
+   ],
+   [
+    "ἄπιστος",
+    "not to be trusted,, not trusty, faithless,, m",
+    "ἀπιστία",
+    "unbelief, distrust,, disbeliefs,, disbelief, "
+   ],
+   [
+    "προθυμία",
+    "readiness, willingness, eagerness,, zeal,, ea",
+    "πρόθυμος",
+    "ready, willing, eager,, eager, eager for,, be"
+   ],
+   [
+    "ἄπειρος",
+    "without trial, experience of, unused to, unac",
+    "ἀπειρία",
+    "want of skill, inexperience, ignorance,, want"
+   ],
+   [
+    "εὔλογος",
+    "reasonable, sensible, it is reasonable that, ",
+    "εὐλογία",
+    "good or fine language, plausibility, habet, p"
+   ],
+   [
+    "εὔλογος",
+    "reasonable, sensible, it is reasonable that, ",
+    "εὐλογία",
+    "good or fine language, plausibility, habet, p"
+   ]
+  ]
+ },
+ {
+  "id": 16,
+  "name": "-τός adjective beside its verb, -σις or -μα",
+  "why": "A verb makes an adjective in -τός meaning done or able to be done, which stands beside the verb and its nouns in -σις and -μα.",
+  "trap": "A negative ἀ- word can look like a compound with ἀπο-, as with ἀπόνητος (without toil) / ἀπονέω (unload).",
+  "pairs": 336,
+  "yes": 323,
+  "no": 13,
+  "split": 146,
+  "known": 225,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "αἴσθησις",
+    "sense-perception, sensation, perceptibly, the",
+    "αἰσθητός",
+    "sensible, perceptible, object of sensation, p"
+   ],
+   [
+    "σύνθετος",
+    "put together, compounded, composite, composit",
+    "σύνθεσις",
+    "putting together, composition, combination, s"
+   ],
+   [
+    "αἵρεσις",
+    "taking, the taking by, acquisition, taking, r",
+    "αἱρετός",
+    "that may be taken, conquered, to be understoo"
+   ],
+   [
+    "νοητός",
+    "falling within the province of, mental,, care",
+    "νόησις",
+    "intelligence, understanding,, processes of th"
+   ],
+   [
+    "νόημα",
+    "that which is perceived, perception, thought,",
+    "νοητός",
+    "falling within the province of, mental,, care"
+   ],
+   [
+    "διαιρετός",
+    "divided, separated,, having divisions,, divis",
+    "διαίρεσις",
+    "divisibility,, dissection,, venesection,, sur"
+   ]
+  ],
+  "out": [
+   [
+    "ἀπορρέω",
+    "Cat. Cod.Astr., flow, run off,, stream forth,",
+    "ἀπόρρητος",
+    "forbidden,, though it was forbidden to, forbi"
+   ],
+   [
+    "κλῆμα",
+    "twig, branch, vinetwig, cutting, slip, vine-s",
+    "κλητός",
+    "invited, welcome, called out, chosen, invoked"
+   ],
+   [
+    "ἅλυσις",
+    "chain,, chains, bondage,, link",
+    "ἄλυτος",
+    "not to be loosed, broken, indissoluble,, irre"
+   ],
+   [
+    "πλατός",
+    "approachable,",
+    "πλάσις",
+    "moulding, conformation, Rev.Ét.Anc., training"
+   ],
+   [
+    "κύρμα",
+    "that which one meets with, finds, booty, prey",
+    "κυρτός",
+    "bulging, swelling, humped, hunchbacked,, conv"
+   ],
+   [
+    "ἀγητός",
+    "admirable, wonderful,, wonderful",
+    "ἄγημα",
+    "anything led, division, corps, the Guard,"
+   ],
+   [
+    "ἀπορρέω",
+    "Cat. Cod.Astr., flow, run off,, stream forth,",
+    "ἀπόρρητος",
+    "forbidden,, though it was forbidden to, forbi"
+   ],
+   [
+    "δίωτος",
+    "two-eared;, two-handled,",
+    "δίωσις",
+    "pushing asunder, forcing open,, putting off '"
+   ],
+   [
+    "πρᾶσις",
+    "sale,, sale,, contract for farming of taxes, ",
+    "πρᾶτος",
+    "Dor. for πρῶτος, Epich. 88, al., IG 42(1).40."
+   ],
+   [
+    "ἀνεμέω",
+    "vomit up,",
+    "ἀνέμητος",
+    "not distributed,, undivided,, having no share"
+   ],
+   [
+    "ἐπιρρέω",
+    "flow upon the surface, float, flow in besides",
+    "ἐπίρρητος",
+    "exclaimed against, infamous, agreed upon"
+   ],
+   [
+    "παραρρέω",
+    "flow beside, by, past, Aër., slip off, out",
+    "παραρρητός",
+    "that may be moved by words, persuasive"
+   ]
+  ],
+  "dis": [
+   [
+    "αἴσθησις",
+    "sense-perception, sensation, perceptibly, the",
+    "αἰσθητός",
+    "sensible, perceptible, object of sensation, p"
+   ],
+   [
+    "νοητός",
+    "falling within the province of, mental,, care",
+    "νόησις",
+    "intelligence, understanding,, processes of th"
+   ],
+   [
+    "νόημα",
+    "that which is perceived, perception, thought,",
+    "νοητός",
+    "falling within the province of, mental,, care"
+   ],
+   [
+    "ὁρατός",
+    "to be seen, visible,",
+    "ὅρασις",
+    "seeing, the act of sight,, act, power of sigh"
+   ],
+   [
+    "κίνημα",
+    "movement, movements, political movement, upro",
+    "κινητός",
+    "moving, liable to alteration, movable"
+   ],
+   [
+    "ὁρατός",
+    "to be seen, visible,",
+    "ὅραμα",
+    "that which is seen, visible object, sight,, s"
+   ],
+   [
+    "γέννησις",
+    "engendering, producing, birth,, production",
+    "γεννητός",
+    "begotten, mortal, born of, generable, for gen"
+   ],
+   [
+    "γέννημα",
+    "that which is produced, born, child, product,",
+    "γεννητός",
+    "begotten, mortal, born of, generable, for gen"
+   ]
+  ]
+ },
+ {
+  "id": 37,
+  "name": "-ος word beside a feminine in -η or -α",
+  "why": "A word in -ος may have a feminine partner in -η or -α, either a twin noun from the same root or an adjective's feminine used as a noun.",
+  "trap": "With so little ending to compare, short words match by accident, as with αἶρα (hammer) / Ἶρος (the name Irus, listed as ἄϊρος).",
+  "pairs": 757,
+  "yes": 696,
+  "no": 61,
+  "split": 128,
+  "known": 525,
+  "opus": [
+   8,
+   10
+  ],
+  "ex": [
+   [
+    "αἰτία",
+    "responsibility, guilt, blame, accusation, res",
+    "αἴτιος",
+    "culpable, responsible, the most guilty, the a"
+   ],
+   [
+    "ἄλλος",
+    "y, alius, another, one besides, one . . anoth",
+    "ἀλλά",
+    "otheruise, but, not only . . but, not only no"
+   ],
+   [
+    "ἄλλος",
+    "y, alius, another, one besides, one . . anoth",
+    "ἀλλά",
+    "otheruise, but, not only . . but, not only no"
+   ],
+   [
+    "διαφορά",
+    "moving hither and thither,, moves,, dislocati",
+    "διάφορος",
+    "different, unlike,, differing from,, several,"
+   ],
+   [
+    "μόνος",
+    "alone, solitary, bereft of, without, only, on",
+    "μονή",
+    "abiding, tarrying, delay, tarry, persistence,"
+   ],
+   [
+    "μόνος",
+    "alone, solitary, bereft of, without, only, on",
+    "μονή",
+    "abiding, tarrying, delay, tarry, persistence,"
+   ]
+  ],
+  "out": [
+   [
+    "κόρος",
+    "satiety, surfeit, gormandizing, the consequen",
+    "κόρη",
+    "girl, maiden, nymphs, bride, daughter"
+   ],
+   [
+    "ὁρμή",
+    "rapid motion forwards, onrush, onset, assault",
+    "ὅρμος",
+    "cord, chain,, necklace, collar,, anything str"
+   ],
+   [
+    "οὐρανός",
+    "heaven, vault, firmament of heaven, sky, heav",
+    "οὐράνη",
+    "chamber-pot"
+   ],
+   [
+    "οὐρανός",
+    "heaven, vault, firmament of heaven, sky, heav",
+    "οὐράνη",
+    "chamber-pot"
+   ],
+   [
+    "ἐκτός",
+    "without, outside, out of, far from, beyond, b",
+    "ἕκτη",
+    "the sixth of a stater,, tax, of one-sixth, li"
+   ],
+   [
+    "αὐτός",
+    "self, him, her, it, the very one, the same., ",
+    "ἀϋτή",
+    "cry, shout,, battle-shout, war-cry,, blast, c"
+   ],
+   [
+    "αὐτός",
+    "self, him, her, it, the very one, the same., ",
+    "ἀϋτή",
+    "cry, shout,, battle-shout, war-cry,, blast, c"
+   ],
+   [
+    "πυρός",
+    "wheat, Triticum vulgare, it, a grain of wheat",
+    "πυρά",
+    "watch-fires, beacon-fires, fires"
+   ],
+   [
+    "πηρός",
+    "disabled in a limb, maimed, helpless, blind",
+    "πήρα",
+    "leathern pouch, wallet"
+   ],
+   [
+    "δεινός",
+    "fearful, terrible;, fearful, awful,, danger, ",
+    "δεῖνα",
+    "such an one, so-and-so,, Bis Acc., such a fis"
+   ],
+   [
+    "δεινός",
+    "fearful, terrible;, fearful, awful,, danger, ",
+    "δεῖνα",
+    "such an one, so-and-so,, Bis Acc., such a fis"
+   ],
+   [
+    "θῦμα",
+    "victim, sacrifice, offerings, cakes in the fo",
+    "θύμος",
+    "qu/mos (A), o(, \n                  \n         "
+   ]
+  ],
+  "dis": [
+   [
+    "αἰτία",
+    "responsibility, guilt, blame, accusation, res",
+    "αἴτιος",
+    "culpable, responsible, the most guilty, the a"
+   ],
+   [
+    "ἄλλος",
+    "y, alius, another, one besides, one . . anoth",
+    "ἀλλά",
+    "otheruise, but, not only . . but, not only no"
+   ],
+   [
+    "ἄλλος",
+    "y, alius, another, one besides, one . . anoth",
+    "ἀλλά",
+    "otheruise, but, not only . . but, not only no"
+   ],
+   [
+    "διαφορά",
+    "moving hither and thither,, moves,, dislocati",
+    "διάφορος",
+    "different, unlike,, differing from,, several,"
+   ],
+   [
+    "θεῖος",
+    "of, from the gods, divine, divine, appointed ",
+    "θεία",
+    "one's father's, mother's sister, aunt,"
+   ],
+   [
+    "ἄκρος",
+    "at the farthest point, end, topmost, outermos",
+    "ἄκρα",
+    "highest, farthest point, headland, cape, hill"
+   ],
+   [
+    "ἀρχή",
+    "beginning, origin,, a foundation,, source, th",
+    "ἀρχός",
+    "leader, chief,, ruler,, dux Orientis,, the re"
+   ],
+   [
+    "ἡμέρα",
+    "day, at daybreak, in the day, a state, time o",
+    "ἥμερος",
+    "tame, cultivated, cultivated, reclaimed, Aër."
+   ]
+  ]
+ },
+ {
+  "id": 1,
+  "name": "-ος word and -έω verb",
+  "why": "A noun or adjective in -ος makes a verb in -έω meaning to be, do or practise what the -ος word says.",
+  "trap": "Short uncompounded words can match by chance, as with πῶλος (foal) / πωλέω (sell), a pair not in the list.",
+  "pairs": 795,
+  "yes": 771,
+  "no": 24,
+  "split": 99,
+  "known": 670,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "καλέω",
+    "call, summon, they had been summoned, demand,",
+    "καλός",
+    "ka/los, o(, \n                  \n             "
+   ],
+   [
+    "οἰκέω",
+    "inhabit,, have, enjoy,, to be inhabited,, the",
+    "οἶκος",
+    "house,, built houses,, any dwelling-place,, c"
+   ],
+   [
+    "φόβος",
+    "panic flight,, to flight,, panic fear,, fear,",
+    "φοβέω",
+    "put to flight,, terrify, alarm,, to frighten,"
+   ],
+   [
+    "φιλέω",
+    "love, regard with affection,, sexual love, fr",
+    "φίλος",
+    "beloved, dear,, dear, friend,, friends, kith "
+   ],
+   [
+    "νοσέω",
+    "to be sick, ail,, having suffered from the pl",
+    "νόσος",
+    "sickness, disease, plague,, distress, anguish"
+   ],
+   [
+    "πόλεμος",
+    "war,, battle, fight,, single combat,, war,, w",
+    "πολεμέω",
+    "to be at war, make war,, with, fight, do batt"
+   ]
+  ],
+  "out": [
+   [
+    "καλός",
+    "ka/los, o(, \n                  \n             ",
+    "καλέω",
+    "call, summon, they had been summoned, demand,"
+   ],
+   [
+    "ποιέω",
+    "make, do., make, produce,, h', made",
+    "ποιός",
+    "of a certain nature, kind,, quality,, such-an"
+   ],
+   [
+    "πωλέω",
+    "sell, offer for sale, sell, sold, to sell",
+    "πῶλος",
+    "foal, colt, filly, any young animal, ass,"
+   ],
+   [
+    "ἀσκέω",
+    "work, work curiously, form by art,, smoothed,",
+    "ἀσκός",
+    "skin, hide,, skin made into a bag,, wineskin,"
+   ],
+   [
+    "φιλέω",
+    "love, regard with affection,, sexual love, fr",
+    "φῖλος",
+    ", (Caria, written )."
+   ],
+   [
+    "αὐτός",
+    "self, him, her, it, the very one, the same., ",
+    "ἀϋτέω",
+    "cry, shout,, call to,, call on, call for,, ca"
+   ],
+   [
+    "αὐτός",
+    "self, him, her, it, the very one, the same., ",
+    "ἀϋτέω",
+    "cry, shout,, call to,, call on, call for,, ca"
+   ],
+   [
+    "ἄκρατος",
+    "unmixed, neat, of pure wine, strong, without ",
+    "ἀκρατέω",
+    "powerless, impotent, Aër., invalid, not havin"
+   ],
+   [
+    "ποιέω",
+    "make, do., make, produce,, h', made",
+    "ποῖος",
+    "of what kind?, what manner of, what sort, eve"
+   ],
+   [
+    "δοκέω",
+    "expect, think, suppose, imagine,, thought, me",
+    "δοκός",
+    "bearing-beam, main beam,, balk, beam,, bar, f"
+   ],
+   [
+    "ἄκρατος",
+    "unmixed, neat, of pure wine, strong, without ",
+    "ἀκρατέω",
+    "powerless, impotent, Aër., invalid, not havin"
+   ],
+   [
+    "ἀρκέω",
+    "ward off, keep off,, would, keep off, defend,",
+    "ἄρκος",
+    "bear,, bear-berry, Arctostaphylos Uva-ursi,"
+   ]
+  ],
+  "dis": [
+   [
+    "καλέω",
+    "call, summon, they had been summoned, demand,",
+    "καλός",
+    "ka/los, o(, \n                  \n             "
+   ],
+   [
+    "διάφορος",
+    "different, unlike,, differing from,, several,",
+    "διαφορέω",
+    "spread abroad, disperse,, carry away,, plunde"
+   ],
+   [
+    "ἄπιστος",
+    "not to be trusted,, not trusty, faithless,, m",
+    "ἀπιστέω",
+    "to be, disbelieve, distrust,, was distrusted,"
+   ],
+   [
+    "φόρος",
+    "that which is brought in by way of payment, t",
+    "φορέω",
+    "repeated, habitual, bear to and fro, bear alo"
+   ],
+   [
+    "εὔλογος",
+    "reasonable, sensible, it is reasonable that, ",
+    "εὐλογέω",
+    "speak well of, praise, deliver a panegyric up"
+   ],
+   [
+    "εὔλογος",
+    "reasonable, sensible, it is reasonable that, ",
+    "εὐλογέω",
+    "speak well of, praise, deliver a panegyric up"
+   ],
+   [
+    "εὔπορος",
+    "easy to pass, travel through, open ground, op",
+    "εὐπορέω",
+    "prosper, thrive, are wealthy, is successfully"
+   ],
+   [
+    "διαφορέω",
+    "spread abroad, disperse,, carry away,, plunde",
+    "διάφορος",
+    "different, unlike,, differing from,, several,"
+   ]
+  ]
+ },
+ {
+  "id": 26,
+  "name": "-ής adjective and -εια or -ία noun",
+  "why": "An adjective in -ής makes an abstract noun in -εια, or sometimes -ία, for its quality; the label adverb in the list is a mistake for adjective.",
+  "trap": "",
+  "pairs": 267,
+  "yes": 267,
+  "no": 0,
+  "split": 90,
+  "known": 153,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "ἀλήθεια",
+    "truth, lie, mere appearance, a lie, truth",
+    "ἀληθής",
+    "unconcealed, true, real, false, apparent, tru"
+   ],
+   [
+    "ἀλήθεια",
+    "truth, lie, mere appearance, a lie, truth",
+    "ἀληθής",
+    "unconcealed, true, real, false, apparent, tru"
+   ],
+   [
+    "ἀσθενής",
+    "without strength, weak,, feeble, sickly,, lea",
+    "ἀσθένεια",
+    "want of strength, weakness,, feebleness, sick"
+   ],
+   [
+    "ὑγιής",
+    "healthy, sound, to health,, sound,, 'sound, s",
+    "ὑγίεια",
+    "health, soundness, healthy states, conditions"
+   ],
+   [
+    "ἀσφαλής",
+    "not liable to fall, immovable, steadfast,, un",
+    "ἀσφάλεια",
+    "security against stumbling, falling,, steadfa"
+   ],
+   [
+    "συνήθεια",
+    "habitual intercourse, acquaintance, intimacy,",
+    "συνήθης",
+    "dwelling, living together, accustomed, used t"
+   ]
+  ],
+  "out": [],
+  "dis": [
+   [
+    "συνήθεια",
+    "habitual intercourse, acquaintance, intimacy,",
+    "συνήθης",
+    "dwelling, living together, accustomed, used t"
+   ],
+   [
+    "ἀσέβεια",
+    "ungodliness, impiety,, disloyalty to the Empe",
+    "ἀσεβής",
+    "ungodly, unholy, profane, sacrilegious,, agai"
+   ],
+   [
+    "ἐπιφάνεια",
+    "appearance, coming into light, view,, day-bre",
+    "ἐπιφανής",
+    "coming to light, coming suddenly into view, a"
+   ],
+   [
+    "ἐπιμέλεια",
+    "care bestowed upon, attention paid, attention",
+    "ἐπιμελής",
+    "careful, anxious about, careful, attentive, c"
+   ],
+   [
+    "εὐσεβής",
+    "pious, religious, dutiful, discharging sacred",
+    "εὐσέβεια",
+    "reverence towards the gods, parents, piety, f"
+   ],
+   [
+    "εὐγενής",
+    "well-born, a mark of nobility, noble-minded, ",
+    "εὐγένεια",
+    "nobility of birth, pure breeding, nobleness, "
+   ],
+   [
+    "συνήθεια",
+    "habitual intercourse, acquaintance, intimacy,",
+    "συνήθης",
+    "dwelling, living together, accustomed, used t"
+   ],
+   [
+    "ἀμαθία",
+    "ignorance, stupidity,, boorishness, lack of c",
+    "ἀμαθής",
+    "ignorant, stupid,, unmanageable,, without kno"
+   ]
+  ]
+ },
+ {
+  "id": 8,
+  "name": "Verb and -μα result noun",
+  "why": "A verb makes a noun in -μα for the thing done or produced, showing up as -ημα, -ωμα, -σμα or -ευμα according to the type of verb.",
+  "trap": "Nouns from καλέω look like they come from κλάω (break), as with ἐπίκλημα (accusation) / ἐπικλάω (bend).",
+  "pairs": 456,
+  "yes": 443,
+  "no": 13,
+  "split": 85,
+  "known": 245,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "νοσέω",
+    "to be sick, ail,, having suffered from the pl",
+    "νόσημα",
+    "disease,, passion, vice,, grievous affliction"
+   ],
+   [
+    "ἀξιόω",
+    "think, deem worthy,, think worthy of a reward",
+    "ἀξίωμα",
+    "that of which one is thought worthy, an honou"
+   ],
+   [
+    "στράτευμα",
+    "expedition, campaign, invasion, armament, arm",
+    "στρατεύω",
+    "advance with an army, fleet, wage war, they h"
+   ],
+   [
+    "ἐπιχειρέω",
+    "put one's hand to,, put one's hand to, set to",
+    "ἐπιχείρημα",
+    "undertaking, attempt,, enterprise,, base of o"
+   ],
+   [
+    "θεωρέω",
+    "to be a, to be sent to consult an oracle, to ",
+    "θεώρημα",
+    "sight, spectacle, festival, object of contemp"
+   ],
+   [
+    "φρονέω",
+    "to be minded,, have understanding, be wise, p",
+    "φρόνημα",
+    "mind, spirit,, thought, purpose, will,, thoug"
+   ]
+  ],
+  "out": [
+   [
+    "πλάζω",
+    "turn aside, away from, glanced off, balked, b",
+    "πλάσμα",
+    "anything formed, moulded, image, figure, piec"
+   ],
+   [
+    "ἐπιθέω",
+    "run upon, at, after, to be diffused over, run",
+    "ἐπίθημα",
+    "something put on, lid, cover, lids, slab"
+   ],
+   [
+    "ἐπιθέω",
+    "run upon, at, after, to be diffused over, run",
+    "ἐπίθεμα",
+    "cover, capital, remedy for, external applicat"
+   ],
+   [
+    "ἀναθέω",
+    "run up,, shoot up,, run up, rise,",
+    "ἀνάθεμα",
+    "anything dedicated,, anything devoted to evil"
+   ],
+   [
+    "πρόσχημα",
+    "that which is held before, that which is held",
+    "προσχέω",
+    "pour to, on, pour, on oneself, have poured on"
+   ],
+   [
+    "πέλω",
+    "come into existence, become, be, was, when on",
+    "πέλμα",
+    "sole of the foot, tips, sole of the shoe, sta"
+   ],
+   [
+    "ἐπικλάω",
+    "bend, bend double, broken, to be bruised, mov",
+    "ἐπίκλημα",
+    "accusation, charge"
+   ],
+   [
+    "ὑποθέω",
+    "make a secret attack,, cut in before,, suppla",
+    "ὑπόθημα",
+    "stand, base,"
+   ],
+   [
+    "προσρέω",
+    "flow towards a point, stream in, assemble, st",
+    "πρόσρημα",
+    "address, greeting, name, designation"
+   ],
+   [
+    "καταθέω",
+    "run down, run into port, make inroads, overru",
+    "κατάθεμα",
+    "accursed thing,, curse,"
+   ],
+   [
+    "ἔγκλημα",
+    "accusation, charge, matter of complaint, accu",
+    "ἐγκλάω",
+    "thwart, frustrate, break in, weak, to be bent"
+   ],
+   [
+    "ἐλύω",
+    "roll round, rolled, rolled up, crouching, coi",
+    "ἔλυμα",
+    "the stock of the plough"
+   ]
+  ],
+  "dis": [
+   [
+    "ἀξιόω",
+    "think, deem worthy,, think worthy of a reward",
+    "ἀξίωμα",
+    "that of which one is thought worthy, an honou"
+   ],
+   [
+    "φρονέω",
+    "to be minded,, have understanding, be wise, p",
+    "φρόνημα",
+    "mind, spirit,, thought, purpose, will,, thoug"
+   ],
+   [
+    "πληρόω",
+    "make full, fill full of,, to be filled full,,",
+    "πλήρωμα",
+    "that which fills, complement,, Aër., satiety,"
+   ],
+   [
+    "χαρίζω",
+    "give as sa gift, say/do something agreeable, ",
+    "χάρισμα",
+    "grace, favour,, NT, gift of God's grace,, fav"
+   ],
+   [
+    "οἰκέω",
+    "inhabit,, have, enjoy,, to be inhabited,, the",
+    "οἴκημα",
+    "dwelling-place,, building, house,, room, cham"
+   ],
+   [
+    "γεννάω",
+    "beget, parents, sprung, bring forth, bear, pr",
+    "γέννημα",
+    "that which is produced, born, child, product,"
+   ],
+   [
+    "φάντασμα",
+    "apparition, phantom,, vision, dream,, phenome",
+    "φαντάζω",
+    "make visible, present to the eye, mind,, dece"
+   ],
+   [
+    "κτίζω",
+    "people, build houses and cities in, found, bu",
+    "κτίσμα",
+    "colony, foundation, building"
+   ]
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Verb with ε, ει or α and an ο word in -ος, -ία or -ικός",
+  "why": "The same change to ο gives nouns and adjectives in -ος, such as τρόμος from τρέμω, and further words in -ία and -ικός built on them.",
+  "trap": "Many short roots differ only in this vowel without being related, as with λείχω (lick) / λόχος (ambush).",
+  "pairs": 198,
+  "yes": 157,
+  "no": 41,
+  "split": 63,
+  "known": 134,
+  "opus": [
+   8,
+   10
+  ],
+  "ex": [
+   [
+    "λέγω",
+    "gather, pick up; picking out stones for build",
+    "λόγος",
+    "word, reasoning, computation, reckoning, acco"
+   ],
+   [
+    "μόνος",
+    "alone, solitary, bereft of, without, only, on",
+    "μένω",
+    "stay, wait, stand fast, stay at home, stay wh"
+   ],
+   [
+    "λέγω",
+    "gather, pick up; picking out stones for build",
+    "λογικός",
+    "of, for speaking, speech, of speech, speech"
+   ],
+   [
+    "διαφέρω",
+    "carry over, across,, carry from one to anothe",
+    "διάφορος",
+    "different, unlike,, differing from,, several,"
+   ],
+   [
+    "μένω",
+    "stay, wait, stand fast, stay at home, stay wh",
+    "μόνος",
+    "alone, solitary, bereft of, without, only, on"
+   ],
+   [
+    "τρόπος",
+    "turn, direction, way,, way, manner, fashion, ",
+    "τρέπω",
+    "Studien zum griech. Perf., turn, direct, show"
+   ]
+  ],
+  "out": [
+   [
+    "πείθω",
+    "persuade, obey, obey, trust, prevail upon, pe",
+    "πόθος",
+    "longing, yearning, regret, yearning after, de"
+   ],
+   [
+    "τάσσω",
+    "draw up in order of battle, form, array, mars",
+    "τόσος",
+    "so great, so vast, so long, so many, so loud,"
+   ],
+   [
+    "βρόχος",
+    "noose, slip-knot, snare for birds, mesh, a ha",
+    "βρέχω",
+    "Acut.(Sp., wet, steep, shower, get wet"
+   ],
+   [
+    "πάσσω",
+    "sprinkle, laying, upon, sprinkle, sprinkle so",
+    "ποσός",
+    ""
+   ],
+   [
+    "κόρος",
+    "satiety, surfeit, gormandizing, the consequen",
+    "κείρω",
+    "kṛṇā´ti, caro, scieran, shear.):—cut short, s"
+   ],
+   [
+    "πέτομαι",
+    "fly, fell suddenly, dart, rush, fly!, make ha",
+    "ποτός",
+    "drunk, for drinking,, that which one drinks, "
+   ],
+   [
+    "πέλω",
+    "come into existence, become, be, was, when on",
+    "πολιά",
+    "greyness of hair,"
+   ],
+   [
+    "σκοπιά",
+    "lookout-place, hill-top, lookout-place, watch",
+    "σκέπω",
+    "ske/pw,= skepa/zw, only in pres. and impf., \n"
+   ],
+   [
+    "λείβω",
+    "pour, pour forth, make a libation of, let flo",
+    "λοβός",
+    "lobe of the ear, lobe of the liver, liver, lo"
+   ],
+   [
+    "παράλογος",
+    "beyond calculation, unexpected, unlooked for,",
+    "παραλέγω",
+    "pluck out superfluous hair, you have had your"
+   ],
+   [
+    "ἀνάσσω",
+    "to be lord, master,, to be lord, hold sway in",
+    "ἄνοσος",
+    "without sickness, healthy, sound,, untouchid "
+   ],
+   [
+    "ἄλογος",
+    "without, speechless,, without speech,, dies n",
+    "ἀλέγω",
+    "have a care, mind, heed, have, care, with goo"
+   ]
+  ],
+  "dis": [
+   [
+    "λέγω",
+    "gather, pick up; picking out stones for build",
+    "λόγος",
+    "word, reasoning, computation, reckoning, acco"
+   ],
+   [
+    "μόνος",
+    "alone, solitary, bereft of, without, only, on",
+    "μένω",
+    "stay, wait, stand fast, stay at home, stay wh"
+   ],
+   [
+    "μένω",
+    "stay, wait, stand fast, stay at home, stay wh",
+    "μόνος",
+    "alone, solitary, bereft of, without, only, on"
+   ],
+   [
+    "καταλέγω",
+    "lay down",
+    "κατάλογος",
+    "enrolment, register, catalogue, the catalogue"
+   ],
+   [
+    "τρόμος",
+    "trembling, quaking, quivering,, shiverings,",
+    "τρέμω",
+    "tremble, quake, quiver,, quivering in, shiver"
+   ],
+   [
+    "περίβολος",
+    "compassing, encircling, spires, coils, enclos",
+    "περιβάλλω",
+    "throw round, about, over, put on, over, put, "
+   ],
+   [
+    "νέμω",
+    "deal out, dispense,, distribute,, leave, pay,",
+    "νομικός",
+    "relating to laws,, resting on law,, conventio"
+   ],
+   [
+    "ἀμφιβάλλω",
+    "throw, put round,, put them on, put round one",
+    "ἀμφίβολος",
+    "put round, encompassing,, struck, attacked on"
+   ]
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Verb and -σις action noun",
+  "why": "A verb makes an action noun in -σις, and contract verbs lengthen their vowel first, giving -ησις from -έω and -άω and -ωσις from -όω.",
+  "trap": "Nouns from τίθημι and καλέω look like they come from θέω and κλάω, as with συγκατάθεσις (assent) / συγκαταθέω (make an inroad with).",
+  "pairs": 578,
+  "yes": 541,
+  "no": 37,
+  "split": 58,
+  "known": 441,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "κίνησις",
+    "motion, emotions, dance, movement, revolt",
+    "κινέω",
+    "set in motion, move, rock, set in motion, rem"
+   ],
+   [
+    "διαιρέω",
+    "take apart, cleave in twain, divide,, cut, op",
+    "διαίρεσις",
+    "divisibility,, dissection,, venesection,, sur"
+   ],
+   [
+    "αἱρέω",
+    "take with the hand, grasp, seize, to take, ha",
+    "αἵρεσις",
+    "taking, the taking by, acquisition, taking, r"
+   ],
+   [
+    "φρονέω",
+    "to be minded,, have understanding, be wise, p",
+    "φρόνησις",
+    "purpose, intention,, thought,, sense,, judgme"
+   ],
+   [
+    "ζητέω",
+    "seek, seek for, seeking, what is sought for, ",
+    "ζήτησις",
+    "seeking, search for, quest, searching, examin"
+   ],
+   [
+    "ἀλλοιόω",
+    "change, alter, represent as, become different",
+    "ἀλλοίωσις",
+    "difference, alteration, confusion of mind, va"
+   ]
+  ],
+  "out": [
+   [
+    "χρῆσις",
+    "employment, use, use, practice,, uses, advant",
+    "χρῄζω",
+    "want, lack, have need of,, needy, poor,, desi"
+   ],
+   [
+    "κρᾶσις",
+    "mixing, blending, modes of compounding, tempe",
+    "κράζω",
+    "croak, scream, shriek, cry, bawl, shout, to c"
+   ],
+   [
+    "ὑπόθεσις",
+    "proposal, proposed action,, intention, policy",
+    "ὑποθέω",
+    "make a secret attack,, cut in before,, suppla"
+   ],
+   [
+    "παραθέω",
+    "run beside, alongside, run along, run to one ",
+    "παράθεσις",
+    "juxtaposition, juxtaposition, com, addition, "
+   ],
+   [
+    "προσθέω",
+    "run towards, to",
+    "πρόσθεσις",
+    "application, the use of false, attachment, ad"
+   ],
+   [
+    "διάθεσις",
+    "placing in order, arrangement, disposition, c",
+    "διαθέω",
+    "run about, run to and fro,, spread,, shooting"
+   ],
+   [
+    "ἀλύω",
+    "to be deeply stirred, excited:, to be distrau",
+    "ἅλυσις",
+    "chain,, chains, bondage,, link"
+   ],
+   [
+    "στάσις",
+    "placing, setting, erection, standing stone, p",
+    "στάζω",
+    "drop, let fall, shed drop by drop, having, dr"
+   ],
+   [
+    "ἐπιθέω",
+    "run upon, at, after, to be diffused over, run",
+    "ἐπίθεσις",
+    "setting on its base, laying, putting on, appl"
+   ],
+   [
+    "ἀποθέω",
+    "run away,",
+    "ἀπόθεσις",
+    "laying up in store,, stored up,, preserving,,"
+   ],
+   [
+    "πλάζω",
+    "turn aside, away from, glanced off, balked, b",
+    "πλάσις",
+    "moulding, conformation, Rev.Ét.Anc., training"
+   ],
+   [
+    "ἐπικλάω",
+    "bend, bend double, broken, to be bruised, mov",
+    "ἐπίκλησις",
+    "surname, additional name, by surname, call al"
+   ]
+  ],
+  "dis": [
+   [
+    "ἀναπαύω",
+    "make to cease, stop, hinder from, give, rest,",
+    "ἀνάπαυσις",
+    "repose, rest,, relaxation, recreation,, rest "
+   ],
+   [
+    "ἐπιδέω",
+    "bind, fasten on, have, fastened, bind up, ban",
+    "ἐπίδεσις",
+    "bandaging, binding"
+   ],
+   [
+    "φράζω",
+    "point out, show, say, tell,, show the way to,",
+    "φράσις",
+    "speech,, way of speaking, expression,, style,"
+   ],
+   [
+    "ἀξιόω",
+    "think, deem worthy,, think worthy of a reward",
+    "ἀξίωσις",
+    "thinking worthy,, deeming, fit, being thought"
+   ],
+   [
+    "ἐκθέω",
+    "run out, make a sally,, fly out,, rush, hurry",
+    "ἔκθεσις",
+    "exposure,, the putting out, exhibition,, sett"
+   ],
+   [
+    "καταπαύω",
+    "put an end to, stop, bring to a close, conclu",
+    "κατάπαυσις",
+    "stopping, putting down, deposing, deposition,"
+   ],
+   [
+    "σύνθεσις",
+    "putting together, composition, combination, s",
+    "συνθέω",
+    "run together with, go along with, go smoothly"
+   ],
+   [
+    "ἀνέω",
+    ", ( ), , Gr. , prob. in ( codd.). Cf.",
+    "ἄνεσις",
+    "loosening, relaxing,, thaw,, ebb, remission, "
+   ]
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Verb and -ικός or -τικός adjective",
+  "why": "An adjective in -τικός means able or inclined to do what the verb says, while plain -ικός often shares a noun with an -έω or -εύω verb.",
+  "trap": "Adjectives from compounds of τίθημι look like they come from θέω (run), as with συνθετικός (skilled in putting together) / συνθέω (run together).",
+  "pairs": 419,
+  "yes": 396,
+  "no": 23,
+  "split": 57,
+  "known": 325,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "ποιέω",
+    "make, do., make, produce,, h', made",
+    "ποιητικός",
+    "capable of making, creative, productive,, act"
+   ],
+   [
+    "βασιλεύω",
+    "to be king, rule, reign,, was king, reigned a",
+    "βασιλικός",
+    "royal, kingly,, truly kingly,, art of ruling,"
+   ],
+   [
+    "θεωρέω",
+    "to be a, to be sent to consult an oracle, to ",
+    "θεωρητικός",
+    "able to perceive, contemplative, speculative,"
+   ],
+   [
+    "πολεμέω",
+    "to be at war, make war,, with, fight, do batt",
+    "πολεμικός",
+    "of, for war,, most fit for service,, the art "
+   ],
+   [
+    "κινέω",
+    "set in motion, move, rock, set in motion, rem",
+    "κινητικός",
+    "of, for putting in motion, motor, spontaneous"
+   ],
+   [
+    "πολιτικός",
+    "of, for,, relating to citizens,, ager publicu",
+    "πολιτεύω",
+    "to be a citizen, freeman, live in a free stat"
+   ]
+  ],
+  "out": [
+   [
+    "ὑποθέω",
+    "make a secret attack,, cut in before,, suppla",
+    "ὑποθετικός",
+    "hypothetical,, belonging to the subject,, sug"
+   ],
+   [
+    "ἐνδέω",
+    "bind in, on, to, bound, fast, having packed",
+    "ἔνδικος",
+    "according to right, just, legitimate, truth, "
+   ],
+   [
+    "ἐπινεύω",
+    "—nod to, nod, assent, did'st approve, sanctio",
+    "ἐπίνικος",
+    ", cf. (dub.l.):  (sc. , , (pl.)."
+   ],
+   [
+    "ἐνδέω",
+    "bind in, on, to, bound, fast, having packed",
+    "ἔνδικος",
+    "according to right, just, legitimate, truth, "
+   ],
+   [
+    "πλάζω",
+    "turn aside, away from, glanced off, balked, b",
+    "πλαστικός",
+    "fit for moulding, plastic, of moulding, plast"
+   ],
+   [
+    "κυνέω",
+    "kiss, bill",
+    "κυνικός",
+    "dog-like, unilateral facial paralysis, of the"
+   ],
+   [
+    "ὑποδέω",
+    "bind, fasten under,, underbind, shoe,, bind u",
+    "ὑπόδικος",
+    "brought to trial, liable to be tried,, liable"
+   ],
+   [
+    "ἔκδικος",
+    "lawless, unjust,, maintaining the right, aven",
+    "ἐκδέω",
+    "bind so as to hang from, fasten to, on,, boun"
+   ],
+   [
+    "ὑστερέω",
+    "to be behind, later, come late,, occur later,",
+    "ὑστερικός",
+    "suffering in the womb, hysterical,, passio hy"
+   ],
+   [
+    "πωλέω",
+    "sell, offer for sale, sell, sold, to sell",
+    "πωλικός",
+    "of foals, fillies, young horses, drawn by you"
+   ],
+   [
+    "αὐλέω",
+    "play on the flute,, play, to be played on the",
+    "αὐλικός",
+    "of the court, courtier-like,, courtier,"
+   ],
+   [
+    "σκέπω",
+    "ske/pw,= skepa/zw, only in pres. and impf., \n",
+    "σκεπτικός",
+    "thoughtful, reflective, philosophers who asse"
+   ]
+  ],
+  "dis": [
+   [
+    "ποιέω",
+    "make, do., make, produce,, h', made",
+    "ποιητικός",
+    "capable of making, creative, productive,, act"
+   ],
+   [
+    "θεωρέω",
+    "to be a, to be sent to consult an oracle, to ",
+    "θεωρητικός",
+    "able to perceive, contemplative, speculative,"
+   ],
+   [
+    "ἐρίζω",
+    "strive, wrangle, quarrel,, contend, sophistic",
+    "ἐριστικός",
+    "eager for strife, battle,, involving a contes"
+   ],
+   [
+    "γυμνάζω",
+    "train naked, train in gymnastic exercise, tra",
+    "γυμναστικός",
+    "fond of athletic exercises, skilled in them,,"
+   ],
+   [
+    "ὁράω",
+    "Inscr. destombeaux des rois, I know,, a)ware.",
+    "ὁρατικός",
+    "able to see,, the power of sight,, in the eye"
+   ],
+   [
+    "σκέπω",
+    "ske/pw,= skepa/zw, only in pres. and impf., \n",
+    "σκεπτικός",
+    "thoughtful, reflective, philosophers who asse"
+   ],
+   [
+    "πληθύνω",
+    "increase, multiply,, abounds,, make multiple,",
+    "πληθυντικός",
+    "plural,, in the plural,"
+   ],
+   [
+    "αὐλέω",
+    "play on the flute,, play, to be played on the",
+    "αὐλητικός",
+    "of, for the flute,, used for making flutes,, "
+   ]
+  ]
+ },
+ {
+  "id": 23,
+  "name": "-ίζω or -άζω verb from a noun, adjective or -έω verb",
+  "why": "Verbs in -ίζω and -άζω are made freely from nouns and adjectives, often meaning to make or treat as such, and may stand beside an -έω verb meaning to be in that state.",
+  "trap": "The verb may come from a different word with the same beginning, as with μαστός (breast) / μαστίζω (whip, from μάστιξ).",
+  "pairs": 465,
+  "yes": 429,
+  "no": 36,
+  "split": 57,
+  "known": 390,
+  "opus": [
+   8,
+   10
+  ],
+  "ex": [
+   [
+    "νομίζω",
+    "use customarily, practise,, to have, in commo",
+    "νόμος",
+    "that which is in habitual practice, use, poss"
+   ],
+   [
+    "χωρίζω",
+    "separate, divide,, exclude,, the Separators,,",
+    "χωρέω",
+    "go away together"
+   ],
+   [
+    "ἀνάγκη",
+    "force, constraint, necessity,, perforce, of n",
+    "ἀναγκάζω",
+    "force, compel,, to be forced, constrain, I wa"
+   ],
+   [
+    "σπουδάζω",
+    "to be busy, eager, make haste . ., wast eager",
+    "σπουδή",
+    "haste, speed, haste, haste, I am hastening, i"
+   ],
+   [
+    "κατασκευή",
+    "preparation, preparing for, construction, fit",
+    "κατασκευάζω",
+    "equip, furnish fully with . ., with, furnish,"
+   ],
+   [
+    "παρασκευάζω",
+    "get ready, prepare, hold ready, fit out and p",
+    "παρασκευή",
+    "preparation, to be prepared, preparation, pre"
+   ]
+  ],
+  "out": [
+   [
+    "στενός",
+    "narrow, a narrow space, narrows, straits, str",
+    "στενάζω",
+    "sigh deeply, sigh, groan, in, utteredst thou,"
+   ],
+   [
+    "ἄπονος",
+    "without toil, trouble,, easiest,, costing, no",
+    "ἀπονίζω",
+    "wash off,, wash off from oneself,, wash clean"
+   ],
+   [
+    "ἄπονος",
+    "without toil, trouble,, easiest,, costing, no",
+    "ἀπονίζω",
+    "wash off,, wash off from oneself,, wash clean"
+   ],
+   [
+    "μῆδος",
+    "counsels, plans, arts, prudence, cunning, pla",
+    "μηδίζω",
+    "side with the Medes"
+   ],
+   [
+    "ἅλιος",
+    "of the sea, sea, sea",
+    "ἁλίζω",
+    "gather together, assemble, collect, meet toge"
+   ],
+   [
+    "ἀπονέω",
+    "unload, throw off a load from,",
+    "ἀπονίζω",
+    "wash off,, wash off from oneself,, wash clean"
+   ],
+   [
+    "μαστός",
+    "b,, the man's breast, the woman's:— breast, a",
+    "μαστίζω",
+    "whip, flog, whipped, stimulate"
+   ],
+   [
+    "πόλος",
+    "piuot, axis, axis of the celestial sphere,, p",
+    "πολίζω",
+    "build a city, build,, build for oneself,, bui"
+   ],
+   [
+    "πολίζω",
+    "build a city, build,, build for oneself,, bui",
+    "πολέω",
+    "go about, range ouer, haunt,, revolve,, turn "
+   ],
+   [
+    "πολίζω",
+    "build a city, build,, build for oneself,, bui",
+    "πολιός",
+    "grey, grizzled, grisly,, 1G, grey, greyhaired"
+   ],
+   [
+    "ἀφορίζω",
+    "mark off by boundaries,, marked out by bounda",
+    "ἄφορος",
+    "not bearing, barren,, barren,, causing barren"
+   ],
+   [
+    "μῦρος",
+    "mu=ros, o(, a kind of sea-eel, \n             ",
+    "μυρίζω",
+    "rub with ointment, unguent, anoint, anoint on"
+   ]
+  ],
+  "dis": [
+   [
+    "χωρίζω",
+    "separate, divide,, exclude,, the Separators,,",
+    "χωρέω",
+    "go away together"
+   ],
+   [
+    "ἀκμάζω",
+    "to be in full bloom, at the prime, flourish, ",
+    "ἀκμή",
+    "point, edge, edge, hands, feet, pointed"
+   ],
+   [
+    "χῶρος",
+    "a definite space, piece of ground, place,, sp",
+    "χωρίζω",
+    "separate, divide,, exclude,, the Separators,,"
+   ],
+   [
+    "ὁρίζω",
+    "divide, separate from, as a border, boundary,",
+    "ὅριος",
+    "of boundaries,, guardian of boundaries and la"
+   ],
+   [
+    "χρόνιος",
+    "after a long time, late,, after a long time,,",
+    "χρονίζω",
+    "spend time,, last, continue,, persevere, take"
+   ],
+   [
+    "μακάριος",
+    "blessed, happy, my good sir, my dear sir, O h",
+    "μακαρίζω",
+    "bless, deem, pronounce happy, congratulate, f"
+   ],
+   [
+    "ξένιος",
+    "belonging to friendship and hospitality, hosp",
+    "ξενίζω",
+    "receive, entertain as a guest,, to present wi"
+   ],
+   [
+    "καταδικάζω",
+    "give judgement, sentence against, condemn, ge",
+    "καταδίκη",
+    "judgement given against, sentence, damages, f"
+   ]
+  ]
+ },
+ {
+  "id": 29,
+  "name": "-ιος adjective beside an -ος adjective or bare noun",
+  "why": "The ending -ιος can extend an existing adjective or be added directly to a noun, as in -τήριος from -τήρ.",
+  "trap": "Compounds with a preposition often match a word of different origin, as with ἐπόψιος (in full view) / ἔποψ (hoopoe).",
+  "pairs": 176,
+  "yes": 154,
+  "no": 22,
+  "split": 54,
+  "known": 111,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "αἰών",
+    "a)i+w/n \n               [a_], \n              ",
+    "αἰώνιος",
+    "lasting for an age, perpetual, eternal, 2 Ep."
+   ],
+   [
+    "σωτήρ",
+    "saviour, deliverer, a preserver from, BMus. C",
+    "σωτήριος",
+    "saving, delivering, betokening recovery, to p"
+   ],
+   [
+    "δῆμος",
+    "district, country, land,, the land, people, i",
+    "δημόσιος",
+    "belonging to the people, state,, fiscus, stat"
+   ],
+   [
+    "φίλιος",
+    "friendly,, friendly to, friendly,, friendly, ",
+    "φίλος",
+    "beloved, dear,, dear, friend,, friends, kith "
+   ],
+   [
+    "ὑστεραῖος",
+    "following, next,, following, morrow, later, s",
+    "ὑστέρα",
+    "womb,, ovary, the upper, protruding, úttaras"
+   ],
+   [
+    "δῆμος",
+    "district, country, land,, the land, people, i",
+    "δημόσιος",
+    "belonging to the people, state,, fiscus, stat"
+   ]
+  ],
+  "out": [
+   [
+    "ἀνάξιος",
+    "unworthy, not deemed, held worthy;, too good ",
+    "ἄναξ",
+    "lord, master,, sons, brothers of kings, lord,"
+   ],
+   [
+    "παλαιός",
+    "old in years, aged, a dotard, of old date, an",
+    "πάλα",
+    "nugget"
+   ],
+   [
+    "ἄναξ",
+    "lord, master,, sons, brothers of kings, lord,",
+    "ἀνάξιος",
+    "unworthy, not deemed, held worthy;, too good "
+   ],
+   [
+    "ἀνόσιος",
+    "unholy, profane,, with all the rites unpaid,,",
+    "ἄνοσος",
+    "without sickness, healthy, sound,, untouchid "
+   ],
+   [
+    "ἀνόσιος",
+    "unholy, profane,, with all the rites unpaid,,",
+    "ἄνοσος",
+    "without sickness, healthy, sound,, untouchid "
+   ],
+   [
+    "δημόσιος",
+    "belonging to the people, state,, fiscus, stat",
+    "δημός",
+    "fat,, with fat, and fat"
+   ],
+   [
+    "ἄπαις",
+    "childless,, childless, without, yet children ",
+    "ἀπαίσιος",
+    "ill-omened,"
+   ],
+   [
+    "ἕρμα",
+    "prop, support, props, prop, stay, a foundatio",
+    "ἑρμαῖος",
+    "called after, of, Lyra,, gainful,"
+   ],
+   [
+    "ῥύσιος",
+    "delivering, saving",
+    "ῥυσός",
+    "shrivelled, wrinkled, wrinkled"
+   ],
+   [
+    "ἐπάκτιος",
+    "on the strand, shore,",
+    "ἐπακτός",
+    "brought in,, Aër., brought in from abroad, im"
+   ],
+   [
+    "ἥμερος",
+    "tame, cultivated, cultivated, reclaimed, Aër.",
+    "ἡμέριος",
+    "lasting but a day, mortals, daily"
+   ],
+   [
+    "ἐτεός",
+    "true, genuine, true, in truth, verily, rightl",
+    "ἔτειος",
+    "yearly, annual,, of the year,, yearly board o"
+   ]
+  ],
+  "dis": [
+   [
+    "δῆμος",
+    "district, country, land,, the land, people, i",
+    "δημόσιος",
+    "belonging to the people, state,, fiscus, stat"
+   ],
+   [
+    "φίλιος",
+    "friendly,, friendly to, friendly,, friendly, ",
+    "φίλος",
+    "beloved, dear,, dear, friend,, friends, kith "
+   ],
+   [
+    "δῆμος",
+    "district, country, land,, the land, people, i",
+    "δημόσιος",
+    "belonging to the people, state,, fiscus, stat"
+   ],
+   [
+    "μακάριος",
+    "blessed, happy, my good sir, my dear sir, O h",
+    "μάκαρ",
+    "blessed, happy, the blessed ones, gods, blest"
+   ],
+   [
+    "ξένιος",
+    "belonging to friendship and hospitality, hosp",
+    "ξένος",
+    "guest-friend,, guest,, visitor,, guests, host"
+   ],
+   [
+    "οὐράνιος",
+    "heavenly, dwelling in heaven, the goddesses, ",
+    "οὐρανός",
+    "heaven, vault, firmament of heaven, sky, heav"
+   ],
+   [
+    "πέτρα",
+    "rock, cliffs, ledges, rocks, rocky peak, ridg",
+    "πετραῖος",
+    "of a rock, living on, among the rocks, rock, "
+   ],
+   [
+    "ἑδραῖος",
+    "sitting, sedentary, on which the rider sits, ",
+    "ἕδρα",
+    "sitting-place, seat, chair, stool, bench, sea"
+   ]
+  ]
+ },
+ {
+  "id": 28,
+  "name": "-ιος, -ειος or -αῖος adjective from a base word",
+  "why": "A noun, or a number word such as δεύτερος, makes an adjective in -ιος, -ειος or -αῖος meaning belonging to it or connected with it.",
+  "trap": "A short base can be mistaken for another word, as with εἰκαῖος (random, from εἰκῇ) / εἰκός (likely).",
+  "pairs": 258,
+  "yes": 241,
+  "no": 17,
+  "split": 47,
+  "known": 209,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "ἀνάγκη",
+    "force, constraint, necessity,, perforce, of n",
+    "ἀναγκαῖος",
+    "of, with,, by force:, constraining, applying "
+   ],
+   [
+    "πόλεμος",
+    "war,, battle, fight,, single combat,, war,, w",
+    "πολέμιος",
+    "of, belonging to war,, Expl.Arch. de Délos, w"
+   ],
+   [
+    "οἰκεῖος",
+    "in, of the house,, of, for household affairs,",
+    "οἶκος",
+    "house,, built houses,, any dwelling-place,, c"
+   ],
+   [
+    "δίκη",
+    "custom, usage,, way, the way,, like, normal c",
+    "δίκαιος",
+    "observant of custom, rule,, of social rule, w"
+   ],
+   [
+    "τέλος",
+    "coming to pass, performance, consummation, fu",
+    "τέλειος",
+    "perfect, entire, without spot, blemish, perfe"
+   ],
+   [
+    "ἀρχή",
+    "beginning, origin,, a foundation,, source, th",
+    "ἀρχαῖος",
+    "from the beginning, origin:, ancient,, firm f"
+   ]
+  ],
+  "out": [
+   [
+    "μυρίος",
+    "numberless, countless, infinite, measureless,",
+    "μῦρος",
+    "mu=ros, o(, a kind of sea-eel, \n             "
+   ],
+   [
+    "πόλος",
+    "piuot, axis, axis of the celestial sphere,, p",
+    "πολιός",
+    "grey, grizzled, grisly,, 1G, grey, greyhaired"
+   ],
+   [
+    "ἐκτός",
+    "without, outside, out of, far from, beyond, b",
+    "ἑκταῖος",
+    "on the sixth day,"
+   ],
+   [
+    "δημός",
+    "fat,, with fat, and fat",
+    "δήμιος",
+    "belonging to the people,, elected by the peop"
+   ],
+   [
+    "ἑκτός",
+    "qualities",
+    "ἑκταῖος",
+    "on the sixth day,"
+   ],
+   [
+    "ἀσκός",
+    "skin, hide,, skin made into a bag,, wineskin,",
+    "ἄσκιος",
+    "unshaded,, shadowless,, dull,"
+   ],
+   [
+    "ἕλειος",
+    "of the marsh, meadow, marsh, Aër., of the mea",
+    "ἔλεος",
+    "pity, mercy, compassion, pity for, object of "
+   ],
+   [
+    "ἕλειος",
+    "of the marsh, meadow, marsh, Aër., of the mea",
+    "ἐλεός",
+    "kitchen table, dresser, owl"
+   ],
+   [
+    "εἰκός",
+    "like truth, likely, probable, reasonable, lik",
+    "εἰκαῖος",
+    "without aim, purpose, random, purposeless, us"
+   ],
+   [
+    "ἄρκιος",
+    "to be relied on, sure, certain,, hope, certai",
+    "ἄρκος",
+    "bear,, bear-berry, Arctostaphylos Uva-ursi,"
+   ],
+   [
+    "καίριος",
+    "in, at the right place, a vital part, mortal,",
+    "καῖρος",
+    "row of thrums, ravel, make fast these threads"
+   ],
+   [
+    "καίριος",
+    "in, at the right place, a vital part, mortal,",
+    "καῖρος",
+    "row of thrums, ravel, make fast these threads"
+   ]
+  ],
+  "dis": [
+   [
+    "πόλεμος",
+    "war,, battle, fight,, single combat,, war,, w",
+    "πολέμιος",
+    "of, belonging to war,, Expl.Arch. de Délos, w"
+   ],
+   [
+    "οἰκεῖος",
+    "in, of the house,, of, for household affairs,",
+    "οἶκος",
+    "house,, built houses,, any dwelling-place,, c"
+   ],
+   [
+    "δίκη",
+    "custom, usage,, way, the way,, like, normal c",
+    "δίκαιος",
+    "observant of custom, rule,, of social rule, w"
+   ],
+   [
+    "ἀρχή",
+    "beginning, origin,, a foundation,, source, th",
+    "ἀρχαῖος",
+    "from the beginning, origin:, ancient,, firm f"
+   ],
+   [
+    "οὐράνιος",
+    "heavenly, dwelling in heaven, the goddesses, ",
+    "οὐρανός",
+    "heaven, vault, firmament of heaven, sky, heav"
+   ],
+   [
+    "ἄγριος",
+    "living in the fields, wild, savage., wild, li",
+    "ἀγρός",
+    "field, fields, lands, farm, tilled land, coun"
+   ],
+   [
+    "οἶκος",
+    "house,, built houses,, any dwelling-place,, c",
+    "οἰκεῖος",
+    "in, of the house,, of, for household affairs,"
+   ],
+   [
+    "νότος",
+    "south wind, south, south-west quarter,, south",
+    "νότιος",
+    "moist, damp, rainy,, damp, the water,, bringi"
+   ]
+  ]
+ },
+ {
+  "id": 38,
+  "name": "Verb with ε (or βάλλω) and -ή or -ά noun with ο",
+  "why": "A verb with ε in its stem changes it to ο in an action noun in -ή or -ά, and βάλλω likewise gives -βολή.",
+  "trap": "Short uncompounded words can match by chance, as with φέβομαι (flee) / φόβη (lock of hair).",
+  "pairs": 154,
+  "yes": 148,
+  "no": 6,
+  "split": 47,
+  "known": 140,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "διαφορά",
+    "moving hither and thither,, moves,, dislocati",
+    "διαφέρω",
+    "carry over, across,, carry from one to anothe"
+   ],
+   [
+    "μεταβολή",
+    "change, changing, exchange, barter, traffic, ",
+    "μεταβάλλω",
+    "throw into a different position, turn quickly"
+   ],
+   [
+    "τρέφω",
+    "thicken, congeal, curdle, curdle, congeal,, c",
+    "τροφή",
+    "nourishment, food,, the means of maintaining,"
+   ],
+   [
+    "φέρω",
+    "fero,, beran,, bhárati, náśati, nanciscor,",
+    "φορά",
+    "an act,, carrying,, to carry thee,, their arm"
+   ],
+   [
+    "συμφέρω",
+    "bring together, gather, collect, bring togeth",
+    "συμφορά",
+    "bringing together, collecting, conjunction, c"
+   ],
+   [
+    "μένω",
+    "stay, wait, stand fast, stay at home, stay wh",
+    "μονή",
+    "abiding, tarrying, delay, tarry, persistence,"
+   ]
+  ],
+  "out": [
+   [
+    "σκοπή",
+    "lookout-place, watchtower, observatory, look-",
+    "σκέπω",
+    "ske/pw,= skepa/zw, only in pres. and impf., \n"
+   ],
+   [
+    "ἐνέπω",
+    "tell, tell of,, couldst tell, tell, the tale ",
+    "ἐνοπή",
+    "ear-ring,"
+   ],
+   [
+    "κέλλω",
+    "drive on, run, to land, put, to shore, cause ",
+    "κόλλα",
+    "glue, flour-paste"
+   ],
+   [
+    "φέβομαι",
+    "to be put to flight, flee in terror,, flee fr",
+    "φόβη",
+    "lock, curl of hair,, locks,, mane, leafage, f"
+   ],
+   [
+    "θέρω",
+    "heat, make hot, become hot, warm, at, warm yo",
+    "θορή",
+    "qorh/, h(, \n                  \n              "
+   ],
+   [
+    "ἐπιπολή",
+    "surface,, on the top, uppermost, superficial,",
+    "ἐπιπάλλω",
+    "brandish at, against"
+   ]
+  ],
+  "dis": [
+   [
+    "μεταβολή",
+    "change, changing, exchange, barter, traffic, ",
+    "μεταβάλλω",
+    "throw into a different position, turn quickly"
+   ],
+   [
+    "ὑπεροχή",
+    "projection, prominence,, prominent points,, t",
+    "ὑπερέχω",
+    "hold over,, held, over, holding, up out of"
+   ],
+   [
+    "παραβάλλω",
+    "throw beside, by, throw to, add, thrown, befo",
+    "παραβολή",
+    "juxtaposition, comparison, juxtaposition, com"
+   ],
+   [
+    "ἐπιβάλλω",
+    "throw, cast upon, throwing on more and more, ",
+    "ἐπιβολή",
+    "throwing, laying, on, affixing, a fray"
+   ],
+   [
+    "διαβολή",
+    "false accusation, slander,, them,, it slander",
+    "διαβάλλω",
+    "throw, carry over, across,, pass over, cross,"
+   ],
+   [
+    "βάλλω",
+    "throw, throw so as to hit, hit, striking, smo",
+    "βολή",
+    "throw, stroke, wound, shafts of love,, stroke"
+   ],
+   [
+    "ὑποδέχομαι",
+    "receive into one's house, welcome,, received,",
+    "ὑποδοχή",
+    "reception,, reception, entertainment, hospita"
+   ],
+   [
+    "ἐμβάλλω",
+    "throw in, let, fall into, throw, to",
+    "ἐμβολή",
+    "putting in, putting into, setting, reduction,"
+   ]
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Noun or adjective and its -ικός adjective",
+  "why": "The ending -ικός is added to a noun or adjective to mean connected with it, and nouns in -μα show their full stem, giving -ματικός.",
+  "trap": "The -ικός word may come from a different noun with the same beginning, as with αὐλικός (of the court, from αὐλή) / αὐλός (pipe).",
+  "pairs": 499,
+  "yes": 484,
+  "no": 15,
+  "split": 45,
+  "known": 378,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "λόγος",
+    "word, reasoning, computation, reckoning, acco",
+    "λογικός",
+    "of, for speaking, speech, of speech, speech"
+   ],
+   [
+    "αἰσθητός",
+    "sensible, perceptible, object of sensation, p",
+    "αἰσθητικός",
+    "of, for sense-perception, sensitive, percepti"
+   ],
+   [
+    "ἰατρός",
+    "one who heals, physician, surgeon, midwife",
+    "ἰατρικός",
+    "of, for an, for maintenance of doctor, medica"
+   ],
+   [
+    "σῶμα",
+    "body, dead body, corpse, living body, life, l",
+    "σωματικός",
+    "of, for the body, bodily, bodily, corporeal, "
+   ],
+   [
+    "μάθημα",
+    "that which is learnt, lesson, learning, knowl",
+    "μαθηματικός",
+    "fond of learning, scientific, mathematical, m"
+   ],
+   [
+    "πνεῦμα",
+    "blast, wind,, leeward, wind,, air,, breeze",
+    "πνευματικός",
+    "of wind, air,, moved by wind,, of the nature "
+   ]
+  ],
+  "out": [
+   [
+    "θυμικός",
+    "high-spirited, irascible",
+    "θύμος",
+    "qu/mos (A), o(, \n                  \n         "
+   ],
+   [
+    "ὀπτός",
+    "roasted, broiled,, roast,, baked,, baked, bur",
+    "ὀπτικός",
+    "of, for sight, the theory of the laws of sigh"
+   ],
+   [
+    "μανικός",
+    "of, for madness, mad, madwoman's, madness, sy",
+    "μανός",
+    "loose, open in texture, rare, rare, sparse, i"
+   ],
+   [
+    "πηλός",
+    "clay, earth, clay, earth, clay, mud, mire",
+    "πηλίκος",
+    "how great, large?, of what, magnitude, quantu"
+   ],
+   [
+    "αὐλή",
+    "open court, courtyard,, steading, court, quad",
+    "αὐλητικός",
+    "of, for the flute,, used for making flutes,, "
+   ],
+   [
+    "ἐκτός",
+    "without, outside, out of, far from, beyond, b",
+    "ἑκτικός",
+    "formed by, forming habit, as a matter of habi"
+   ],
+   [
+    "ἕκτος",
+    "sixth",
+    "ἑκτικός",
+    "formed by, forming habit, as a matter of habi"
+   ],
+   [
+    "μανικός",
+    "of, for madness, mad, madwoman's, madness, sy",
+    "μανός",
+    "loose, open in texture, rare, rare, sparse, i"
+   ],
+   [
+    "ἑκτός",
+    "qualities",
+    "ἑκτικός",
+    "formed by, forming habit, as a matter of habi"
+   ],
+   [
+    "εἰκάς",
+    "twentieth day of the month, the last ten days",
+    "εἰκαστικός",
+    "able to represent, copying, portraying, able,"
+   ],
+   [
+    "ψῦχος",
+    "cold,, winter-time,, frosts, cold weather,, c",
+    "ψυχικός",
+    "of the soul, life, spiritual,, of life,, hear"
+   ],
+   [
+    "ἄνοος",
+    "without understanding, silly,, without wit,",
+    "ἄνοικος",
+    "houseless, homeless,"
+   ]
+  ],
+  "dis": [
+   [
+    "μάθημα",
+    "that which is learnt, lesson, learning, knowl",
+    "μαθηματικός",
+    "fond of learning, scientific, mathematical, m"
+   ],
+   [
+    "πνεῦμα",
+    "blast, wind,, leeward, wind,, air,, breeze",
+    "πνευματικός",
+    "of wind, air,, moved by wind,, of the nature "
+   ],
+   [
+    "γραμματικός",
+    "knowing one's letters, a good scholar, engrav",
+    "γράμμα",
+    "that which is drawn, lines of a drawing, pict"
+   ],
+   [
+    "πάθη",
+    "passive state, what is done, happens, what ha",
+    "παθητικός",
+    "capable of emotion, capable of feeling, sensu"
+   ],
+   [
+    "ἀρχός",
+    "leader, chief,, ruler,, dux Orientis,, the re",
+    "ἀρχικός",
+    "of, for rule, royal,, official,, presents dem"
+   ],
+   [
+    "δόγμα",
+    "that which seems to one, opinion, belief,, do",
+    "δογματικός",
+    "of, for doctrines, didactic,, who go by gener"
+   ],
+   [
+    "ἔρις",
+    "strife, quarrel, contention, battle-strife,, ",
+    "ἐριστικός",
+    "eager for strife, battle,, involving a contes"
+   ],
+   [
+    "πνεῦμα",
+    "blast, wind,, leeward, wind,, air,, breeze",
+    "πνευματικός",
+    "of wind, air,, moved by wind,, of the nature "
+   ]
+  ]
+ },
+ {
+  "id": 17,
+  "name": "-ητος and plain -ος adjectives",
+  "why": "Beside a simple adjective in -ος there may be a longer one in -ητος made through a verb, often with nearly the same meaning.",
+  "trap": "Short words match different roots by chance, as with αἰνητός (praised) / αἰνός (dread).",
+  "pairs": 87,
+  "yes": 78,
+  "no": 9,
+  "split": 42,
+  "known": 49,
+  "opus": [
+   8,
+   10
+  ],
+  "ex": [
+   [
+    "φίλος",
+    "beloved, dear,, dear, friend,, friends, kith ",
+    "φιλητός",
+    "to be loved, worthy of love,, objects of love"
+   ],
+   [
+    "εὔλογος",
+    "reasonable, sensible, it is reasonable that, ",
+    "εὐλογητός",
+    "blessed"
+   ],
+   [
+    "εὔλογος",
+    "reasonable, sensible, it is reasonable that, ",
+    "εὐλογητός",
+    "blessed"
+   ],
+   [
+    "φορός",
+    "bearing:, bringing on one's way, forwarding;,",
+    "φορητός",
+    "borne, carried,, to be carried, moveable,, co"
+   ],
+   [
+    "ἄμετρος",
+    "without, beyond measure, immense,, immoderate",
+    "ἀμέτρητος",
+    "immeasurable, immense,, inexhaustible,, unnum"
+   ],
+   [
+    "ἄμετρος",
+    "without, beyond measure, immense,, immoderate",
+    "ἀμέτρητος",
+    "immeasurable, immense,, inexhaustible,, unnum"
+   ]
+  ],
+  "out": [
+   [
+    "ποιός",
+    "of a certain nature, kind,, quality,, such-an",
+    "ποιητός",
+    "made,, well made,, made,, cultivated,, self-i"
+   ],
+   [
+    "ποιητός",
+    "made,, well made,, made,, cultivated,, self-i",
+    "ποῖος",
+    "of what kind?, what manner of, what sort, eve"
+   ],
+   [
+    "ποτός",
+    "drunk, for drinking,, that which one drinks, ",
+    "ποτητός",
+    "flying, winged, fowls, birds,"
+   ],
+   [
+    "ἀποίητος",
+    "not done, undone,, not to be done, impossible",
+    "ἄποιος",
+    "without quality, attribute,, pure, inert,"
+   ],
+   [
+    "ἀμύητος",
+    "uninitiated, profane,, not admitted into myst",
+    "ἄμυος",
+    "not showing muscle,"
+   ],
+   [
+    "ἀδήλητος",
+    "unhurt, invulnerable, not hurting",
+    "ἄδηλος",
+    "unseen, invisible, unknown, obscure, by an un"
+   ],
+   [
+    "ἀδήλητος",
+    "unhurt, invulnerable, not hurting",
+    "ἄδηλος",
+    "unseen, invisible, unknown, obscure, by an un"
+   ],
+   [
+    "αἰνός",
+    "dread, horrible, dread, terrible, terribly, s",
+    "αἰνητός",
+    "= αἰνετός, IG 4.1607 (Cleonae), Pi. N. 8.39; "
+   ],
+   [
+    "αἰνός",
+    "dread, horrible, dread, terrible, terribly, s",
+    "αἰνητός",
+    "= αἰνετός, IG 4.1607 (Cleonae), Pi. N. 8.39; "
+   ]
+  ],
+  "dis": [
+   [
+    "φίλος",
+    "beloved, dear,, dear, friend,, friends, kith ",
+    "φιλητός",
+    "to be loved, worthy of love,, objects of love"
+   ],
+   [
+    "φορός",
+    "bearing:, bringing on one's way, forwarding;,",
+    "φορητός",
+    "borne, carried,, to be carried, moveable,, co"
+   ],
+   [
+    "ἄμετρος",
+    "without, beyond measure, immense,, immoderate",
+    "ἀμέτρητος",
+    "immeasurable, immense,, inexhaustible,, unnum"
+   ],
+   [
+    "ἄμετρος",
+    "without, beyond measure, immense,, immoderate",
+    "ἀμέτρητος",
+    "immeasurable, immense,, inexhaustible,, unnum"
+   ],
+   [
+    "ἀνόητος",
+    "not thought on, unheard of,, not within the p",
+    "ἄνοος",
+    "without understanding, silly,, without wit,"
+   ],
+   [
+    "ἀνόητος",
+    "not thought on, unheard of,, not within the p",
+    "ἄνοος",
+    "without understanding, silly,, without wit,"
+   ],
+   [
+    "ἄμωμος",
+    "blameless,, without blemish,, unblemished,, u",
+    "ἀμώμητος",
+    "blameless,, faultless,, unblemished,"
+   ],
+   [
+    "ἀνάριθμος",
+    "without number, countless,, without count, me",
+    "ἀναρίθμητος",
+    "not to be counted, countless,, immeasurable,,"
+   ]
+  ]
+ },
+ {
+  "id": 27,
+  "name": "-ής adjective and -έω verb",
+  "why": "An adjective in -ής makes a verb in -έω meaning to be in that state or to behave that way.",
+  "trap": "Two roots can fall together in spelling, as with διακορής (sated, from κόρος) / διακορέω (deflower, from κόρη).",
+  "pairs": 141,
+  "yes": 140,
+  "no": 1,
+  "split": 42,
+  "known": 85,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "ἀσθενής",
+    "without strength, weak,, feeble, sickly,, lea",
+    "ἀσθενέω",
+    "to be weak, feeble, sickly; to be weak; fell "
+   ],
+   [
+    "ἀσεβέω",
+    "to be impious, act profanely, commit sacrileg",
+    "ἀσεβής",
+    "ungodly, unholy, profane, sacrilegious,, agai"
+   ],
+   [
+    "εὐτυχής",
+    "successful, fortunate, with blessings",
+    "εὐτυχέω",
+    "to be prosperous, fortunate, people in prospe"
+   ],
+   [
+    "δυστυχέω",
+    "to be unlucky, unfortunate, to be curst with ",
+    "δυστυχής",
+    "unlucky, unfortunate, ill-starred, harbingers"
+   ],
+   [
+    "λυσιτελέω",
+    "indemnify for expenses incurred, pay what is ",
+    "λυσιτελής",
+    "paying for expenses incurred, useful, profita"
+   ],
+   [
+    "εὐσεβής",
+    "pious, religious, dutiful, discharging sacred",
+    "εὐσεβέω",
+    "live, act piously, reverently, a, to reverenc"
+   ]
+  ],
+  "out": [
+   [
+    "ἀργέω",
+    "to be unemployed, do nothing,, keep Sabbath,,",
+    "ἀργής",
+    "bright, glancing,, vivid, fire,, shining, whi"
+   ]
+  ],
+  "dis": [
+   [
+    "ἀσθενής",
+    "without strength, weak,, feeble, sickly,, lea",
+    "ἀσθενέω",
+    "to be weak, feeble, sickly; to be weak; fell "
+   ],
+   [
+    "εὐτυχής",
+    "successful, fortunate, with blessings",
+    "εὐτυχέω",
+    "to be prosperous, fortunate, people in prospe"
+   ],
+   [
+    "δυστυχέω",
+    "to be unlucky, unfortunate, to be curst with ",
+    "δυστυχής",
+    "unlucky, unfortunate, ill-starred, harbingers"
+   ],
+   [
+    "ἀπειθέω",
+    "to be disobedient, refuse compliance,, disobe",
+    "ἀπειθής",
+    "disobedient,, less obedient to, disobedience,"
+   ],
+   [
+    "ἀμελέω",
+    "—have no care for, be neglectful of,, he lost",
+    "ἀμελής",
+    "careless, negligent,, carelessly,, careless o"
+   ],
+   [
+    "ἐνεργέω",
+    "to be in action, activity, operate,, action,,",
+    "ἐνεργής",
+    "active, effective,, strong,, more effective,"
+   ],
+   [
+    "ἀκρατής",
+    "powerless, impotent, Aër., invalid, not havin",
+    "ἀκρατέω",
+    "powerless, impotent, Aër., invalid, not havin"
+   ],
+   [
+    "εὐτυχής",
+    "successful, fortunate, with blessings",
+    "εὐτυχέω",
+    "to be prosperous, fortunate, people in prospe"
+   ]
+  ]
+ },
+ {
+  "id": 6,
+  "name": "-σις noun and -μα noun",
+  "why": "The same verb gives a noun in -σις for the action and a noun in -μα for its result or product.",
+  "trap": "Some nouns merely end in -ις and have no -σις suffix, as with σελίς (cross-beam) / σέλμα (planking).",
+  "pairs": 273,
+  "yes": 270,
+  "no": 3,
+  "split": 39,
+  "known": 161,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "χρῆμα",
+    "need,, a thing that one needs, uses,, goods, ",
+    "χρῆσις",
+    "employment, use, use, practice,, uses, advant"
+   ],
+   [
+    "νόημα",
+    "that which is perceived, perception, thought,",
+    "νόησις",
+    "intelligence, understanding,, processes of th"
+   ],
+   [
+    "φρόνημα",
+    "mind, spirit,, thought, purpose, will,, thoug",
+    "φρόνησις",
+    "purpose, intention,, thought,, sense,, judgme"
+   ],
+   [
+    "ποίησις",
+    "fabrication, creation, production,, action,, ",
+    "ποίημα",
+    "anything made, done, work,, invention,, produ"
+   ],
+   [
+    "κτῆσις",
+    "acquisition, success in, possession, your hav",
+    "κτῆμα",
+    "anything gotten, piece of property, possessio"
+   ],
+   [
+    "μάθησις",
+    "the act of learning, getting of knowledge, in",
+    "μάθημα",
+    "that which is learnt, lesson, learning, knowl"
+   ]
+  ],
+  "out": [
+   [
+    "κλῆσις",
+    "calling, call, calling into court, summons, p",
+    "κλῆμα",
+    "twig, branch, vinetwig, cutting, slip, vine-s"
+   ],
+   [
+    "κλῇσις",
+    "closing",
+    "κλῆμα",
+    "twig, branch, vinetwig, cutting, slip, vine-s"
+   ],
+   [
+    "γενηΐς",
+    "pickaxe, mattock",
+    "γένημα",
+    "produce"
+   ]
+  ],
+  "dis": [
+   [
+    "φρόνημα",
+    "mind, spirit,, thought, purpose, will,, thoug",
+    "φρόνησις",
+    "purpose, intention,, thought,, sense,, judgme"
+   ],
+   [
+    "μάθησις",
+    "the act of learning, getting of knowledge, in",
+    "μάθημα",
+    "that which is learnt, lesson, learning, knowl"
+   ],
+   [
+    "γέννησις",
+    "engendering, producing, birth,, production",
+    "γέννημα",
+    "that which is produced, born, child, product,"
+   ],
+   [
+    "οἴκησις",
+    "the act of dwelling, inhabiting,, residence,,",
+    "οἴκημα",
+    "dwelling-place,, building, house,, room, cham"
+   ],
+   [
+    "μίμησις",
+    "imitation, reproduction, representation by me",
+    "μίμημα",
+    "anything imitated, counterfeit, copy, artisti"
+   ],
+   [
+    "κίνησις",
+    "motion, emotions, dance, movement, revolt",
+    "κίνημα",
+    "movement, movements, political movement, upro"
+   ],
+   [
+    "πλήρωμα",
+    "that which fills, complement,, Aër., satiety,",
+    "πλήρωσις",
+    "filling up, filling,, manning, sensual satisf"
+   ],
+   [
+    "διαχώρησις",
+    "excretion,",
+    "διαχώρημα",
+    "excrement,"
+   ]
+  ]
+ },
+ {
+  "id": 4,
+  "name": "-ος word and -όω verb",
+  "why": "A noun or adjective makes a verb in -όω that usually means to make something so, or to supply or treat it with the thing named.",
+  "trap": "The raw swap also lets in nouns in -ας and -υς beside -άω and -ύω verbs, as with κέρας (horn) / κεράω (mix).",
+  "pairs": 429,
+  "yes": 412,
+  "no": 17,
+  "split": 38,
+  "known": 328,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "δῆλος",
+    "visible, conspicuous,, clear, manifest,, it i",
+    "δηλόω",
+    "make visible, manifest, show, exhibit,, to be"
+   ],
+   [
+    "ἄξιος",
+    "counterbalancing,, weighing as much, of like ",
+    "ἀξιόω",
+    "think, deem worthy,, think worthy of a reward"
+   ],
+   [
+    "βασιλεύς",
+    "king, chief,, captain, judge,, hereditary kin",
+    "βασιλεύω",
+    "to be king, rule, reign,, was king, reigned a"
+   ],
+   [
+    "ἰσχύω",
+    "to be strong, had, strength, to be recovering",
+    "ἰσχύς",
+    "strength, might, power, might, of power, powe"
+   ],
+   [
+    "κενός",
+    "empty, empty, pause, the void of space, cavit",
+    "κενόω",
+    "empty, empty of, to be emptied, made, left em"
+   ],
+   [
+    "τέλειος",
+    "perfect, entire, without spot, blemish, perfe",
+    "τελειόω",
+    "make perfect, complete, make perfect, complet"
+   ]
+  ],
+  "out": [
+   [
+    "παῖς",
+    "child, son, daughter, adopted son, issue",
+    "παίω",
+    "strike, smite, strike home!, ;, he smote his,"
+   ],
+   [
+    "ἕνος",
+    "belonging to the former of two periods, last ",
+    "ἑνόω",
+    "make one, unite,, mixing, things united, prop"
+   ],
+   [
+    "βιόω",
+    "live, pass one's life, live, exist, actions o",
+    "βιός",
+    "bow, jiyā´, gijà"
+   ],
+   [
+    "ἀραῖος",
+    "prayed to, entreated,, prayed against, accurs",
+    "ἀραιόω",
+    "make porous, rarefy,, to be rarefied,"
+   ],
+   [
+    "δεινόω",
+    "make terrible: exaggerate,",
+    "δεῖνος",
+    "dei=nos (A), gen. of dei=na (q.v.)."
+   ],
+   [
+    "ἁλιόω",
+    "make fruitless, disappoint, did he hurl, in v",
+    "ἅλιος",
+    "of the sea, sea, sea"
+   ],
+   [
+    "ἔνος",
+    "year,",
+    "ἑνόω",
+    "make one, unite,, mixing, things united, prop"
+   ],
+   [
+    "κέρας",
+    "Aër., the horn of an animal, horns, tusks, an",
+    "κεράω",
+    ";  :  :— ,  : imper. (lengthd. from - ) :  ."
+   ],
+   [
+    "θεῖος",
+    "of, from the gods, divine, divine, appointed ",
+    "θειόω",
+    "fumigate with brimstone, fumigates his, purif"
+   ],
+   [
+    "θειόω",
+    "fumigate with brimstone, fumigates his, purif",
+    "θεῖος",
+    "of, from the gods, divine, divine, appointed "
+   ],
+   [
+    "περατόω",
+    "limit, bound, to be terminated, finished off,",
+    "περατός",
+    "navigable"
+   ],
+   [
+    "ἔγχος",
+    "spear, lance, weapon, sword, weapons, arrows",
+    "ἐγχόω",
+    "= ἐγχώννυμι, impf. ἐνέχουν Str. 7.4.7:—Pass.,"
+   ]
+  ],
+  "dis": [
+   [
+    "ἄξιος",
+    "counterbalancing,, weighing as much, of like ",
+    "ἀξιόω",
+    "think, deem worthy,, think worthy of a reward"
+   ],
+   [
+    "τέλειος",
+    "perfect, entire, without spot, blemish, perfe",
+    "τελειόω",
+    "make perfect, complete, make perfect, complet"
+   ],
+   [
+    "τελειόω",
+    "make perfect, complete, make perfect, complet",
+    "τέλειος",
+    "perfect, entire, without spot, blemish, perfe"
+   ],
+   [
+    "βίος",
+    "life, mode of life, manner of living, lifetim",
+    "βιόω",
+    "live, pass one's life, live, exist, actions o"
+   ],
+   [
+    "δίκαιος",
+    "observant of custom, rule,, of social rule, w",
+    "δικαιόω",
+    "set right,, proved, tested,, hold, deem right"
+   ],
+   [
+    "δίκαιος",
+    "observant of custom, rule,, of social rule, w",
+    "δικαιόω",
+    "set right,, proved, tested,, hold, deem right"
+   ],
+   [
+    "ἀξιόω",
+    "think, deem worthy,, think worthy of a reward",
+    "ἄξιος",
+    "counterbalancing,, weighing as much, of like "
+   ],
+   [
+    "πέρας",
+    "end, limit, boundary, tip, extremities, limit",
+    "περάω",
+    "drive right through, pass right across, throu"
+   ]
+  ]
+ },
+ {
+  "id": 42,
+  "name": "Verb with ε and repeated-action verb with ο or ω",
+  "why": "A verb with ε can have a partner in -έω with ο or in -άω with ω, often meaning to do the action repeatedly or habitually.",
+  "trap": "In compounds the ο may belong to the preposition, as with ὑπέχω (hold under) / ὑποχέω (pour under).",
+  "pairs": 49,
+  "yes": 42,
+  "no": 7,
+  "split": 31,
+  "known": 38,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "διαφέρω",
+    "carry over, across,, carry from one to anothe",
+    "διαφορέω",
+    "spread abroad, disperse,, carry away,, plunde"
+   ],
+   [
+    "φέρω",
+    "fero,, beran,, bhárati, náśati, nanciscor,",
+    "φορέω",
+    "repeated, habitual, bear to and fro, bear alo"
+   ],
+   [
+    "ἐμφέρω",
+    "bear, bring in, to be borne, carried in, carr",
+    "ἐμφορέω",
+    "to be borne about in, on, pour in, fill, fill"
+   ],
+   [
+    "πέρθω",
+    "waste, ravage, sack, destroy, slay, get by pl",
+    "πορθέω",
+    "destroy, ravage, plunder,, is carried off,, e"
+   ],
+   [
+    "νέμω",
+    "deal out, dispense,, distribute,, leave, pay,",
+    "νωμάω",
+    "deal out, distribute,, pour, the several, dir"
+   ],
+   [
+    "σκοπέω",
+    "behold, contemplate, examine, inspect, look o",
+    "σκέπω",
+    "ske/pw,= skepa/zw, only in pres. and impf., \n"
+   ]
+  ],
+  "out": [
+   [
+    "φέρω",
+    "fero,, beran,, bhárati, náśati, nanciscor,",
+    "φωράω",
+    "search after a thief, theft, search a house t"
+   ],
+   [
+    "ἀπέχω",
+    "keep off or away from,, parts, from, keep off",
+    "ἀποχέω",
+    "pour out, off, spill, shed,, pour off,, to be"
+   ],
+   [
+    "ἀλέγω",
+    "have a care, mind, heed, have, care, with goo",
+    "ἀλογέω",
+    "pay no regard to, insult,, to feel slighted,,"
+   ],
+   [
+    "ὑπέχω",
+    "hold under,, put, under, to, holding out",
+    "ὑποχέω",
+    "pour, under, pour out,, have, poured out,, st"
+   ],
+   [
+    "ἀπορρέω",
+    "Cat. Cod.Astr., flow, run off,, stream forth,",
+    "ἀπέρρω",
+    "go away, be gone,, away! begone!"
+   ],
+   [
+    "καταφέρω",
+    "bring down, will bring, down, let, fall upon",
+    "καταφωράω",
+    "catch in a theft, detect, discover"
+   ],
+   [
+    "προσνέμω",
+    "allot, assign, dedicate to, add, to be assign",
+    "προσνωμάω",
+    "approach, moved himself"
+   ]
+  ],
+  "dis": [
+   [
+    "διαφέρω",
+    "carry over, across,, carry from one to anothe",
+    "διαφορέω",
+    "spread abroad, disperse,, carry away,, plunde"
+   ],
+   [
+    "φέρω",
+    "fero,, beran,, bhárati, náśati, nanciscor,",
+    "φορέω",
+    "repeated, habitual, bear to and fro, bear alo"
+   ],
+   [
+    "πέρθω",
+    "waste, ravage, sack, destroy, slay, get by pl",
+    "πορθέω",
+    "destroy, ravage, plunder,, is carried off,, e"
+   ],
+   [
+    "νέμω",
+    "deal out, dispense,, distribute,, leave, pay,",
+    "νωμάω",
+    "deal out, distribute,, pour, the several, dir"
+   ],
+   [
+    "σκοπέω",
+    "behold, contemplate, examine, inspect, look o",
+    "σκέπω",
+    "ske/pw,= skepa/zw, only in pres. and impf., \n"
+   ],
+   [
+    "συμφέρω",
+    "bring together, gather, collect, bring togeth",
+    "συμφορέω",
+    "bring together, collect, heap up, collect for"
+   ],
+   [
+    "ἐκφέρω",
+    "carry out of, carry out, cause death, carry a",
+    "ἐκφορέω",
+    "carry out, carry out, take out with one, move"
+   ],
+   [
+    "τρέμω",
+    "tremble, quake, quiver,, quivering in, shiver",
+    "τρομέω",
+    "tremble, quake, quiver,, fear, quiver,, tremb"
+   ]
+  ]
+ },
+ {
+  "id": 5,
+  "name": "-της noun beside a verb or -τός adjective",
+  "why": "The ending -της hides two different suffixes, the quality noun in -ότης (ψιλότης beside ψιλόω) and the doer noun in -τής (βουλευτής beside βουλεύω), so decide first which one you have.",
+  "trap": "A doer noun from one verb can match a different verb with similar letters, as with ἐπιθέτης (from ἐπιτίθημι) / ἐπιθέω (run upon).",
+  "pairs": 273,
+  "yes": 260,
+  "no": 13,
+  "split": 27,
+  "known": 216,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "μέσος",
+    "b, middle, in the middle, middle, zenith, mid",
+    "μέσης",
+    "a wind between, and"
+   ],
+   [
+    "αἰσθητός",
+    "sensible, perceptible, object of sensation, p",
+    "αἰσθητής",
+    "one who perceives"
+   ],
+   [
+    "οἰκέω",
+    "inhabit,, have, enjoy,, to be inhabited,, the",
+    "οἰκέτης",
+    "household slave,, household,"
+   ],
+   [
+    "τελειόω",
+    "make perfect, complete, make perfect, complet",
+    "τελειότης",
+    "completeness, perfection"
+   ],
+   [
+    "ὁμοιότης",
+    "likeness, resemblance,, mode, like, correspon",
+    "ὁμοιόω",
+    "make like,, makes, correspond, to be made lik"
+   ],
+   [
+    "πρεσβευτής",
+    "ambassador,, agent, commissioner,, legatus, s",
+    "πρεσβεύω",
+    "to be the elder, eldest,, to be older than, b"
+   ]
+  ],
+  "out": [
+   [
+    "ἐρέτης",
+    "rowers,, oars,, era, aritár",
+    "ἐρέω",
+    "ask, inquire,, about, seek for,, question,, s"
+   ],
+   [
+    "συνθέω",
+    "run together with, go along with, go smoothly",
+    "συνθέτης",
+    "composer, writer, writer"
+   ],
+   [
+    "χρηστός",
+    "ill-used",
+    "χρήστης",
+    "one who gives, expounds oracles, prophet, soo"
+   ],
+   [
+    "χαρτός",
+    "causing delight, welcome,, delights,",
+    "χάρτης",
+    "papyrus,, roll, any leaf, thin plate,, sheets"
+   ],
+   [
+    "πέλω",
+    "come into existence, become, be, was, when on",
+    "πέλτης",
+    "the Nile-fish, salted"
+   ],
+   [
+    "πλάτης",
+    "",
+    "πλατός",
+    "approachable,"
+   ],
+   [
+    "ἐπιθέω",
+    "run upon, at, after, to be diffused over, run",
+    "ἐπιθέτης",
+    "plotter, impostor, official of a religious as"
+   ],
+   [
+    "μανός",
+    "loose, open in texture, rare, rare, sparse, i",
+    "μάνης",
+    "cup, small bronze figure, Phrygian slave, sla"
+   ],
+   [
+    "ἐπαΐω",
+    "give ear to,, hear,, perceive, feel,, he perc",
+    "ἐπαίτης",
+    "beggar,, begging,"
+   ],
+   [
+    "ἐπαίω",
+    "give ear to,, hear,, perceive, feel,, he perc",
+    "ἐπαίτης",
+    "beggar,, begging,"
+   ],
+   [
+    "διαθέω",
+    "run about, run to and fro,, spread,, shooting",
+    "διαθέτης",
+    "one who arranges, sets in order,"
+   ],
+   [
+    "ἁβρότης",
+    "splendour, luxury,, of luxury,, luxurious,, t",
+    "ἄβροτος",
+    "holy,, without men, deserted of men,"
+   ]
+  ],
+  "dis": [
+   [
+    "οἰκέω",
+    "inhabit,, have, enjoy,, to be inhabited,, the",
+    "οἰκέτης",
+    "household slave,, household,"
+   ],
+   [
+    "χωριστός",
+    "separable,, alienable, existing separately, a",
+    "χωριστής",
+    "one who separates,"
+   ],
+   [
+    "ἐραστής",
+    "lover,, admirer,, an adherent, eager for, fon",
+    "ἐραστός",
+    "beloved, lovely,"
+   ],
+   [
+    "ἀνισότης",
+    "inequality,",
+    "ἀνισόω",
+    "equalize, balance,, puts, on a par with . .,,"
+   ],
+   [
+    "κριτής",
+    "judge, umpire, the judges in the poetic conte",
+    "κριτός",
+    "separated, picked out, chosen, choice, excell"
+   ],
+   [
+    "μεριστός",
+    "divided, separate, individual, with its inevi",
+    "μεριστής",
+    "divider, distributor,"
+   ],
+   [
+    "ἰσότης",
+    "equality, equality of ratios, proportion, pol",
+    "ἰσόω",
+    "make equal, they made their, alike, to be mad"
+   ],
+   [
+    "γαμέω",
+    "D Deor., marry, take to wife, marry, marry a ",
+    "γαμέτης",
+    "husband, spouse, a wife"
+   ]
+  ]
+ },
+ {
+  "id": 35,
+  "name": "-ημα noun beside a simpler noun",
+  "why": "A simple noun in -ος or -η may have a longer partner in -ημα, usually made through a verb in -έω or -άω.",
+  "trap": "The -ημα noun may come from an unrelated verb, as with τράγημα (sweetmeat, from τρώγω) / τράγος (he-goat).",
+  "pairs": 145,
+  "yes": 136,
+  "no": 9,
+  "split": 26,
+  "known": 65,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "νόσος",
+    "sickness, disease, plague,, distress, anguish",
+    "νόσημα",
+    "disease,, passion, vice,, grievous affliction"
+   ],
+   [
+    "πάθος",
+    "that which happens, incident, accident, incid",
+    "πάθημα",
+    "that which befalls one, suffering, misfortune"
+   ],
+   [
+    "χάρις",
+    "grace, outward grace, fauour, beauty,, graces",
+    "χάρισμα",
+    "grace, favour,, NT, gift of God's grace,, fav"
+   ],
+   [
+    "οἶκος",
+    "house,, built houses,, any dwelling-place,, c",
+    "οἴκημα",
+    "dwelling-place,, building, house,, room, cham"
+   ],
+   [
+    "βουλή",
+    "will, determination, counsel, design, counsel",
+    "βούλημα",
+    "purpose, intent, intention, meaning, intentio"
+   ],
+   [
+    "μηχανή",
+    "contrivance, machine, crane, engine, theatric",
+    "μηχάνημα",
+    "machine, mechanical device, engine of war, su"
+   ]
+  ],
+  "out": [
+   [
+    "ἀσκός",
+    "skin, hide,, skin made into a bag,, wineskin,",
+    "ἄσκημα",
+    "exercise, practice,, branch of the service, a"
+   ],
+   [
+    "ὄρχος",
+    "a row of vines, fruit-trees,, rim of eyelid,",
+    "ὄρχημα",
+    "dance, dancing,"
+   ],
+   [
+    "δόκημα",
+    "vision, fancy,, make-believes,, opinion, expe",
+    "δοκός",
+    "bearing-beam, main beam,, balk, beam,, bar, f"
+   ],
+   [
+    "κήλη",
+    "tumour, rupture, hernia, Aër., hump, haull",
+    "κήλημα",
+    "charm, spell"
+   ],
+   [
+    "εἰκάς",
+    "twentieth day of the month, the last ten days",
+    "εἴκασμα",
+    "likeness, probability"
+   ],
+   [
+    "φόβη",
+    "lock, curl of hair,, locks,, mane, leafage, f",
+    "φόβημα",
+    "cause of terror,, to"
+   ],
+   [
+    "ἐπιθυμία",
+    "desire, yearning, by passion, appetite, sexua",
+    "ἐπιθυμίαμα",
+    "incense-offering"
+   ],
+   [
+    "κόρη",
+    "girl, maiden, nymphs, bride, daughter",
+    "κόρημα",
+    "sweepings, refuse, besom, broom"
+   ],
+   [
+    "πήδημα",
+    "leap, bound, leaping up, beating, throbbing",
+    "πηδός",
+    "(q. v.); cf. . (Variously accented in codd.)"
+   ]
+  ],
+  "dis": [
+   [
+    "πάθος",
+    "that which happens, incident, accident, incid",
+    "πάθημα",
+    "that which befalls one, suffering, misfortune"
+   ],
+   [
+    "οἶκος",
+    "house,, built houses,, any dwelling-place,, c",
+    "οἴκημα",
+    "dwelling-place,, building, house,, room, cham"
+   ],
+   [
+    "οἰκοδόμημα",
+    "building, structure,",
+    "οἰκοδόμος",
+    "builder, architect,"
+   ],
+   [
+    "πόλις",
+    "city,, the citadel,, the citadel, the city of",
+    "πόλισμα",
+    "buildings of a city, town,, municipium,"
+   ],
+   [
+    "εὖρος",
+    "breadth, width, in breadth",
+    "εὕρημα",
+    "invention, discovery, thing discovered not by"
+   ],
+   [
+    "φῖλος",
+    ", (Caria, written ).",
+    "φίλημα",
+    "kiss,, cosmetics,"
+   ],
+   [
+    "μίμημα",
+    "anything imitated, counterfeit, copy, artisti",
+    "μῖμος",
+    "imitator, mimic, actor, mime, imitating, acti"
+   ],
+   [
+    "βλάστημα",
+    "offspring, offshoot, excrescence, eruption",
+    "βλαστός",
+    "shoot, bud, embryo, germ, blossom, offsprmg"
+   ]
+  ]
+ },
+ {
+  "id": 15,
+  "name": "-ικός and -ιος adjective twins",
+  "why": "One noun can make two adjectives, in -ικός and in -ιος, with close but often slightly different meanings.",
+  "trap": "Two different bases can look alike once the endings are removed, as with ἐπακτικός (leading on) / ἐπάκτιος (on the shore).",
+  "pairs": 58,
+  "yes": 52,
+  "no": 6,
+  "split": 23,
+  "known": 35,
+  "opus": [
+   8,
+   10
+  ],
+  "ex": [
+   [
+    "πολέμιος",
+    "of, belonging to war,, Expl.Arch. de Délos, w",
+    "πολεμικός",
+    "of, for war,, most fit for service,, the art "
+   ],
+   [
+    "πάτριος",
+    "of, belonging to one's father, derived from o",
+    "πατρικός",
+    "derived from one's fathers, hereditary, by ri"
+   ],
+   [
+    "λογικός",
+    "of, for speaking, speech, of speech, speech",
+    "λόγιος",
+    "of, belonging to, versed in tales, stories, l"
+   ],
+   [
+    "ξένιος",
+    "belonging to friendship and hospitality, hosp",
+    "ξενικός",
+    "of, for a stranger, of foreign kind,, taxes p"
+   ],
+   [
+    "χρόνιος",
+    "after a long time, late,, after a long time,,",
+    "χρονικός",
+    "of, concerning time, temporal,, in time,, chr"
+   ],
+   [
+    "λόγιος",
+    "of, belonging to, versed in tales, stories, l",
+    "λογικός",
+    "of, for speaking, speech, of speech, speech"
+   ]
+  ],
+  "out": [
+   [
+    "ἄποικος",
+    "away from home, abroad,, away from, settler, ",
+    "ἄποιος",
+    "without quality, attribute,, pure, inert,"
+   ],
+   [
+    "ἔνδιος",
+    "at midday, at noon, in the daytime, from the ",
+    "ἔνδικος",
+    "according to right, just, legitimate, truth, "
+   ],
+   [
+    "ἔνδιος",
+    "at midday, at noon, in the daytime, from the ",
+    "ἔνδικος",
+    "according to right, just, legitimate, truth, "
+   ],
+   [
+    "ἄσαρκος",
+    "without flesh, lean,, bare of flesh,, not con",
+    "ἄσαρος",
+    "a)/sa_ros, \n                  Aeol.\n         "
+   ],
+   [
+    "ἐπάκτιος",
+    "on the strand, shore,",
+    "ἐπακτικός",
+    "leading on, inductive,, conducive,, stimulati"
+   ],
+   [
+    "ὅριος",
+    "of boundaries,, guardian of boundaries and la",
+    "ὀρικός",
+    "of, for a mule,, of mules,"
+   ]
+  ],
+  "dis": [
+   [
+    "πολέμιος",
+    "of, belonging to war,, Expl.Arch. de Délos, w",
+    "πολεμικός",
+    "of, for war,, most fit for service,, the art "
+   ],
+   [
+    "πάτριος",
+    "of, belonging to one's father, derived from o",
+    "πατρικός",
+    "derived from one's fathers, hereditary, by ri"
+   ],
+   [
+    "ξένιος",
+    "belonging to friendship and hospitality, hosp",
+    "ξενικός",
+    "of, for a stranger, of foreign kind,, taxes p"
+   ],
+   [
+    "χρόνιος",
+    "after a long time, late,, after a long time,,",
+    "χρονικός",
+    "of, concerning time, temporal,, in time,, chr"
+   ],
+   [
+    "λόγιος",
+    "of, belonging to, versed in tales, stories, l",
+    "λογικός",
+    "of, for speaking, speech, of speech, speech"
+   ],
+   [
+    "κόσμιος",
+    "well-ordered, regular, moderate, a regular pr",
+    "κοσμικός",
+    "of the world, universe, of this world, earthl"
+   ],
+   [
+    "κόσμιος",
+    "well-ordered, regular, moderate, a regular pr",
+    "κοσμικός",
+    "of the world, universe, of this world, earthl"
+   ],
+   [
+    "φίλιος",
+    "friendly,, friendly to, friendly,, friendly, ",
+    "φιλικός",
+    "friendly,, proofs, marks of friendship,, cont"
+   ]
+  ]
+ },
+ {
+  "id": 33,
+  "name": "-ρός adjective beside a verb",
+  "why": "Adjectives in -ρός, -ερός, -αρός or -υρός often share a root with a verb and describe the matching state.",
+  "trap": "The ρ may belong to the root and not to the ending, as with ἐπίκαιρος (timely, from καιρός) / ἐπικαίω (kindle on).",
+  "pairs": 57,
+  "yes": 43,
+  "no": 14,
+  "split": 22,
+  "known": 30,
+  "opus": [
+   7,
+   10
+  ],
+  "ex": [
+   [
+    "ἰσχυρός",
+    "strong, hard, indigestible, strong, strongest",
+    "ἰσχύω",
+    "to be strong, had, strength, to be recovering"
+   ],
+   [
+    "ψυχρός",
+    "cold,, cold, cold,, in the cold,, cold",
+    "ψύχω",
+    "Phdr.., breathe, blow,, make cool, cold, grow"
+   ],
+   [
+    "φοβέω",
+    "put to flight,, terrify, alarm,, to frighten,",
+    "φοβερός",
+    "fearful,, causing fear, terrible,, formidable"
+   ],
+   [
+    "ἰσχύω",
+    "to be strong, had, strength, to be recovering",
+    "ἰσχυρός",
+    "strong, hard, indigestible, strong, strongest"
+   ],
+   [
+    "κρατέω",
+    "to be strong, powerful, rule, hold sway, sway",
+    "κρατερός",
+    "strong, stout, mighty, stern, harsh, mighty, "
+   ],
+   [
+    "λάμπω",
+    "give light, shine, ring loud and clear, shine",
+    "λαμπρός",
+    "bright, radiant, bright, toga candida, clear,"
+   ]
+  ],
+  "out": [
+   [
+    "παύω",
+    "make to end, bring to an end, check, stop, si",
+    "παῦρος",
+    "little, small, short, speedy, for a short tim"
+   ],
+   [
+    "ἐπίκαιρος",
+    "in fit time, place, seasonable, opportune, ad",
+    "ἐπικαίω",
+    "light up, kindle on, burn on, an altar, burn "
+   ],
+   [
+    "ἐπίκαιρος",
+    "in fit time, place, seasonable, opportune, ad",
+    "ἐπικαίω",
+    "light up, kindle on, burn on, an altar, burn "
+   ],
+   [
+    "ἀσάω",
+    "glut oneself, take a surfeit,, feel loathing,",
+    "ἄσαρος",
+    "a)/sa_ros, \n                  Aeol.\n         "
+   ],
+   [
+    "ἀκούω",
+    "hear, hear, hear of, hear tell of, hear of, f",
+    "ἄκουρος",
+    "childless, without male heir, unshaven"
+   ],
+   [
+    "ἀλύω",
+    "to be deeply stirred, excited:, to be distrau",
+    "ἄλυρος",
+    "without the lyre, unaccompanied by it,, wild,"
+   ],
+   [
+    "προσκαίω",
+    "set on fire, burn besides, burnt at the fire,",
+    "πρόσκαιρος",
+    "occasional, extraordinary, additional, opport"
+   ],
+   [
+    "προσκαίω",
+    "set on fire, burn besides, burnt at the fire,",
+    "πρόσκαιρος",
+    "occasional, extraordinary, additional, opport"
+   ],
+   [
+    "ἅτερος",
+    "sṃ",
+    "ἀτέω",
+    "demented, reckless,, defying"
+   ],
+   [
+    "ὅμορος",
+    "having the same borders with, marching with,,",
+    "ὁμόω",
+    "unite"
+   ],
+   [
+    "ἄμορος",
+    "unlucky, wretched,",
+    "ἀμόω",
+    "hang, clean vessel,"
+   ],
+   [
+    "καπυρός",
+    "dried by the air, brittle, crisp, crackly, dr",
+    "καπύω",
+    "breathe forth"
+   ]
+  ],
+  "dis": [
+   [
+    "ἰσχυρός",
+    "strong, hard, indigestible, strong, strongest",
+    "ἰσχύω",
+    "to be strong, had, strength, to be recovering"
+   ],
+   [
+    "ψυχρός",
+    "cold,, cold, cold,, in the cold,, cold",
+    "ψύχω",
+    "Phdr.., breathe, blow,, make cool, cold, grow"
+   ],
+   [
+    "φοβέω",
+    "put to flight,, terrify, alarm,, to frighten,",
+    "φοβερός",
+    "fearful,, causing fear, terrible,, formidable"
+   ],
+   [
+    "κρατέω",
+    "to be strong, powerful, rule, hold sway, sway",
+    "κρατερός",
+    "strong, stout, mighty, stern, harsh, mighty, "
+   ],
+   [
+    "λάμπω",
+    "give light, shine, ring loud and clear, shine",
+    "λαμπρός",
+    "bright, radiant, bright, toga candida, clear,"
+   ],
+   [
+    "λάμπω",
+    "give light, shine, ring loud and clear, shine",
+    "λαμπρός",
+    "bright, radiant, bright, toga candida, clear,"
+   ],
+   [
+    "χαλάω",
+    "Aër., slacken, loosen,, unstring, let down, l",
+    "χαλαρός",
+    "slack, loose,, loose, supple, loose, languid,"
+   ],
+   [
+    "ἀνιάω",
+    "grieve, distress,, to be grieved, distressed,",
+    "ἀνιαρός",
+    "grievous, troublesome, annoying,, painful, gr"
+   ]
+  ]
+ },
+ {
+  "id": 22,
+  "name": "Doer noun in -της and its verb",
+  "why": "A noun in -της names the person who does what the verb says, and in pairs like πρωτοστάτης / πρωτοστατέω the verb is made from the noun.",
+  "trap": "",
+  "pairs": 174,
+  "yes": 171,
+  "no": 3,
+  "split": 20,
+  "known": 143,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "ποιέω",
+    "make, do., make, produce,, h', made",
+    "ποιητής",
+    "maker,, inventor,, lawgiver,, workman, compos"
+   ],
+   [
+    "δικαστής",
+    "a judge,, juror,, avenger,",
+    "δικάζω",
+    "Bis Acc., judge, sit in judgement,, sit as a "
+   ],
+   [
+    "νομοθέτης",
+    "lawgiver,",
+    "νομοθετέω",
+    "frame laws,, frame laws for oneself,, to be f"
+   ],
+   [
+    "ὑπηρέτης",
+    "rower,, underling, servant, attendant,, subor",
+    "ὑπηρετέω",
+    "do service on board ship, as a rower, to be a"
+   ],
+   [
+    "εὐεργέτης",
+    "benefactor, benefactor, beneficent, bountiful",
+    "εὐεργετέω",
+    "to be a benefactor, to be proclaimed as, do g"
+   ],
+   [
+    "κινέω",
+    "set in motion, move, rock, set in motion, rem",
+    "κινητής",
+    "one that sets going, author, seditious person"
+   ]
+  ],
+  "out": [
+   [
+    "χρῄζω",
+    "want, lack, have need of,, needy, poor,, desi",
+    "χρήστης",
+    "one who gives, expounds oracles, prophet, soo"
+   ],
+   [
+    "πλάζω",
+    "turn aside, away from, glanced off, balked, b",
+    "πλάστης",
+    "moulder, modeller, sculptor,, brickmaker, Mey"
+   ],
+   [
+    "χρήστης",
+    "one who gives, expounds oracles, prophet, soo",
+    "χρήζω",
+    ""
+   ]
+  ],
+  "dis": [
+   [
+    "δικαστής",
+    "a judge,, juror,, avenger,",
+    "δικάζω",
+    "Bis Acc., judge, sit in judgement,, sit as a "
+   ],
+   [
+    "χωρίζω",
+    "separate, divide,, exclude,, the Separators,,",
+    "χωριστής",
+    "one who separates,"
+   ],
+   [
+    "ἀσκέω",
+    "work, work curiously, form by art,, smoothed,",
+    "ἀσκητής",
+    "one who practises any art, trade,, hermit, mo"
+   ],
+   [
+    "κτίζω",
+    "people, build houses and cities in, found, bu",
+    "κτίστης",
+    "founder, builder,, restorer"
+   ],
+   [
+    "ἁρμόζω",
+    "fit together, join,, joiner's, put together,,",
+    "ἁρμοστής",
+    "one who arranges, governs,, harmost, governor"
+   ],
+   [
+    "γυμνάζω",
+    "train naked, train in gymnastic exercise, tra",
+    "γυμναστής",
+    "trainer of professional athletes,"
+   ],
+   [
+    "στασιάζω",
+    "to be at variance, with, form a party, factio",
+    "στασιαστής",
+    "one who stirs up sedition, weigher"
+   ],
+   [
+    "κολάζω",
+    "check, chastise, to be corrected, chastened, ",
+    "κολαστής",
+    "chastiser, punisher, tormentor"
+   ]
+  ]
+ },
+ {
+  "id": 19,
+  "name": "-μα noun beside -ία or -εία noun",
+  "why": "An -έω or -εύω verb has both a noun in -ημα or -ευμα for the single act or result and a noun in -ία or -εία for the activity in general.",
+  "trap": "A concrete noun in -ιά may come from another base, as with ὅρμημα (sudden rush) / ὁρμιά (fishing-line).",
+  "pairs": 94,
+  "yes": 91,
+  "no": 3,
+  "split": 19,
+  "known": 49,
+  "opus": [
+   8,
+   10
+  ],
+  "ex": [
+   [
+    "ἁμαρτία",
+    "a failure, fault,, error, guilt, sin,",
+    "ἁμάρτημα",
+    "failure, fault,, sinful action,"
+   ],
+   [
+    "θεωρία",
+    "sending of, state-ambassadors, the, themselve",
+    "θεώρημα",
+    "sight, spectacle, festival, object of contemp"
+   ],
+   [
+    "στράτευμα",
+    "expedition, campaign, invasion, armament, arm",
+    "στρατεία",
+    "expedition, campaign, war, service done, expe"
+   ],
+   [
+    "ἀδίκημα",
+    "wrong done, intentional wrong, wrong done to,",
+    "ἀδικία",
+    "wrongdoing, injustice, 'foul', wrongful act, "
+   ],
+   [
+    "οἰκία",
+    "building, house, dwelling,, home,, home,, hou",
+    "οἴκημα",
+    "dwelling-place,, building, house,, room, cham"
+   ],
+   [
+    "πολιτεία",
+    "condition and rights of a citizen, citizenshi",
+    "πολίτευμα",
+    "business of government, act of administration"
+   ]
+  ],
+  "out": [
+   [
+    "μελία",
+    "manna ash, Fraxinus Ornus, ashen spear",
+    "μέλημα",
+    "object of care, beloved object, darling, char"
+   ],
+   [
+    "κάσσυμα",
+    "anything stitched of leather, sole of a shoe,",
+    "κασσία",
+    ""
+   ],
+   [
+    "ὅρμημα",
+    "sudden rush, swoop, onset,, rapid movement,, ",
+    "ὁρμιά",
+    "fishing-line of horse-hair,"
+   ]
+  ],
+  "dis": [
+   [
+    "οἰκία",
+    "building, house, dwelling,, home,, home,, hou",
+    "οἴκημα",
+    "dwelling-place,, building, house,, room, cham"
+   ],
+   [
+    "φιλία",
+    "affectionate regard, friendship, loving, affe",
+    "φίλημα",
+    "kiss,, cosmetics,"
+   ],
+   [
+    "ἀτυχία",
+    "miscarriage, mishap; defeat; crime; failure t",
+    "ἀτύχημα",
+    "misfortune, miscarriage,, fault of ignorance,"
+   ],
+   [
+    "διάνοια",
+    "thought,, intention, purpose,, spirit, heart,",
+    "διανόημα",
+    "thought, notion,, thought,, meanings, whim, s"
+   ],
+   [
+    "εὐτυχία",
+    "good luck, success, pieces of good luck, succ",
+    "εὐτύχημα",
+    "piece of good luck, success"
+   ],
+   [
+    "δυστυχία",
+    "ill luck, ill fortune",
+    "δυστύχημα",
+    "piece of ill luck, failure, misfortune, defea"
+   ],
+   [
+    "ἀπορία",
+    "being, difficulty of passing,, difficulty, st",
+    "ἀπόρημα",
+    "matter of doubt, question, puzzle,, objection"
+   ],
+   [
+    "ἔννοια",
+    "act of thinking, reflection, cogitation, noti",
+    "ἐννόημα",
+    "notion, concept,, object of thought,"
+   ]
+  ]
+ },
+ {
+  "id": 41,
+  "name": "Compound adjectives in -ής and in -ος with ο",
+  "why": "One verb root can end a compound adjective in two ways, as -ής with ε or α and as -ος with ο.",
+  "trap": "Different verbs fall together in compounds, as with ἐπιμανής (mad after, from μαίνομαι) / ἐπίμονος (lasting, from μένω).",
+  "pairs": 50,
+  "yes": 31,
+  "no": 19,
+  "split": 18,
+  "known": 22,
+  "opus": [
+   7,
+   10
+  ],
+  "ex": [
+   [
+    "ἀτενής",
+    "stretched, strained,, staring,, intently,, in",
+    "ἄτονος",
+    "not stretched, slack, relaxed; lacking in ela"
+   ],
+   [
+    "ἐγγενής",
+    "native, of the race, country, born of the sam",
+    "ἔγγονος",
+    "grandson, grand-daughter,, descendant, issue,"
+   ],
+   [
+    "συγγενής",
+    "congenital, inborn, character, natural, natur",
+    "σύγγονος",
+    "congenital, inborn, natural, connected by blo"
+   ],
+   [
+    "προσφερής",
+    "similar, like, conducive, useful",
+    "πρόσφορος",
+    "serviceable, useful, suitable, fitting, suita"
+   ],
+   [
+    "προσφερής",
+    "similar, like, conducive, useful",
+    "πρόσφορος",
+    "serviceable, useful, suitable, fitting, suita"
+   ],
+   [
+    "ἄγονος",
+    "unborn, childless, no longer a son, unfruitfu",
+    "ἀγενής",
+    "unborn, uncreated, of no family, ignoble, chi"
+   ]
+  ],
+  "out": [
+   [
+    "σοφός",
+    "skilled in any handicraft, art, clever, cleve",
+    "σαφής",
+    "clear, plain, distinct, distinctly legible, p"
+   ],
+   [
+    "σαφής",
+    "clear, plain, distinct, distinctly legible, p",
+    "σοφός",
+    "skilled in any handicraft, art, clever, cleve"
+   ],
+   [
+    "θεοπρόπος",
+    "prophetic, seer, prophet, public messenger se",
+    "θεοπρεπής",
+    "meet for a god, marvellous"
+   ],
+   [
+    "ἐμμανής",
+    "frantic, raving, maddened by",
+    "ἔμμονος",
+    "abiding, lasting, steadfast, abiding by, chro"
+   ],
+   [
+    "ἀκαρής",
+    "too short to be cut, small, tiny, within a ha",
+    "ἄκορος",
+    "untiring, ceaseless"
+   ],
+   [
+    "ἀσαφής",
+    "indistinct, dim, faint,, indistinct, uncertai",
+    "ἄσοφος",
+    "unwise, foolish,"
+   ],
+   [
+    "δύσοργος",
+    "quick to anger",
+    "δυσεργής",
+    "difficult, making it hard to work"
+   ],
+   [
+    "ἐπιμανής",
+    "mad after, raving, mad",
+    "ἐπίμονος",
+    "staying on, lasting long, continue, delay, pe"
+   ],
+   [
+    "ἐπιμανής",
+    "mad after, raving, mad",
+    "ἐπίμονος",
+    "staying on, lasting long, continue, delay, pe"
+   ],
+   [
+    "δικρατής",
+    "holding joint authority,, double-slaying",
+    "δίκροτος",
+    "double-beating,, with only two banks of oars "
+   ],
+   [
+    "ἄμορος",
+    "unlucky, wretched,",
+    "ἀμερής",
+    "without parts, indivisible,, summa genera,, i"
+   ],
+   [
+    "ἐντενής",
+    "on the stretch, intent",
+    "ἔντονος",
+    "sinewy,, Aër., violent,, intense, eager, vehe"
+   ]
+  ],
+  "dis": [
+   [
+    "ἀτενής",
+    "stretched, strained,, staring,, intently,, in",
+    "ἄτονος",
+    "not stretched, slack, relaxed; lacking in ela"
+   ],
+   [
+    "ἐγγενής",
+    "native, of the race, country, born of the sam",
+    "ἔγγονος",
+    "grandson, grand-daughter,, descendant, issue,"
+   ],
+   [
+    "συγγενής",
+    "congenital, inborn, character, natural, natur",
+    "σύγγονος",
+    "congenital, inborn, natural, connected by blo"
+   ],
+   [
+    "προσφερής",
+    "similar, like, conducive, useful",
+    "πρόσφορος",
+    "serviceable, useful, suitable, fitting, suita"
+   ],
+   [
+    "προσφερής",
+    "similar, like, conducive, useful",
+    "πρόσφορος",
+    "serviceable, useful, suitable, fitting, suita"
+   ],
+   [
+    "ἄγονος",
+    "unborn, childless, no longer a son, unfruitfu",
+    "ἀγενής",
+    "unborn, uncreated, of no family, ignoble, chi"
+   ],
+   [
+    "συνεχής",
+    "holding together, continuous, a continuity, c",
+    "σύνοχος",
+    "joined together, in accord with, unintermitte"
+   ],
+   [
+    "ἄτρομος",
+    "fearless,, calm, undisturbed,",
+    "ἀτρεμής",
+    "unmoved, calm,, calmness,, stable, firm,"
+   ]
+  ]
+ },
+ {
+  "id": 14,
+  "name": "-ικός adjective beside -ία, -εία or -εῖον noun",
+  "why": "An adjective in -ικός stands beside a noun in -ία or -εία for the activity, or in -εῖον for the place or instrument, all from one base.",
+  "trap": "Sometimes the letters -ικ- belong to the root itself, as with ἄνοικος (houseless) / ἄνοια (folly).",
+  "pairs": 253,
+  "yes": 240,
+  "no": 13,
+  "split": 17,
+  "known": 179,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "βασίλεια",
+    "queen, princess,",
+    "βασιλικός",
+    "royal, kingly,, truly kingly,, art of ruling,"
+   ],
+   [
+    "βασιλεία",
+    "kingdom, dominion,, hereditary monarchy,, the",
+    "βασιλικός",
+    "royal, kingly,, truly kingly,, art of ruling,"
+   ],
+   [
+    "πολιτικός",
+    "of, for,, relating to citizens,, ager publicu",
+    "πολιτεία",
+    "condition and rights of a citizen, citizenshi"
+   ],
+   [
+    "βασιλικός",
+    "royal, kingly,, truly kingly,, art of ruling,",
+    "βασίλειον",
+    "kingly dwelling, palace,, seat of empire, cap"
+   ],
+   [
+    "ἡγεμονία",
+    "leading the way, going first, example, author",
+    "ἡγεμονικός",
+    "of, for a leader, ready to lead, guide, vital"
+   ],
+   [
+    "γεωμετρικός",
+    "of, for geometry, geometrical, geometry, geom",
+    "γεωμετρία",
+    "geometry, land-survey, land-tax,, tax for sur"
+   ]
+  ],
+  "out": [
+   [
+    "γένειον",
+    "part covered by the beard, chin, chin, beard,",
+    "γενικός",
+    "belonging to, connected with the, generic, pr"
+   ],
+   [
+    "ἔνδεια",
+    "want, lack, deficiency, defect, want, need, w",
+    "ἔνδικος",
+    "according to right, just, legitimate, truth, "
+   ],
+   [
+    "γένειον",
+    "part covered by the beard, chin, chin, beard,",
+    "γενικός",
+    "belonging to, connected with the, generic, pr"
+   ],
+   [
+    "ἐπίνειον",
+    "sea-port, harbours, at a port",
+    "ἐπίνικος",
+    ", cf. (dub.l.):  (sc. , , (pl.)."
+   ],
+   [
+    "ἔνδεια",
+    "want, lack, deficiency, defect, want, need, w",
+    "ἔνδικος",
+    "according to right, just, legitimate, truth, "
+   ],
+   [
+    "ἄνοια",
+    "the character of an, want of understanding, f",
+    "ἄνοικος",
+    "houseless, homeless,"
+   ],
+   [
+    "ῥοιά",
+    "r(oia/, h(, later \n                  Att.\n   ",
+    "ῥοικός",
+    "crooked, bow, curvature"
+   ],
+   [
+    "ῥοία",
+    "flow, flux",
+    "ῥοικός",
+    "crooked, bow, curvature"
+   ],
+   [
+    "τηλία",
+    "board, table with a raised rim, edge, corn-se",
+    "τηλίκος",
+    "of such an age, so old, so young, so young, s"
+   ],
+   [
+    "θυμία",
+    "qu_mi/a, \n                  Ion.\n            ",
+    "θυμικός",
+    "high-spirited, irascible"
+   ],
+   [
+    "μελία",
+    "manna ash, Fraxinus Ornus, ashen spear",
+    "μελικός",
+    "lyric, lyric poet, lyrically"
+   ],
+   [
+    "ἔκδικος",
+    "lawless, unjust,, maintaining the right, aven",
+    "ἔκδεια",
+    "falling short, being in arrear,, deficit,, sh"
+   ]
+  ],
+  "dis": [
+   [
+    "βασιλικός",
+    "royal, kingly,, truly kingly,, art of ruling,",
+    "βασίλειον",
+    "kingly dwelling, palace,, seat of empire, cap"
+   ],
+   [
+    "μαντεῖον",
+    "oracle, oracular response, seat of an oracle,",
+    "μαντικός",
+    "prophetic, oracular, oracular, prophetic, of "
+   ],
+   [
+    "παιδιά",
+    "childish play, pastime, amusement, a game, in",
+    "παιδικός",
+    "of a child, for, like a child, boy, girl"
+   ],
+   [
+    "βασίλειον",
+    "kingly dwelling, palace,, seat of empire, cap",
+    "βασιλικός",
+    "royal, kingly,, truly kingly,, art of ruling,"
+   ],
+   [
+    "πατρικός",
+    "derived from one's fathers, hereditary, by ri",
+    "πατριά",
+    "lineage, descent, by the father's side, clan,"
+   ],
+   [
+    "λογικός",
+    "of, for speaking, speech, of speech, speech",
+    "λογία",
+    "logic, reasoning, study of"
+   ],
+   [
+    "εὔνοια",
+    "goodwill, favour, partially, for the love, fo",
+    "εὐνοϊκός",
+    "welldisposed, kindly, favourable"
+   ],
+   [
+    "ἀνδρεῖα",
+    "",
+    "ἀνδρικός",
+    "masculine, manly,, of manly toil,, like men, "
+   ]
+  ]
+ },
+ {
+  "id": 34,
+  "name": "-ος word beside -ωσις or -ωμα noun",
+  "why": "A word in -ος makes an -όω verb, real or implied, whose nouns end in -ωσις for the process and -ωμα for the result.",
+  "trap": "In nouns from πίπτω the ω belongs to the root, as with ἄποπτος (seen from afar) / ἀπόπτωσις (falling off).",
+  "pairs": 137,
+  "yes": 132,
+  "no": 5,
+  "split": 16,
+  "known": 89,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "κενός",
+    "empty, empty, pause, the void of space, cavit",
+    "κένωσις",
+    "emptying, depletion, evacuation, depletion, l"
+   ],
+   [
+    "ἐναντίος",
+    "opposite, on the opposite side, opposite, fro",
+    "ἐναντίωσις",
+    "opposition, opposition,, disagreement, discre"
+   ],
+   [
+    "ἐναντίος",
+    "opposite, on the opposite side, opposite, fro",
+    "ἐναντίωσις",
+    "opposition, opposition,, disagreement, discre"
+   ],
+   [
+    "τέλειος",
+    "perfect, entire, without spot, blemish, perfe",
+    "τελείωσις",
+    "development, completion, saturation, executio"
+   ],
+   [
+    "τέλειος",
+    "perfect, entire, without spot, blemish, perfe",
+    "τελείωσις",
+    "development, completion, saturation, executio"
+   ],
+   [
+    "ὅμοιος",
+    "like, resembling,, similar, more like,, most ",
+    "ὁμοίωσις",
+    "a being made like,, likeness, resemblance,, e"
+   ]
+  ],
+  "out": [
+   [
+    "ἄναγνος",
+    "unclean, unholy, defiled,",
+    "ἀνάγνωσις",
+    "recognition,, reading,, reading aloud,, publi"
+   ],
+   [
+    "ἀνάλωσις",
+    "outlay, expenditure,, wasting, consumption,",
+    "ἄναλος",
+    "without salt, not salted,, which is no salt, "
+   ],
+   [
+    "ἀραῖος",
+    "prayed to, entreated,, prayed against, accurs",
+    "ἀραίωσις",
+    "becoming, making porous, rarefaction,, porosi"
+   ],
+   [
+    "μῦρος",
+    "mu=ros, o(, a kind of sea-eel, \n             ",
+    "μύρωμα",
+    "ointment spread for use"
+   ],
+   [
+    "ἄποπτος",
+    "seen, to be seen from, a conspicuous place,, ",
+    "ἀπόπτωσις",
+    "falling off, away,, deposition,, direction in"
+   ]
+  ],
+  "dis": [
+   [
+    "τέλειος",
+    "perfect, entire, without spot, blemish, perfe",
+    "τελείωσις",
+    "development, completion, saturation, executio"
+   ],
+   [
+    "τέλειος",
+    "perfect, entire, without spot, blemish, perfe",
+    "τελείωσις",
+    "development, completion, saturation, executio"
+   ],
+   [
+    "ἄξιος",
+    "counterbalancing,, weighing as much, of like ",
+    "ἀξίωσις",
+    "thinking worthy,, deeming, fit, being thought"
+   ],
+   [
+    "ἀξίωσις",
+    "thinking worthy,, deeming, fit, being thought",
+    "ἄξιος",
+    "counterbalancing,, weighing as much, of like "
+   ],
+   [
+    "δίκαιος",
+    "observant of custom, rule,, of social rule, w",
+    "δικαίωσις",
+    "setting right, doing justice to:, condemnatio"
+   ],
+   [
+    "δίκαιος",
+    "observant of custom, rule,, of social rule, w",
+    "δικαίωσις",
+    "setting right, doing justice to:, condemnatio"
+   ],
+   [
+    "καρπός",
+    "fruit, the fruits of the earth, corn, harvest",
+    "κάρπωμα",
+    "fruit, profit, offering offruits"
+   ],
+   [
+    "πῆρος",
+    "loss of strength, dotage",
+    "πήρωμα",
+    "mutilated, imperfect animal"
+   ]
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Adjective and -αίνω or -ύνω verb",
+  "why": "An adjective makes a verb in -αίνω or -ύνω that usually means to make something so, or sometimes to be so.",
+  "trap": "The verb may come from another adjective with the same beginning, as with μέλος (limb) / μελαίνω (blacken, from μέλας).",
+  "pairs": 97,
+  "yes": 93,
+  "no": 4,
+  "split": 15,
+  "known": 70,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "θερμαίνω",
+    "warm, heat, cause to be warmed, to be heated,",
+    "θερμός",
+    "hot, hot, feverish, hot-headed, hasty, still "
+   ],
+   [
+    "ξηρός",
+    "dry,, dry, ripe, solid, hay,",
+    "ξηραίνω",
+    "—parch, dry up,, make costive,, to be, become"
+   ],
+   [
+    "βαρύς",
+    "heavy in weight,, strength and force,, bushy,",
+    "βαρύνω",
+    "weigh down, oppress, depress,, he is heavy,, "
+   ],
+   [
+    "παχύς",
+    "thick, stout, thick, fat, rich, fertile, well",
+    "παχύνω",
+    "fatten, grow fat, thicken, strengthen, cause "
+   ],
+   [
+    "χαλεπός",
+    "difficult, hard to bear, painful, grievous, s",
+    "χαλεπαίνω",
+    "to be severe, sore, grievous,, to be violent,"
+   ],
+   [
+    "χαλεπός",
+    "difficult, hard to bear, painful, grievous, s",
+    "χαλεπαίνω",
+    "to be severe, sore, grievous,, to be violent,"
+   ]
+  ],
+  "out": [
+   [
+    "ἐντός",
+    "e)/ntos, to/, \n                  \n           ",
+    "ἐντύνω",
+    "equip, deck out, get ready,, was harnessing, "
+   ],
+   [
+    "μέλος",
+    "limb, bodily frame, limb by limb, dismember, ",
+    "μελαίνω",
+    "blacken, make black, use an obscure, had her,"
+   ],
+   [
+    "φορός",
+    "bearing:, bringing on one's way, forwarding;,",
+    "φορύνω",
+    "defile, spoil,"
+   ],
+   [
+    "φορύνω",
+    "defile, spoil,",
+    "φορός",
+    "bearing:, bringing on one's way, forwarding;,"
+   ]
+  ],
+  "dis": [
+   [
+    "ὑγρός",
+    "wet, moist, fluid, raw, liquid, moist, rainy,",
+    "ὑγραίνω",
+    "wet, mositen,, water, collect in pools,, to b"
+   ],
+   [
+    "σεμνός",
+    "revered, august, holy, devoted to the gods, h",
+    "σεμνύνω",
+    "exalt, magnify, did he throw a cloak of majes"
+   ],
+   [
+    "πλατός",
+    "approachable,",
+    "πλατύνω",
+    "widen,, widen, out,, widen one's, grow broad,"
+   ],
+   [
+    "σκληρός",
+    "sklh=ros: \n               no/shma/ ti a)raxni",
+    "σκληρύνω",
+    "harden, to be hardened, grow hard, harden"
+   ],
+   [
+    "ὀξύς",
+    "wood sorrel, Oxalis Acetosella,, great sea-ru",
+    "ὀξύνω",
+    "Acut.(Sp., sharpen, point,, goad to anger, pr"
+   ],
+   [
+    "σεμνύνω",
+    "exalt, magnify, did he throw a cloak of majes",
+    "σεμνός",
+    "revered, august, holy, devoted to the gods, h"
+   ],
+   [
+    "λαμπρός",
+    "bright, radiant, bright, toga candida, clear,",
+    "λαμπρύνω",
+    "make bright, brilliant, deck with bright, mak"
+   ],
+   [
+    "λαμπρός",
+    "bright, radiant, bright, toga candida, clear,",
+    "λαμπρύνω",
+    "make bright, brilliant, deck with bright, mak"
+   ]
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Noun and -φόρος compound",
+  "why": "A noun joins with -φόρος, from φέρω, to make a word meaning carrying or bearing that thing.",
+  "trap": "The first part may be a different noun that looks the same, as with πυροφόρος (fire-bearing, from πῦρ) / πυρός (wheat).",
+  "pairs": 39,
+  "yes": 38,
+  "no": 1,
+  "split": 14,
+  "known": 34,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "μισθός",
+    "hire, wages, of our hired service, for hire, ",
+    "μισθοφόρος",
+    "serving for hire, pay, mercenary, manned with"
+   ],
+   [
+    "λαοφόρος",
+    "bearing people, a highway, thoroughfare, thor",
+    "λαός",
+    "men, foot and horse, foot, a land army, the c"
+   ],
+   [
+    "σκεῦος",
+    "vessel, implement of any kind, all that belon",
+    "σκευοφόρος",
+    "carrying, baggage, pack-animals, baggage-carr"
+   ],
+   [
+    "καρπός",
+    "fruit, the fruits of the earth, corn, harvest",
+    "καρποφόρος",
+    "fruit-bearing, fruitful"
+   ],
+   [
+    "ὄνησις",
+    "use, profit, advantage,, a delight, advantage",
+    "ὀνησιφόρος",
+    "bringing advantage, beneficial,, remunerative"
+   ],
+   [
+    "πυροφόρος",
+    "inflammatory missiles, engines, bearer of sac",
+    "πυρός",
+    "wheat, Triticum vulgare, it, a grain of wheat"
+   ]
+  ],
+  "out": [
+   [
+    "δειπνοφόρος",
+    "carrying meals,, carrying meat-offerings,",
+    "δεῖπνος",
+    "dei=pnos, o(, late form of dei=pnon, \n       "
+   ]
+  ],
+  "dis": [
+   [
+    "μισθός",
+    "hire, wages, of our hired service, for hire, ",
+    "μισθοφόρος",
+    "serving for hire, pay, mercenary, manned with"
+   ],
+   [
+    "σκεῦος",
+    "vessel, implement of any kind, all that belon",
+    "σκευοφόρος",
+    "carrying, baggage, pack-animals, baggage-carr"
+   ],
+   [
+    "καρπός",
+    "fruit, the fruits of the earth, corn, harvest",
+    "καρποφόρος",
+    "fruit-bearing, fruitful"
+   ],
+   [
+    "πυροφόρος",
+    "inflammatory missiles, engines, bearer of sac",
+    "πυρός",
+    "wheat, Triticum vulgare, it, a grain of wheat"
+   ],
+   [
+    "σῖτος",
+    "grain, the corn, its, corn, food made from gr",
+    "σιτοφόρος",
+    "carrying cron; provisions; producing corn"
+   ],
+   [
+    "θεός",
+    "God, the Deity, against his will, bless you! ",
+    "θεόφορος",
+    "bearing, carrying a god, possessed by a god, "
+   ],
+   [
+    "δασμός",
+    "division of spoil,, tribute,, tribute paid",
+    "δασμοφόρος",
+    "tributary,"
+   ],
+   [
+    "κριός",
+    "ram, ram, battering-ram, seamonster, mussel",
+    "κριοφόρος",
+    "carrying battering-rams, bearing a ram"
+   ]
+  ]
+ },
+ {
+  "id": 2,
+  "name": "-ία noun and -έω verb",
+  "why": "The abstract noun in -ία and the verb in -έω are sister words, usually both built on the same -ος or -ης word.",
+  "trap": "",
+  "pairs": 432,
+  "yes": 429,
+  "no": 3,
+  "split": 13,
+  "known": 379,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "αἰτία",
+    "responsibility, guilt, blame, accusation, res",
+    "αἰτέω",
+    "ask, beg, ask for, demand, ask leave, to ask,"
+   ],
+   [
+    "κατηγορέω",
+    "speak against, accuse, denounce, accused, bri",
+    "κατηγορία",
+    "accusation, charges, accusation, predication,"
+   ],
+   [
+    "οἰκέω",
+    "inhabit,, have, enjoy,, to be inhabited,, the",
+    "οἰκία",
+    "building, house, dwelling,, home,, home,, hou"
+   ],
+   [
+    "θεωρία",
+    "sending of, state-ambassadors, the, themselve",
+    "θεωρέω",
+    "to be a, to be sent to consult an oracle, to "
+   ],
+   [
+    "φιλία",
+    "affectionate regard, friendship, loving, affe",
+    "φιλέω",
+    "love, regard with affection,, sexual love, fr"
+   ],
+   [
+    "ἱστορία",
+    "inquiry, systematic, scientific observation, ",
+    "ἱστορέω",
+    "inquire into, about, inquire about, examine, "
+   ]
+  ],
+  "out": [
+   [
+    "πολέω",
+    "go about, range ouer, haunt,, revolve,, turn ",
+    "πολιά",
+    "greyness of hair,"
+   ],
+   [
+    "καλέω",
+    "call, summon, they had been summoned, demand,",
+    "καλιά",
+    "wooden dwelling, hut, barn, granary, nest, la"
+   ],
+   [
+    "μορία",
+    "the sacred olives, olives that grew in the pr",
+    "μορέω",
+    "make with pain and toil, boiled"
+   ]
+  ],
+  "dis": [
+   [
+    "ἀργία",
+    "want of employment,, idleness, laziness,, wou",
+    "ἀργέω",
+    "to be unemployed, do nothing,, keep Sabbath,,"
+   ],
+   [
+    "ὁμόνοια",
+    "oneness of mind, unanimity, concord,, Concord",
+    "ὁμονοέω",
+    "to be of one mind, agree,, united, to be agre"
+   ],
+   [
+    "σκοπέω",
+    "behold, contemplate, examine, inspect, look o",
+    "σκοπιά",
+    "lookout-place, hill-top, lookout-place, watch"
+   ],
+   [
+    "λαλέω",
+    "talk, chat, prattle, talk to, talk, speak, ta",
+    "λαλιά",
+    "talk, chat, common talk, report, discussion, "
+   ],
+   [
+    "συννοέω",
+    "meditate, reflect upon, think, make plans, co",
+    "σύννοια",
+    "meditation, thought, anxious thought, anxiety"
+   ],
+   [
+    "ἀγρέω",
+    "take, seize, captures, take!, take it!, comeo",
+    "ἀγρία",
+    "see ἄγρα II"
+   ],
+   [
+    "δυσφορέω",
+    "to be impatient, angry, vexed, to feel, ill",
+    "δυσφορία",
+    "malaise, discomfort, vexation, distress"
+   ],
+   [
+    "οὐρέω",
+    "make water, pass with the water, is, diuretic",
+    "οὐρία",
+    "ou)ri/a, h(, \n                  \n            "
+   ]
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Adjective and -της (-ότης) quality noun",
+  "why": "An adjective adds -της, so that -ος becomes -ότης, to name its quality, like English -ness.",
+  "trap": "",
+  "pairs": 312,
+  "yes": 307,
+  "no": 5,
+  "split": 13,
+  "known": 253,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "ποιός",
+    "of a certain nature, kind,, quality,, such-an",
+    "ποιότης",
+    "quality,"
+   ],
+   [
+    "θερμός",
+    "hot, hot, feverish, hot-headed, hasty, still ",
+    "θερμότης",
+    "heat, heat, passion"
+   ],
+   [
+    "ὑγρός",
+    "wet, moist, fluid, raw, liquid, moist, rainy,",
+    "ὑγρότης",
+    "wetness, moisture,, fluidity, a fluid,, dampn"
+   ],
+   [
+    "ὅμοιος",
+    "like, resembling,, similar, more like,, most ",
+    "ὁμοιότης",
+    "likeness, resemblance,, mode, like, correspon"
+   ],
+   [
+    "ὁμοιότης",
+    "likeness, resemblance,, mode, like, correspon",
+    "ὅμοιος",
+    "like, resembling,, similar, more like,, most "
+   ],
+   [
+    "ξηρός",
+    "dry,, dry, ripe, solid, hay,",
+    "ξηρότης",
+    "dryness,, dryness,, soundness,, drought,, dry"
+   ]
+  ],
+  "out": [
+   [
+    "ἕνος",
+    "belonging to the former of two periods, last ",
+    "ἑνότης",
+    "unity,, union,"
+   ],
+   [
+    "ἁλής",
+    "thronged, crowded, in a mass, sṃ",
+    "ἀλήτης",
+    "wanderer, vagabond, one who has wandered, vag"
+   ],
+   [
+    "ἀραῖος",
+    "prayed to, entreated,, prayed against, accurs",
+    "ἀραιότης",
+    "looseness of substance, porousness, rarity,, "
+   ],
+   [
+    "ἔνος",
+    "year,",
+    "ἑνότης",
+    "unity,, union,"
+   ],
+   [
+    "δημός",
+    "fat,, with fat, and fat",
+    "δημότης",
+    "one of the people, commoner,, popularly,, one"
+   ]
+  ],
+  "dis": [
+   [
+    "τέλειος",
+    "perfect, entire, without spot, blemish, perfe",
+    "τελειότης",
+    "completeness, perfection"
+   ],
+   [
+    "τέλειος",
+    "perfect, entire, without spot, blemish, perfe",
+    "τελειότης",
+    "completeness, perfection"
+   ],
+   [
+    "θεός",
+    "God, the Deity, against his will, bless you! ",
+    "θεότης",
+    "divinity, divine nature,, for religious reaso"
+   ],
+   [
+    "ἄθεος",
+    "without God, denying the gods, godless, ungod",
+    "ἀθεότης",
+    "godlessness, atheism, neglect of the gods of "
+   ],
+   [
+    "ὠκύς",
+    "quick, swift, fleet,, quickness, sharpness,, ",
+    "ὠκύτης",
+    "swiftness, fleetness,"
+   ],
+   [
+    "διάφορος",
+    "different, unlike,, differing from,, several,",
+    "διαφορότης",
+    "difference,"
+   ],
+   [
+    "διάφορος",
+    "different, unlike,, differing from,, several,",
+    "διαφορότης",
+    "difference,"
+   ],
+   [
+    "ἀθεότης",
+    "godlessness, atheism, neglect of the gods of ",
+    "ἄθεος",
+    "without God, denying the gods, godless, ungod"
+   ]
+  ]
+ },
+ {
+  "id": 20,
+  "name": "-ος word and -εύω verb",
+  "why": "A noun or adjective in -ος can make a verb in -εύω meaning to be, act as or busy oneself with it.",
+  "trap": "The verb often comes from another word with the same beginning, as with ἥμερος (tame) / ἡμερεύω (spend the day, from ἡμέρα).",
+  "pairs": 215,
+  "yes": 205,
+  "no": 10,
+  "split": 13,
+  "known": 187,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "πορεύω",
+    "make to go, carry, convey,, carry, ferry over",
+    "πόρος",
+    "means of passing a river, ford, ferry,, the f"
+   ],
+   [
+    "στρατός",
+    "army, host., the commons, people, band, body",
+    "στρατεύω",
+    "advance with an army, fleet, wage war, they h"
+   ],
+   [
+    "κίνδυνος",
+    "danger, hazard, venture, danger of, from, a r",
+    "κινδυνεύω",
+    "to be daring, run risk, venture, make a ventu"
+   ],
+   [
+    "δοῦλος",
+    "born bondman, slave,, one made a slave,, bond",
+    "δουλεύω",
+    "to be a slave,, serve, be subject,, make ones"
+   ],
+   [
+    "φόνος",
+    "murder, slaughter,, killing, killing, killing",
+    "φονεύω",
+    "murder, kill,, to be slain,, stain with blood"
+   ],
+   [
+    "δουλεύω",
+    "to be a slave,, serve, be subject,, make ones",
+    "δοῦλος",
+    "born bondman, slave,, one made a slave,, bond"
+   ]
+  ],
+  "out": [
+   [
+    "ἄπονος",
+    "without toil, trouble,, easiest,, costing, no",
+    "ἀπονεύω",
+    "bend away from, turn off, incline towards,, h"
+   ],
+   [
+    "ἄπονος",
+    "without toil, trouble,, easiest,, costing, no",
+    "ἀπονεύω",
+    "bend away from, turn off, incline towards,, h"
+   ],
+   [
+    "ἁγνεύω",
+    "consider as part of purity, make it a point o",
+    "ἄγνος",
+    "chaste-tree, Vitex Agnus-castus,, H A, a fish"
+   ],
+   [
+    "δημεύω",
+    "seize as public property,, confiscate,, make ",
+    "δημός",
+    "fat,, with fat, and fat"
+   ],
+   [
+    "μαστός",
+    "b,, the man's breast, the woman's:— breast, a",
+    "μαστεύω",
+    "seek, search after, crave, need, seek, strive"
+   ],
+   [
+    "δοκεύω",
+    "keep an eye upon, watch narrowly,, watches, h",
+    "δοκός",
+    "bearing-beam, main beam,, balk, beam,, bar, f"
+   ],
+   [
+    "ὀϊστεύω",
+    "shoot arrows,, with an arrow,, shoot with an ",
+    "οἰστός",
+    "that can be borne, endurable,"
+   ],
+   [
+    "ὀπτός",
+    "roasted, broiled,, roast,, baked,, baked, bur",
+    "ὀπτεύω",
+    "see"
+   ],
+   [
+    "δημεύω",
+    "seize as public property,, confiscate,, make ",
+    "δημός",
+    "fat,, with fat, and fat"
+   ],
+   [
+    "ἐπισεύω",
+    "put in motion, against, set on, hurry, hasten",
+    "ἔπισος",
+    "= ἴσος, Plb. 3.115.1, LXX Si. 9.10."
+   ]
+  ],
+  "dis": [
+   [
+    "ἄριστος",
+    "best, best, noblest, a chief,, best",
+    "ἀριστεύω",
+    "to be best, bravest,, gain the prize for valo"
+   ],
+   [
+    "δεσμός",
+    "band, bond, anything for tying and fastening,",
+    "δεσμεύω",
+    "fetter, put in chains,, tie together,, bind f"
+   ],
+   [
+    "μαθητός",
+    "learnt, that may be learnt, by",
+    "μαθητεύω",
+    "to be pupil, to, make a disciple of, instruct"
+   ],
+   [
+    "πορθμός",
+    "ferry, place crossed by a ferry, strait, narr",
+    "πορθμεύω",
+    "carry, ferry over, carry over, carry,, advanc"
+   ],
+   [
+    "ἥμερος",
+    "tame, cultivated, cultivated, reclaimed, Aër.",
+    "ἡμερεύω",
+    "spend the day, to travel the whole day, pass "
+   ],
+   [
+    "ἥμερος",
+    "tame, cultivated, cultivated, reclaimed, Aër.",
+    "ἡμερεύω",
+    "spend the day, to travel the whole day, pass "
+   ],
+   [
+    "ἀριστεύω",
+    "to be best, bravest,, gain the prize for valo",
+    "ἄριστος",
+    "best, best, noblest, a chief,, best"
+   ],
+   [
+    "ἔξοδος",
+    "going out,, marching out, military expedition",
+    "ἐξοδεύω",
+    "march out,, depart,, egress, depart this life"
+   ]
+  ]
+ },
+ {
+  "id": 21,
+  "name": "-ίζω or -άζω verb and -σμός noun",
+  "why": "Verbs in -ίζω and -άζω make action nouns in -ισμός and -ασμός, the source of English -ism.",
+  "trap": "A noun in -σμός may belong to a verb without ζ, as with χρησμός (oracle, from χράω) / χρῄζω (need).",
+  "pairs": 120,
+  "yes": 118,
+  "no": 2,
+  "split": 13,
+  "known": 80,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "ὁρίζω",
+    "divide, separate from, as a border, boundary,",
+    "ὁρισμός",
+    "marking out by boundaries, limitation,, bound"
+   ],
+   [
+    "πειράζω",
+    "make proof, trial of, attempt, attempt, make ",
+    "πειρασμός",
+    "trial, worry, temptation"
+   ],
+   [
+    "θερισμός",
+    "mowing, reaping, reaping-time, harvest, harve",
+    "θερίζω",
+    "do summer-work, mow, reap, harvest, mow down,"
+   ],
+   [
+    "μερίζω",
+    "divide, distribute, make a division, split up",
+    "μερισμός",
+    "dividing, division, apportionment, allocation"
+   ],
+   [
+    "ἀφανίζω",
+    "make unseen, hide,, hush up,, lose sight of,,",
+    "ἀφανισμός",
+    "extermination, destruction,, occultation,, oc"
+   ],
+   [
+    "σχηματίζω",
+    "assume a certain form, figure, posture, posit",
+    "σχηματισμός",
+    "configuration, bearing, attitude, expressions"
+   ]
+  ],
+  "out": [
+   [
+    "χρησμός",
+    "oracular response, oracle,, an oracle",
+    "χρῄζω",
+    "want, lack, have need of,, needy, poor,, desi"
+   ],
+   [
+    "χρησμός",
+    "oracular response, oracle,, an oracle",
+    "χρήζω",
+    ""
+   ]
+  ],
+  "dis": [
+   [
+    "ὁρίζω",
+    "divide, separate from, as a border, boundary,",
+    "ὁρισμός",
+    "marking out by boundaries, limitation,, bound"
+   ],
+   [
+    "πειράζω",
+    "make proof, trial of, attempt, attempt, make ",
+    "πειρασμός",
+    "trial, worry, temptation"
+   ],
+   [
+    "χωρίζω",
+    "separate, divide,, exclude,, the Separators,,",
+    "χωρισμός",
+    "renewed execution"
+   ],
+   [
+    "κατακλύζω",
+    "deluge, inundate, deluge, overwhelm, make, ov",
+    "κατακλυσμός",
+    "flood, inundation,, deluge, affusion, douche"
+   ],
+   [
+    "κλύζω",
+    "wash, dash over, surge up, was dashed high, t",
+    "κλυσμός",
+    ", , , ap. , Mnesith. ap. eund. ."
+   ],
+   [
+    "χλευάζω",
+    "jest, scoff,, scoff, jeer at, treat scornfull",
+    "χλευασμός",
+    "irony,, mockery,, piece of impertinence,"
+   ],
+   [
+    "ἐναγίζω",
+    "offer sacrifice to the dead",
+    "ἐναγισμός",
+    "offering to the dead, sacrifice"
+   ],
+   [
+    "καταρτίζω",
+    "adjust, put in order, restore, mend,, set, fo",
+    "καταρτισμός",
+    "restoration, reconciliation, furnishing, prep"
+   ]
+  ]
+ },
+ {
+  "id": 24,
+  "name": "-η or -α noun and -άω verb",
+  "why": "A feminine noun in -η or -α makes a verb in -άω meaning to do, have or suffer what the noun names.",
+  "trap": "Neuter nouns in -μα end in -α but do not make -άω verbs this way, as with δόμα (gift) / δομάω (build).",
+  "pairs": 130,
+  "yes": 123,
+  "no": 7,
+  "split": 13,
+  "known": 103,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "τιμάω",
+    "honour, revere, reverence, bestow honours, re",
+    "τιμή",
+    "worship, esteem, honour, honours, due regard,"
+   ],
+   [
+    "νικάω",
+    "conquer, prevail, conqueror,, conquered,, won",
+    "νίκη",
+    "victory,, victory, victory in the games,, vic"
+   ],
+   [
+    "ὁρμή",
+    "rapid motion forwards, onrush, onset, assault",
+    "ὁρμάω",
+    "set in motion, urge on, cheer on,, tear, insp"
+   ],
+   [
+    "τελευτή",
+    "completion, accomplishment, event, issue, ter",
+    "τελευτάω",
+    "bring to pass, accomplish, fulfil, bring abou"
+   ],
+   [
+    "ἀγάπη",
+    "love,, love, brotherly love, charity,, love-f",
+    "ἀγαπάω",
+    "greet with affection, show affection for, to "
+   ],
+   [
+    "πειράω",
+    "attempt, endeavour, try, make trial of, make ",
+    "πεῖρα",
+    "trial, attempt, being proved, experience, a t"
+   ]
+  ],
+  "out": [
+   [
+    "ἐπιθυμία",
+    "desire, yearning, by passion, appetite, sexua",
+    "ἐπιθυμιάω",
+    "offer incense"
+   ],
+   [
+    "ἀλοάω",
+    "tread, thresh,, thresh, smite,, cudgel, thras",
+    "ἀλόη",
+    "bitter aloes, Aloe vera,, hepatic aloes, Aloe"
+   ],
+   [
+    "λῆμα",
+    "will, desire, purpose, wil, proud, of will, t",
+    "λημάω",
+    "to be bleared, to be blear-eyed, purblind, to"
+   ],
+   [
+    "πειράω",
+    "attempt, endeavour, try, make trial of, make ",
+    "πειρά",
+    "sharp point"
+   ],
+   [
+    "δόμα",
+    "gift,, payment,",
+    "δομάω",
+    "= δέμω:—Pass., λίθοι εὖ δεδομημένοι Aristid. "
+   ],
+   [
+    "πινάω",
+    "to be dirty",
+    "πίνη",
+    "pinna, pearl"
+   ],
+   [
+    "βριάω",
+    "make strong and mighty, to be strong",
+    "βρία",
+    "= πόλις (Thracian), Str. 7.6.1; but, = κώμη, "
+   ]
+  ],
+  "dis": [
+   [
+    "πειράω",
+    "attempt, endeavour, try, make trial of, make ",
+    "πεῖρα",
+    "trial, attempt, being proved, experience, a t"
+   ],
+   [
+    "πλανάω",
+    "cause to wander, lead from the subject, lead ",
+    "πλάνη",
+    "wandering, roaming, discursive treatment, goi"
+   ],
+   [
+    "δαπάνη",
+    "cost, expenditure,, the cost, I.., money spen",
+    "δαπανάω",
+    "spend,, to spend, defrayed, spend,, consume, "
+   ],
+   [
+    "μελέτη",
+    "care, attention, care for, attention, care ta",
+    "μελετάω",
+    "take thought, care for, treat, attend to, stu"
+   ],
+   [
+    "πυρία",
+    "vapour-bath, external application of heat, to",
+    "πυριάω",
+    "put, in a vapour-bath, take a vapour-bath, fo"
+   ],
+   [
+    "καταβοάω",
+    "bawl, cry out, inveigh against, have clamour ",
+    "καταβοή",
+    "outcry against"
+   ],
+   [
+    "συλάω",
+    "strip off, strip off, strip off from, strip, ",
+    "σύλη",
+    "the right of seizing the ship, cargo, right o"
+   ],
+   [
+    "φθείρω",
+    "destroy, waste, miscarry,, to be destroyed,, ",
+    "φθείρ",
+    "louse,, morbus pedicularis, lice, sea-fish, N"
+   ]
+  ]
+ },
+ {
+  "id": 30,
+  "name": "-ώδης and -ειδής adjectives of likeness",
+  "why": "A noun makes an adjective in -ώδης (like, or full of) or -ειδής (having the form of), and an -όω verb may stand beside it from the same noun.",
+  "trap": "Nouns that differ only in accent get confused, as with θυμοειδής (high-spirited, from θυμός) / θύμος (thyme).",
+  "pairs": 171,
+  "yes": 167,
+  "no": 4,
+  "split": 12,
+  "known": 36,
+  "opus": [
+   9,
+   10
+  ],
+  "ex": [
+   [
+    "θυμός",
+    "soul, spirit, the principle of life, feeling ",
+    "θυμοειδής",
+    "high-spirited, Aër., passionate, hot-tempered"
+   ],
+   [
+    "χόλος",
+    "gall, bile,, gall, bitter anger, wrath,, rage",
+    "χολώδης",
+    "like bile, gall, bilious,, caused by biliousn"
+   ],
+   [
+    "νόσος",
+    "sickness, disease, plague,, distress, anguish",
+    "νοσώδης",
+    "sickly, ailing,, sickly condition,, unwholeso"
+   ],
+   [
+    "χολόω",
+    "anger, provoke,, to anger, by, to be angered,",
+    "χολώδης",
+    "like bile, gall, bilious,, caused by biliousn"
+   ],
+   [
+    "πυρός",
+    "wheat, Triticum vulgare, it, a grain of wheat",
+    "πυρώδης",
+    "cereal"
+   ],
+   [
+    "πυρόω",
+    "burn with fire, burn up, burn as a burnt sacr",
+    "πυρώδης",
+    "cereal"
+   ]
+  ],
+  "out": [
+   [
+    "θυμοειδής",
+    "high-spirited, Aër., passionate, hot-tempered",
+    "θύμος",
+    "qu/mos (A), o(, \n                  \n         "
+   ],
+   [
+    "δημός",
+    "fat,, with fat, and fat",
+    "δημώδης",
+    "popular, in the popular sense,, hackneyed,, c"
+   ],
+   [
+    "θύμος",
+    "qu/mos (A), o(, \n                  \n         ",
+    "θυμώδης",
+    "fierce"
+   ],
+   [
+    "θόλος",
+    "round building with conical roof, rotunda, th",
+    "θολώδης",
+    "muddy, turbid, Aër."
+   ]
+  ],
+  "dis": [
+   [
+    "μῦθος",
+    "word, speech, mere word, public speech, plea,",
+    "μυθώδης",
+    "legendary, fabulous, the domain of fable, fab"
+   ],
+   [
+    "τάραχος",
+    "= ταραχή, X. An. 1.8.2, Cyr. 7.1.32, Oec. 8.1",
+    "ταραχώδης",
+    "given to troubling, disturbing, uncertain, ba"
+   ],
+   [
+    "ἀνδρόω",
+    "change into a man,, rear up into manhood,, be",
+    "ἀνδρώδης",
+    "manly,"
+   ],
+   [
+    "πυρός",
+    "wheat, Triticum vulgare, it, a grain of wheat",
+    "πυροειδής",
+    "fiery"
+   ],
+   [
+    "κεφαλαιόω",
+    "bring under heads, sum up, characterize gener",
+    "κεφαλαιώδης",
+    "capital, principal,, the general character su"
+   ],
+   [
+    "ἐπεισοδιώδης",
+    "episodic, incoherent,, adventitious,",
+    "ἐπεισοδιόω",
+    "vary by introducing episodes,"
+   ],
+   [
+    "θηριώδης",
+    "full of wild beasts, infested by them, full o",
+    "θηριόω",
+    "make into a wild beast, come to the full size"
+   ],
+   [
+    "θρῆνος",
+    "dirge, lament, for, complaint, sad strain,, l",
+    "θρηνώδης",
+    "like a dirge, fit for a dirge, mournful mood"
+   ]
+  ]
+ },
+ {
+  "id": 36,
+  "name": "-ων adjective and -οσύνη noun",
+  "why": "An adjective in -ων, especially -φρων and -μων, makes a quality noun in -οσύνη.",
+  "trap": "",
+  "pairs": 35,
+  "yes": 35,
+  "no": 0,
+  "split": 12,
+  "known": 21,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "σωφροσύνη",
+    "soundness of mind, prudence, discretion, sani",
+    "σώφρων",
+    "of sound mind, discreet, prudent, reasonable,"
+   ],
+   [
+    "ἀφροσύνη",
+    "folly, thoughtlessness,",
+    "ἄφρων",
+    "senseless,, crazed, frantic,, silly, foolish,"
+   ],
+   [
+    "εὐφροσύνη",
+    "mirth, merriment, good cheer, festivily, with",
+    "εὔφρων",
+    "cheerful, merry, with good cheer, cheering, m"
+   ],
+   [
+    "ἀσχήμων",
+    "misshapen, ugly,, unseemly, shameful,, indeco",
+    "ἀσχημοσύνη",
+    "want of form,, ungracefulness,, awkwardness,,"
+   ],
+   [
+    "ἐλεήμων",
+    "pitiful, merciful",
+    "ἐλεημοσύνη",
+    "pity, mercy, charity, alms"
+   ],
+   [
+    "ἀγνωμοσύνη",
+    "want of acquaintance with, want of sense, fol",
+    "ἀγνώμων",
+    "ill-judging, senseless, inconsiderate, Aët., "
+   ]
+  ],
+  "out": [],
+  "dis": [
+   [
+    "ἀσχήμων",
+    "misshapen, ugly,, unseemly, shameful,, indeco",
+    "ἀσχημοσύνη",
+    "want of form,, ungracefulness,, awkwardness,,"
+   ],
+   [
+    "ἐλεήμων",
+    "pitiful, merciful",
+    "ἐλεημοσύνη",
+    "pity, mercy, charity, alms"
+   ],
+   [
+    "ἀγνωμοσύνη",
+    "want of acquaintance with, want of sense, fol",
+    "ἀγνώμων",
+    "ill-judging, senseless, inconsiderate, Aët., "
+   ],
+   [
+    "εὐσχήμων",
+    "elegant in figure, mien and bearing, graceful",
+    "εὐσχημοσύνη",
+    "gracefulness, elegance, decorum, refinement, "
+   ],
+   [
+    "εὐγνώμων",
+    "of good feeling, considerate, reasonable, not",
+    "εὐγνωμοσύνη",
+    "considerateness, courtesy, a reasonable spiri"
+   ],
+   [
+    "μνημοσύνη",
+    "remembrance, memory",
+    "μνήμων",
+    "mindful, remember, mindful of, giving heed to"
+   ],
+   [
+    "κακοπράγμων",
+    "doing evil, mischievous",
+    "κακοπραγμοσύνη",
+    "evil-doing"
+   ],
+   [
+    "παραφροσύνη",
+    "wandering of mind, derangement, delirium",
+    "παράφρων",
+    "wandering from reason, senseless, out of one'"
+   ]
+  ]
+ },
+ {
+  "id": 40,
+  "name": "Neuter -ος noun with ε and masculine -ος noun with ο",
+  "why": "One root can give both a neuter noun in -ος with ε and a masculine noun in -ος with ο.",
+  "trap": "Short nouns easily match by accident, as with ῥέθος (limb, face) / ῥόθος (rushing noise).",
+  "pairs": 18,
+  "yes": 16,
+  "no": 2,
+  "split": 11,
+  "known": 15,
+  "opus": [
+   8,
+   8
+  ],
+  "ex": [
+   [
+    "γένος",
+    "race, stock, kin, by race, ;, race, of kin",
+    "γόνος",
+    "that which is begotten, child, offspring, son"
+   ],
+   [
+    "μέρος",
+    "share, portion, allotment,, heritage, lot, de",
+    "μόρος",
+    "fate, destiny, doom, destiny, doom, death, vi"
+   ],
+   [
+    "λόχος",
+    "loxo/s, h(, Hellenistic form for lexw/, \n    ",
+    "λέχος",
+    "couch, bed, bedstead, bier, marriage-bed, mar"
+   ],
+   [
+    "τόκος",
+    "childbirth, parturition,, the time of parturi",
+    "τέκος",
+    "the young"
+   ],
+   [
+    "βέλος",
+    "missile, arrow, dart, hurled, thrown, of the ",
+    "βόλος",
+    "throw with a casting-net, a cast, the cast, n"
+   ],
+   [
+    "ὀβολός",
+    "obol,, worthless, valuable,",
+    "ὀβελός",
+    "spit,, pointed square pillar, obelisk,, horiz"
+   ]
+  ],
+  "out": [
+   [
+    "θέρος",
+    "summer, during the summer, in the course of i",
+    "θορός",
+    "semen genitale"
+   ],
+   [
+    "ῥέθος",
+    "limb, limbs, face, countenance, body",
+    "ῥόθος",
+    "rushing noise, roar of waves, dash of oars, s"
+   ]
+  ],
+  "dis": [
+   [
+    "γένος",
+    "race, stock, kin, by race, ;, race, of kin",
+    "γόνος",
+    "that which is begotten, child, offspring, son"
+   ],
+   [
+    "μέρος",
+    "share, portion, allotment,, heritage, lot, de",
+    "μόρος",
+    "fate, destiny, doom, destiny, doom, death, vi"
+   ],
+   [
+    "λόχος",
+    "loxo/s, h(, Hellenistic form for lexw/, \n    ",
+    "λέχος",
+    "couch, bed, bedstead, bier, marriage-bed, mar"
+   ],
+   [
+    "βέλος",
+    "missile, arrow, dart, hurled, thrown, of the ",
+    "βόλος",
+    "throw with a casting-net, a cast, the cast, n"
+   ],
+   [
+    "ὀβολός",
+    "obol,, worthless, valuable,",
+    "ὀβελός",
+    "spit,, pointed square pillar, obelisk,, horiz"
+   ],
+   [
+    "νομός",
+    "place of pasturage,, pasture,, pasture, herba",
+    "νέμος",
+    "wooded pasture, glade,"
+   ],
+   [
+    "νόμος",
+    "that which is in habitual practice, use, poss",
+    "νέμος",
+    "wooded pasture, glade,"
+   ],
+   [
+    "σκοπός",
+    "one that watches, one that looks about, after",
+    "σκέπος",
+    "= σκέπη, EM 597.19."
+   ]
+  ]
+ },
+ {
+  "id": 9,
+  "name": "Verb and -τέον (must be done)",
+  "why": "A verb makes a form in -τέον meaning that the action must be done.",
+  "trap": "Verbs whose stem changes can match the wrong verb, as with ἀπορρητέον (one must forbid) / ἀπορρέω (flow away).",
+  "pairs": 203,
+  "yes": 194,
+  "no": 9,
+  "split": 9,
+  "known": 172,
+  "opus": [
+   7,
+   10
+  ],
+  "ex": [
+   [
+    "ζητέω",
+    "seek, seek for, seeking, what is sought for, ",
+    "ζητητέον",
+    "seek, seek for, seeking, what is sought for, "
+   ],
+   [
+    "ποιέω",
+    "make, do., make, produce,, h', made",
+    "ποιητέον",
+    "make, do., make, produce,, h', made"
+   ],
+   [
+    "χρῄζω",
+    "want, lack, have need of,, needy, poor,, desi",
+    "χρηστέον",
+    "exploit together, join in peculation,"
+   ],
+   [
+    "νομίζω",
+    "use customarily, practise,, to have, in commo",
+    "νομιστέον",
+    "use customarily, practise,, to have, in commo"
+   ],
+   [
+    "πειράω",
+    "attempt, endeavour, try, make trial of, make ",
+    "πειρατέον",
+    "attempt, endeavour, try, make trial of, make "
+   ],
+   [
+    "θεωρέω",
+    "to be a, to be sent to consult an oracle, to ",
+    "θεωρητέον",
+    "to be a, to be sent to consult an oracle, to "
+   ]
+  ],
+  "out": [
+   [
+    "σκεπτέον",
+    "behold, contemplate, examine, inspect, look o",
+    "σκέπω",
+    "ske/pw,= skepa/zw, only in pres. and impf., \n"
+   ],
+   [
+    "προσθέω",
+    "run towards, to",
+    "προσθετέον",
+    "put to, put to, close, holding, close, apply"
+   ],
+   [
+    "ὑποθετέον",
+    "place under,, puts, under,, putting, under",
+    "ὑποθέω",
+    "make a secret attack,, cut in before,, suppla"
+   ],
+   [
+    "ἀνέω",
+    ", ( ), , Gr. , prob. in ( codd.). Cf.",
+    "ἀνετέον",
+    "send up, forth,, spew up, vomit,, make, sprin"
+   ],
+   [
+    "μεταθέω",
+    "run after, pursue, hunt, range over, hunt abo",
+    "μεταθετέον",
+    "place among, would, have caused, among, place"
+   ],
+   [
+    "προσχρῄζω",
+    "require, desire besides, request, to",
+    "προσχρηστέον",
+    "use, avail oneself of, besides, use, abuse"
+   ],
+   [
+    "ἀντιθέω",
+    "run against, compete in a race,, run contrary",
+    "ἀντιθετέον",
+    "set against, so as to oppose,, set against so"
+   ],
+   [
+    "ἐγκλάω",
+    "thwart, frustrate, break in, weak, to be bent",
+    "ἐγκλητέον",
+    "call in, demand, invoke, bring a charge, accu"
+   ],
+   [
+    "ἀπορρέω",
+    "Cat. Cod.Astr., flow, run off,, stream forth,",
+    "ἀπορρητέον",
+    "forbid,, forbidden,, dissuade,, bid farewell "
+   ]
+  ],
+  "dis": [
+   [
+    "χρῄζω",
+    "want, lack, have need of,, needy, poor,, desi",
+    "χρηστέον",
+    "exploit together, join in peculation,"
+   ],
+   [
+    "ἀναθέω",
+    "run up,, shoot up,, run up, rise,",
+    "ἀναθετέον",
+    "lay upon,, lay on, put on board ship,, refer,"
+   ],
+   [
+    "χωρίζω",
+    "separate, divide,, exclude,, the Separators,,",
+    "χωριστέον",
+    "separate, divide,, exclude,, the Separators,,"
+   ],
+   [
+    "ἐπιθέω",
+    "run upon, at, after, to be diffused over, run",
+    "ἐπιθετέον",
+    "lay, put, place upon,, laid on, set, on"
+   ],
+   [
+    "συνθέω",
+    "run together with, go along with, go smoothly",
+    "συνθετέον",
+    "place, put together, fold, together, close"
+   ],
+   [
+    "χρηστέον",
+    "exploit together, join in peculation,",
+    "χρήζω",
+    ""
+   ],
+   [
+    "ἐπισκεπτέον",
+    "look upon, at, inspect, observe, regard, obse",
+    "ἐπισκέπω",
+    "= ἐπισκεπάζω, Apollod. 1.6.2, Longus 1.21, Ia"
+   ],
+   [
+    "εὐθυμέω",
+    "to be of good cheer, do not be anxious, cheer",
+    "εὐθυμητέον",
+    "to be of good cheer, do not be anxious, cheer"
+   ]
+  ]
+ },
+ {
+  "id": 32,
+  "name": "Noun and -ινος adjective of material",
+  "why": "A noun for a material or plant makes an adjective in -ινος meaning made of it.",
+  "trap": "Nouns with the same spelling cause false matches, as with κύπρινος (made of copper) / κύπρος (henna).",
+  "pairs": 55,
+  "yes": 51,
+  "no": 4,
+  "split": 1,
+  "known": 39,
+  "opus": [
+   8,
+   10
+  ],
+  "ex": [
+   [
+    "ἄνθρωπος",
+    "man,, gods,, the men, man, the ideal man, hum",
+    "ἀνθρώπινος",
+    "of, from,, belonging to man, human,, mankind,"
+   ],
+   [
+    "θερινός",
+    "Aër., summer-like, summer-haunts, for summer ",
+    "θέρος",
+    "summer, during the summer, in the course of i"
+   ],
+   [
+    "λίθος",
+    "stone, stones, stonequoit, stones, stone",
+    "λίθινος",
+    "made of stone, marble statues, like stone"
+   ],
+   [
+    "κλέος",
+    "rumour, report, news, the report, the news, r",
+    "κλεινός",
+    "famous, renowned, renowned, well-known"
+   ],
+   [
+    "ἄνθρωπος",
+    "man,, gods,, the men, man, the ideal man, hum",
+    "ἀνθρώπινος",
+    "of, from,, belonging to man, human,, mankind,"
+   ],
+   [
+    "κόκκος",
+    "grain, seed, a grain, berry' (gall) of kermes",
+    "κόκκινος",
+    "scarlet, blushing,, scarlet clothes"
+   ]
+  ],
+  "out": [
+   [
+    "πυρός",
+    "wheat, Triticum vulgare, it, a grain of wheat",
+    "πύρινος",
+    "of fire, fiery, hot, fiery, bitter, obstinate"
+   ],
+   [
+    "βύσσινος",
+    "made of, fine linen",
+    "βυσσός",
+    "depth of the sea"
+   ],
+   [
+    "λάρος",
+    "sea-mew, gull",
+    "λαρινός",
+    "fatted, fat, grow fat"
+   ],
+   [
+    "κοράκινος",
+    "like a raven, raven-black,",
+    "κόρακος",
+    "pl., Scythian for , ."
+   ]
+  ],
+  "dis": [
+   [
+    "εὖρος",
+    "breadth, width, in breadth",
+    "εὔρινος",
+    ", , , , (admitted by , , in ): in"
+   ]
+  ]
+ },
+ {
+  "id": 18,
+  "name": "-εία noun and -εύω verb",
+  "why": "A verb in -εύω, meaning to be or act as something, has a noun in -εία for the activity or office.",
+  "trap": "",
+  "pairs": 133,
+  "yes": 131,
+  "no": 2,
+  "split": 0,
+  "known": 112,
+  "opus": [
+   10,
+   10
+  ],
+  "ex": [
+   [
+    "βασίλεια",
+    "queen, princess,",
+    "βασιλεύω",
+    "to be king, rule, reign,, was king, reigned a"
+   ],
+   [
+    "βασιλεύω",
+    "to be king, rule, reign,, was king, reigned a",
+    "βασιλεία",
+    "kingdom, dominion,, hereditary monarchy,, the"
+   ],
+   [
+    "θεραπεία",
+    "service, attendance, service paid, worship, n",
+    "θεραπεύω",
+    "to be an attendant, do service, do service to"
+   ],
+   [
+    "ἀλήθεια",
+    "truth, lie, mere appearance, a lie, truth",
+    "ἀληθεύω",
+    "speak truth, speak truth, rightly foretold . "
+   ],
+   [
+    "παιδεύω",
+    "bring up, rear a child, train and teach, educ",
+    "παιδεία",
+    "rearing of a child, training and teaching, ed"
+   ],
+   [
+    "πορεύω",
+    "make to go, carry, convey,, carry, ferry over",
+    "πορεία",
+    "mode of walking, running, gait,, journey,, pr"
+   ]
+  ],
+  "out": [
+   [
+    "κασσία",
+    "",
+    "κασσύω",
+    "stitch, sew together like a shoemaker, stitch"
+   ],
+   [
+    "ἀναξία",
+    "command, behest,",
+    "ἀναξύω",
+    "scrape up, off,, being scraped up, having the"
+   ]
+  ],
+  "dis": []
+ }
+]

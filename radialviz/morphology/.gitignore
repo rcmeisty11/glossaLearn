@@ -1,0 +1,8 @@
+review.html
+*.building
+trial.html
+# pages and caches the scripts write again
+old_links.html
+main_words.html
+patterns/*.html
+patterns/*.pkl

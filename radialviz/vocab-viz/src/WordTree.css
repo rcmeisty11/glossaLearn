@@ -1,0 +1,49 @@
+.wt { position: absolute; inset: 0; display: flex; flex-direction: column; font-family: 'EB Garamond', Georgia, serif; }
+.wt-bar { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; padding: 6px 12px; border-bottom: 1px solid #302c25; }
+.wt-bar input { width: 200px; box-sizing: border-box; background: #1a1815; color: #efe6d0; border: 1px solid #3d372e; border-radius: 4px; padding: 4px 9px; font: inherit; font-size: 15px; }
+.wt-bar input::placeholder { color: #a3977f; }
+.wt-bar button { background: #211f1a; color: #c8bfa8; border: 1px solid #3d372e; border-radius: 4px; padding: 4px 10px; font: inherit; font-size: 14px; cursor: pointer; }
+.wt-bar button:hover:hover { background: #2f2d28; }
+.wt-key { margin-left: auto; display: flex; gap: 10px; font-size: 14px; }
+.wt-stage { flex: 1; min-height: 0; overflow: hidden; position: relative; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none; }
+.wt-stage.drag, .wt-stage.drag .wt-n { cursor: grabbing; }
+.wt-world { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
+.wt-world svg { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.wt-n { position: absolute; box-sizing: border-box; height: 30px; line-height: 27px; padding: 0 9px; border: 1px solid transparent; border-radius: 5px; background: none; color: #efe6d0; font: 19px/27px 'EB Garamond', Georgia, serif; white-space: nowrap; text-align: left; cursor: pointer; }
+.wt-n:hover { background: #2f2d28; }
+.wt-n small { font-size: 13px; margin-left: 5px; }
+.wt-n.grp { background: #211f1a; border-color: #3d372e; font-size: 17px; }
+.wt-n.grp:hover { background: #2f2d28; }
+.wt-n.grp i { color: #a3977f; font-size: 14px; }
+.wt-n.grp small { color: #d4a843; }
+.wt-n.more { color: #a3977f; font-size: 15px; font-style: italic; }
+.wt-n.root { border-color: #d4a843; color: #dcb050; font-weight: 700; background: #0e0d0b; }
+.wt-n.sel { border-color: #d4a843; background: #0e0d0b; box-shadow: 0 0 0 1px #d4a843; }
+.wt-n.fam { border-color: #5a8fb4; background: #141b20; font-size: 17px; }
+.wt-n.fam:hover { background: #1d2a33; }
+.wt-n.fam b { color: #dcb050; font-size: 18px; }
+.wt-n.fam i { color: #a3977f; font-size: 14px; }
+.wt-n.fam small { color: #8fbfe0; }
+.wt-n.placed { border-style: dashed; }
+.wt-open { display: flex; flex-wrap: wrap; gap: 6px; flex-basis: 100%; }
+.wt-open span { display: inline-flex; border: 1px solid #3d372e; border-radius: 4px; background: #141b20; overflow: hidden; }
+.wt-open span.on { border-color: #d4a843; }
+.wt-bar .wt-open button { border: 0; border-radius: 0; background: none; color: #8fbfe0; font-size: 16px; padding: 3px 9px; }
+.wt-bar .wt-open .on button { color: #dcb050; }
+.wt-bar .wt-open button:hover { background: #2f2d28; }
+.wt-bar .wt-open button + button { color: #a3977f; padding: 3px 8px; border-left: 1px solid #302c25; }
+.wt-frame { position: absolute; box-sizing: border-box; border: 1px solid #302c25; border-radius: 10px; background: #121110; pointer-events: none; }
+.wt-frame.on { border-color: #6f5a2a; }
+/* Far out, words are too small to read: they fade back and each family shows
+   its name at a steady size on screen, as long as that fits its own outline. */
+.wt-name { position: absolute; display: none; align-items: center; justify-content: center; padding: 0; border: 0; background: none; cursor: pointer; color: #efe6d0; font: 700 1px/1 'EB Garamond', Georgia, serif; font-size: min(calc(26px / var(--k, 1)), var(--max)); white-space: nowrap; text-shadow: 0 0 .25em #0e0d0b, 0 0 .12em #0e0d0b; }
+.wt-name.on { color: #dcb050; }
+.wt-stage.far .wt-name { display: flex; }
+.wt-stage.far .wt-n { opacity: .3; pointer-events: none; }
+.wt-stage.far .wt-n.fam { opacity: .6; pointer-events: auto; }
+.wt-stage.far .wt-frame { border-width: calc(1px / var(--k, 1)); }
+.wt-zoom { position: absolute; right: 12px; bottom: 12px; display: flex; gap: 4px; }
+.wt-zoom button { background: #211f1a; color: #efe6d0; border: 1px solid #3d372e; border-radius: 4px; min-width: 32px; height: 32px; padding: 0 10px; font: inherit; font-size: 15px; cursor: pointer; }
+.wt-zoom button:hover { background: #2f2d28; }
+.wt :focus-visible { outline: 2px solid #d4a843; outline-offset: 2px; }
+.wt-empty { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #a3977f; font: italic 15px 'EB Garamond', Georgia, serif; }
