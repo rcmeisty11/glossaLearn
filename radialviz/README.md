@@ -1,6 +1,6 @@
 # Glossalearn
 
-A Greek vocabulary explorer for studying Ancient Greek texts. Browse vocabulary by author and work, explore morphological forms, and visualize derivational word families through an interactive radial tree.
+A Greek vocabulary explorer for studying Ancient Greek texts. Browse vocabulary by author and work, explore morphological forms, and see how words are built: each word split into its parts, inside a tree of the family it belongs to.
 
 **Author:** Randall Craig Meister (randallcraigmeister@gmail.com)
 
@@ -10,35 +10,94 @@ This project was developed with the assistance of [Claude Code](https://claude.a
 
 ```bash
 # Install dependencies
-pip3 install flask flask-cors
-cd vocab-viz && npm install
+pip3 install -r requirements.txt
+(cd vocab-viz && npm install)
 
-# Start the API server
-python3 serve_api.py
+# Start the API server (the development frontend looks for it on port 8080)
+SKIP_SPEECH=1 python3 serve_api.py --port 8080
 
 # Start the frontend (in a separate terminal)
 cd vocab-viz && npm run dev
 ```
 
-The app will be available at `http://localhost:5173` with the API on `http://localhost:5000`.
+The app will be available at `http://localhost:5173` with the API on `http://localhost:8080`. It needs `greek_vocab.db` beside `serve_api.py`, and `word_families.db` for the word families (see [Word Families](#word-families)). Git holds neither file.
+
+To try things out with no risk of changing the database, use the read-only test server instead:
+
+```bash
+python3 morphology/site_api.py --port 8080
+```
 
 ### Superuser Mode
 
 To enable family editing features (add/remove words, merge/rename families, link families):
 
 ```bash
-GLOSSALEARN_SUPERUSER=1 python3 serve_api.py
+GLOSSALEARN_SUPERUSER=1 python3 serve_api.py --port 8080
 ```
+
+These tools edit the **original** family tables in `greek_vocab.db`, so a server in superuser mode shows those families and not the new ones. Edits made here do not reach `word_families.db`; to correct the new families, change the rule files described under [Word Families](#word-families).
 
 ## Architecture
 
 - **Backend**: Flask REST API (`serve_api.py`) serving data from SQLite
-- **Frontend**: React single-page app with D3.js radial visualization (`vocab-viz/src/App.jsx`)
-- **Database**: `greek_vocab.db` (~2.1 GB) containing the full Greek corpus with morphology, lemmatization, and occurrence data
-- **Production**: Deployed on AWS Lightsail with API at `https://apiaws.glossalearn.com`
-- **Database Access for researchers**: The entire database with the tables below are available for download for other researchers to use. Please write (randallcraigmeister@gmail.com) for access to the download link to the database.
+- **Frontend**: React single-page app (`vocab-viz/src/App.jsx`) with a word-family tree (`vocab-viz/src/WordTree.jsx`); D3.js handles pan and zoom
+- **Vocabulary database**: `greek_vocab.db` (~2.2 GB) containing the full Greek corpus with morphology, lemmatization, and occurrence data
+- **Word-structure database**: `morphology/morphology.db` (~21 MB), built from rules; it holds the parts of each word, the families, and which word comes from which
+- **Word families file**: `word_families.db` (~5 MB), exported from the word-structure database; the API reads one family at a time from it, so it needs little memory
+- **Production**: Frontend on Cloudflare Pages, API on AWS Lightsail at `https://apiaws.glossalearn.com`. A merge to `main` updates both; `word_families.db` is uploaded separately. See [deploy/README.md](deploy/README.md)
+- **Database Access for researchers**: The entire vocabulary database, with the tables under [Database Schema](#database-schema), is available for download for other researchers to use. Please write (randallcraigmeister@gmail.com) for access to the download link to the database.
+
+## Word Families
+
+The site shows word families from a word-structure database that is built from rules. The build only reads `greek_vocab.db` and never changes it.
+
+### What it holds
+
+- **Parts:** each word is split into prefix, root, suffix and ending (σύν + φορ + ά). Each part has a meaning and its different spellings (σύν as συμ-, συγ-, συλ-).
+- **Families:** one root family per root, named after its main word. A stem with its own words is a sub-family inside it, as φορ- is inside φέρω. A compound belongs to the family of each of its roots, and never names a family.
+- **Sources:** which word each word was built from. Links that scholars question are marked `disputed`.
+- **Prepositions** are not families. Looking one up shows the words that begin with it.
+
+`morphology/schema.sql` describes every table.
+
+### How a build decides
+
+1. The rules read each word from left to right and choose the most likely split. The original families only nudge that choice.
+2. Checked exceptions come from the files in `morphology/rules/`. Decisions made by hand, in `corrections.json`, win over everything else.
+3. Checks run before the result is published: the parts must spell the word, no word may derive from itself in a circle, and `greek_vocab.db` must be unchanged.
+
+The same rule files always give the same database, so it can be rebuilt at any time.
+
+| Rule file | Contents |
+|-----------|----------|
+| `families.json` | The families, their stems, and how they nest |
+| `parts.json` | Prefixes, suffixes, endings, and first words of compounds |
+| `patterns.json` | Word-building patterns, such as -έω verbs beside -ία nouns |
+| `corrections.json` | Decisions made by hand; applied last |
+| `added.json` | Words that had no family and were added after checking |
+| `links.json` | Checked replacements for source words in the original tables |
+| `placements.json`, `checks.json`, `opinions.json` | Words placed or checked with the help of Claude |
+| `suggested.json` | Suggestions already reviewed, kept as a record; the build does not use them |
+| `gold.json`, `gold2.json` | Splits made by hand, used to test the rules |
+
+### Changing a family
+
+```bash
+cd morphology
+python3 build.py        # rebuilds morphology.db and word_families.db
+python3 evaluate.py     # compares the splits with the hand-made answers
+```
+
+The build needs only Python's standard library and takes about 15 seconds. To put the result on the live site, upload `word_families.db` as described in [deploy/README.md](deploy/README.md#word-families-file). No merge or restart is needed.
+
+### Going back to the original families
+
+Without `word_families.db`, or with `WORD_FAMILIES=0` set, the API uses the original family tables in `greek_vocab.db`.
 
 ## Database Schema
+
+These are the tables of `greek_vocab.db`.
 
 ### Core Tables
 
@@ -137,7 +196,9 @@ Lexicon entries from various sources.
 | definition | TEXT | NOT NULL | Full definition text |
 | short_def | TEXT | | Abbreviated definition |
 
-### Derivational Family Tables
+### Original Family Tables
+
+The site used these before the word-structure database. They are kept unchanged as a fallback, for superuser editing, and as one of the sources of the new build.
 
 #### `derivational_families`
 Word family groupings by shared root.
@@ -237,7 +298,7 @@ lemma_families.parent_lemma_id --> lemmas (hierarchical derivation chain)
 
 | Method | Route | Description |
 |--------|-------|-------------|
-| GET | `/api/status` | Health check and database stats |
+| GET | `/api/status` | Health check and database stats; `word_families` says whether the new families are in use |
 | GET | `/api/works` | List works (filter by `author`, `corpus`) |
 | GET | `/api/authors` | List authors with work and token counts |
 | GET | `/api/vocab` | Vocabulary list (filter by `work_id`, `author`, `author_code`, `min_freq`, `max_rank`, `pos`; sort by `frequency`, `alpha`, `rank`) |
@@ -246,9 +307,11 @@ lemma_families.parent_lemma_id --> lemmas (hierarchical derivation chain)
 | GET | `/api/search?q=` | Multi-strategy search: exact match, prefix, FTS, substring |
 | GET | `/api/compare` | Compare vocabulary between two works/authors |
 | GET | `/api/pos-stats` | Part-of-speech breakdown (optional `author` or `work_id` filter) |
-| GET | `/api/family/<id>` | Get family with all members |
-| GET | `/api/family/<id>/linked` | Get family with both explicit and implicit linked families |
-| GET | `/api/family/search?q=` | Search families by root, label, or member word |
+| GET | `/api/lemma/<id>/prefixes` | Prefixes the word carries |
+| GET | `/api/lemma/<id>/sentences` | Sentences that contain the word |
+| GET | `/api/family/<id>` | Get family with all members, their parts and source words |
+| GET | `/api/family/<id>/linked` | Related families. Add `?brief=1` to leave out their members, which the site loads only when a family is opened |
+| GET | `/api/family/search?q=` | Search the original families by root, label, or member word |
 
 ### Superuser Write Endpoints
 
@@ -264,7 +327,7 @@ Require `GLOSSALEARN_SUPERUSER=1` environment variable.
 | PATCH | `/api/family/<id>` | Rename family root and/or label |
 | POST | `/api/family/<id>/link/<other_id>` | Link two related families |
 | DELETE | `/api/family/<id>/link/<other_id>` | Remove a family link |
-| POST | `/api/family/<id>/split` | Split a subtree into a new linked family |
+| POST | `/api/family/<id>/split/<lemma_id>` | Split a subtree into a new linked family |
 
 ### Admin Sync Endpoint
 
@@ -281,18 +344,19 @@ Requires `GLOSSALEARN_ADMIN_TOKEN` environment variable.
 | `App` | Main orchestrator -- state management, layout, data fetching |
 | `WorkSelector` | Author and work selection with expandable author rows |
 | `WordList` | Searchable, sortable vocabulary list with POS filter chips |
-| `FamilyTree` | D3 radial visualization of derivational families with focus/expand on click |
-| `FamilyTreeSunburst` | Sunburst visualization for hierarchical family structure |
-| `FormsPanel` | Tabbed detail panel showing morphological forms, top works, and definitions |
+| `WordTree` | The family tree: root on the left, words grouped by prefix, stem and ending. Related families open beside it; pan and zoom to move around (`WordTree.jsx`) |
+| `FormsPanel` | Detail panel showing the parts of the word and the steps it was built in, with its forms, top works, and definitions |
 | `CollapsiblePanel` | Hoverable/pinnable side panels |
 | `AddWordModal` | Search and add words to a family with relation and parent selection |
 | `NodeActionPopover` | Right-click context menu for editing family tree nodes |
 | `MergeFamilyModal` | Search and merge families with similar roots |
 | `RenameFamilyModal` | Edit family root stem and label |
 
+`morphology.js` and `wordParts.jsx` group the words of a family and label their parts.
+
 ## Embeddable Widget (Scaife Viewer Integration)
 
-GlossaLearn includes a lightweight embeddable widget designed for integration into external reading environments such as the [Scaife Viewer](https://scaife.perseus.org/). The widget displays the derivational family visualization for a given Greek word, with both tree and sunburst view modes.
+GlossaLearn includes a lightweight embeddable widget designed for integration into external reading environments such as the [Scaife Viewer](https://scaife.perseus.org/). The widget displays the family of a given Greek word. It keeps its own tree and sunburst views, which are separate from the tree on the main site.
 
 ### Widget Files
 
@@ -356,22 +420,28 @@ cd vocab-viz && npm run dev
 ### Build
 
 The widget is included in the standard build. Running `npm run build` produces both `dist/index.html` (main app) and `dist/widget.html` (widget) with separate JS bundles.
+
 ## Build & Data Scripts
 
 | Script | Description |
 |--------|-------------|
 | `build_database.py` | Constructs the database from source corpus data |
 | `build_sentences.py` | Populates `sentences` and `sentence_lemmas` tables from lemmatized XML |
-| `improve_families.py` | Enriches derivational families using Morpheus stem data |
+| `improve_families.py` | Enriches the original family tables using Morpheus stem data |
+| `morphology/build.py` | Builds the word-structure database and the word families file from the rules |
+| `morphology/export_site.py` | Writes `word_families.db` from an existing `morphology.db` |
+| `morphology/evaluate.py` | Compares the splits with the hand-made answers |
+| `morphology/site_api.py` | Read-only copy of the API for local testing |
 | `add_work.py` | Ingest a single new work into an existing database (with forms, occurrences, sentences) |
 | `parse_lsj.py` | Parse LSJLogeion XML into a staging DB, match definitions and build family candidates |
-| `sync_edits.py` | Sync local superuser family edits to the production API on Lightsail |
+| `sync_edits.py` | Sync local superuser edits of the original families to the production API on Lightsail |
 | `sync_work.py` | Push a newly ingested work (all data) to the production database on Lightsail via SSH |
 | `download_greek_data.sh` | Downloads source Greek text data |
 | `fix_lexica.py` | Repairs lexicon definition data |
 | `fix_tlg_titles.py` | Corrects TLG author/title metadata |
 | `repair_database.py` | General database repair utilities |
 | `repair_families_and_titles.py` | Fixes family groupings and work titles |
+| `speech/download_datasets.sh` | Download and index speech corpora |
 
 ## Data Sources & Derivational Families
 
@@ -381,7 +451,7 @@ The database is built from XML-lemmatized Ancient Greek texts sourced from the [
 
 ### Derivational Families
 
-Derivational families group Greek words that share a common root (e.g. βάλλω, διαβάλλω, διάβολος, καταβολή). Families are built in two stages:
+Derivational families group Greek words that share a common root (e.g. βάλλω, διαβάλλω, διάβολος, καταβολή). The original family tables in `greek_vocab.db` were made in these steps:
 
 1. **Approximate stemming** (`build_database.py`): An initial pass groups lemmas by shared character stems after stripping known Greek prefixes (ἀνα-, δια-, ἐκ-, κατα-, etc.) and common suffixes (-ος, -ία, -ίζω, etc.). This provides broad coverage but produces some inaccurate groupings.
 
@@ -400,9 +470,13 @@ Derivational families group Greek words that share a common root (e.g. βάλλ�
 
 4. **Superuser curation**: A superuser mode enables manual refinement of family connections — linking related families, splitting subtrees, and correcting automated groupings. As the dataset grows, additional editors may be granted access to further curate the derivational data.
 
+5. **Rebuild from rules** (`morphology/`): The site now shows families rebuilt from word-formation rules, with the original tables as one of the sources. Claude helped to find patterns and check doubtful words, and many of the decisions were reviewed by hand. See [Word Families](#word-families).
+
 ### Cross-Family Links
 
-Families can be linked to show etymological relationships that span separate root groups. Links are created through the superuser interface and synced to production via `sync_edits.py`. The frontend visualizes linked families as connected radial trees, with shared members shown as bridges between families.
+Families are related when a compound belongs to both, or when an etymological link between them is recorded. In the tree, related families appear as cards beside the words they share and can be opened next to the current family.
+
+In the original tables, links are created through the superuser interface and synced to production with `sync_edits.py`.
 
 ### Adding New Works
 
@@ -418,7 +492,9 @@ python3 sync_work.py --title "Didache" --push
 
 ### Data Access
 
-For those who would like access to the data, you may write randallcraigmeister [at] gmail [dot] com and request a token and download the data at the endpoint: `https://api.glossalearn.com/api/download-db?token=[TOKEN]`
+For those who would like access to the data, you may write randallcraigmeister [at] gmail [dot] com and request a token and download the data at the endpoint: `https://apiaws.glossalearn.com/api/download-db?token=[TOKEN]`
+
+The download is `greek_vocab.db` with the original family tables. It does not include the rebuilt families; those can be built from this repository with `morphology/build.py`.
 
 ### Attribution & License
 
@@ -438,18 +514,9 @@ The digitized LSJ lexicon data used for definition enrichment and derivational f
 
 > Helma Dik. *LSJLogeion: A digitized Liddell-Scott-Jones Greek-English Lexicon*. University of Chicago. [github.com/helmadik/LSJLogeion](https://github.com/helmadik/LSJLogeion)
 
-## Build Scripts
+The rebuilt word families were compared with another lexicon, which served as a second opinion on source words:
 
-| Script | Description |
-|--------|-------------|
-| `build_database.py` | Constructs the database from source corpus data |
-| `improve_families.py` | Enriches derivational families using Morpheus stem data |
-| `download_greek_data.sh` | Downloads source Greek text data |
-| `fix_lexica.py` | Repairs lexicon definition data |
-| `fix_tlg_titles.py` | Corrects TLG author/title metadata |
-| `repair_database.py` | General database repair utilities |
-| `repair_families_and_titles.py` | Fixes family groupings and work titles |
-| `./speech/download_datasets.sh` | Download and index speech corpora |
+> J. K. Tauber. *Morphological Lexicon of Ancient Greek (Attic Prose Prototype)*. [jtauber.github.io/attic-morphological-lexicon](https://jtauber.github.io/attic-morphological-lexicon/)
 
 ## LTI
 
@@ -511,7 +578,7 @@ You will need to create an LTI dev key. Go to `Site Admin` via `Admin`, then hit
 
 `+Developer Key > LTI REGISTRATION`
 
-Find the deployment url, for prod, this is `https://apiaws.glosslearn.com/register/`
+Find the deployment url, for prod, this is `https://apiaws.glossalearn.com/register/`
 
 For tailscale, this is `YOUR_TAILSCALE_URL/register/`
 

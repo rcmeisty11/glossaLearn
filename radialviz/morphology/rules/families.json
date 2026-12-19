@@ -64800,6 +64800,280 @@
    "old": [
     18160
    ]
+  },
+  {
+   "id": "μάλα",
+   "root": "μαλ2",
+   "gloss": "very",
+   "stems": [
+    "μαλ",
+    "μαλλ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "ὕω",
+   "root": "υ",
+   "gloss": "rain",
+   "stems": [
+    "υ",
+    "υε"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "σάλπιγξ",
+   "root": "σαλπ",
+   "gloss": "trumpet",
+   "stems": [
+    "σαλπ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "ἔαρ",
+   "root": "εαρ",
+   "gloss": "spring",
+   "stems": [
+    "εαρ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "Βορέας",
+   "root": "βορε",
+   "gloss": "north wind",
+   "stems": [
+    "βορε"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "λοιμός",
+   "root": "λοιμ",
+   "gloss": "plague",
+   "stems": [
+    "λοιμ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "λαιμός",
+   "root": "λαιμ",
+   "gloss": "throat",
+   "stems": [
+    "λαιμ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "ἧμαι",
+   "root": "ημ2",
+   "gloss": "sit",
+   "stems": [
+    "ημ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "ἡνίκα",
+   "root": "ηνικ",
+   "gloss": "when",
+   "stems": [
+    "ηνικ",
+    "τηνικ",
+    "πηνικ",
+    "οπηνικ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "πίναξ",
+   "root": "πινακ",
+   "gloss": "board, plank",
+   "stems": [
+    "πινακ",
+    "πιναξ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "κιβωτός",
+   "root": "κιβωτ",
+   "gloss": "box, chest",
+   "stems": [
+    "κιβωτ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "σανίς",
+   "root": "σανιδ",
+   "gloss": "board, plank",
+   "stems": [
+    "σανιδ",
+    "σανισ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "κάδος",
+   "root": "καδ",
+   "gloss": "jar",
+   "stems": [
+    "καδ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "σπάρτος",
+   "root": "σπαρτ2",
+   "gloss": "rope",
+   "stems": [
+    "σπαρτ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "βαλανεύς",
+   "root": "βαλαν2",
+   "gloss": "bath-man",
+   "stems": [
+    "βαλαν"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "βόθρος",
+   "root": "βοθρ",
+   "gloss": "pit, trench",
+   "stems": [
+    "βοθρ",
+    "βοθυν"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "ψηλαφάω",
+   "root": "ψηλαφ",
+   "gloss": "feel, grope",
+   "stems": [
+    "ψηλαφ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "στλεγγίς",
+   "root": "στλεγγ",
+   "gloss": "scraper",
+   "stems": [
+    "στλεγγ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "ὄστρεον",
+   "root": "οστρε",
+   "gloss": "oyster",
+   "stems": [
+    "οστρε"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "ἐπήρεια",
+   "root": "επηρε",
+   "gloss": "insulting treatment",
+   "stems": [
+    "επηρε"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "ἀλιταίνω",
+   "root": "αλιτ",
+   "gloss": "sin against",
+   "stems": [
+    "αλιτ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "ἠθέω",
+   "root": "ηθε",
+   "gloss": "strain, filter",
+   "stems": [
+    "ηθε"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "μύξα",
+   "root": "μυξ",
+   "gloss": "mucus",
+   "stems": [
+    "μυξ",
+    "μυσσ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
+  },
+  {
+   "id": "φρέαρ",
+   "root": "φρεα",
+   "gloss": "well",
+   "stems": [
+    "φρεα",
+    "φρεατ"
+   ],
+   "told": "all",
+   "suggest": false,
+   "old": []
   }
  ],
  "links": [

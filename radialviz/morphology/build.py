@@ -196,6 +196,9 @@ def analyse(src, corrections, patterns):
                 agreed = bool(both)
             source, conf = "rules", confidence(readings, lemma, pos) if readings else None
             if agreed and conf == "medium": conf = "high"       # the old database and the spelling agree on both roots
+        if "family" in fix and hints:                   # κοντ in τριάκοντα is not κεντέω: no root from outside the listed families
+            inside = [r for r in readings if {m[5:] for _, t, m, _ in r[1] if t == "root"} <= hints]
+            if inside != readings: readings = inside; conf = confidence(readings, lemma, pos) if readings else None
         if "in" in fix: readings, source, conf = [], "correction", "confirmed"      # belongs, though the root cannot be seen
         fams = fix["in"] if "in" in fix else [f for f in (sp.families_of(lemma, readings[0][1]) if readings else []) if f not in fix.get("not_in", [])]
         if not fix and wid in wrong: fams = [f for f in fams if sp.families[f]["root"] not in bad]
@@ -429,7 +432,9 @@ def build(source, out, corrections_file=RULES / "corrections.json", verify=True)
     before = fingerprint(source) if verify else ""
     src = open_source(source)
     info_roots.update(src.execute("SELECT id, root FROM derivational_families").fetchall())
-    corrections = {int(k): v for k, v in json.load(open(corrections_file))["words"].items()}
+    # added.json: words the old database had in no family. The user's own decisions win over it.
+    corrections = {int(k): {x: v[x] for x in ("family", "from") if x in v} for k, v in json.load(open(RULES / "added.json"))["words"].items()}
+    corrections.update({int(k): v for k, v in json.load(open(corrections_file))["words"].items()})
     aka = {a: f["id"] for f in json.load(open(RULES / "families.json"))["families"] for a in f.get("aka", [])}
     for fix in corrections.values():
         for k in ("in", "not_in", "family"):
@@ -439,7 +444,7 @@ def build(source, out, corrections_file=RULES / "corrections.json", verify=True)
     src.close()
     derived = derivations(words, parents, {w: c["from"] for w, c in corrections.items() if "from" in c},
                           {int(w): x for w, x in json.load(open(RULES / "links.json"))["words"].items()}, layout(sp, lemmas, words, twins))
-    rules = hashlib.sha256(b"".join(p.read_bytes() for p in [HERE / "splitter.py", HERE / "build.py", HERE / "schema.sql", RULES / "families.json", RULES / "parts.json", RULES / "patterns.json", RULES / "checks.json", RULES / "placements.json", RULES / "links.json", Path(corrections_file)])).hexdigest()
+    rules = hashlib.sha256(b"".join(p.read_bytes() for p in [HERE / "splitter.py", HERE / "build.py", HERE / "schema.sql", RULES / "families.json", RULES / "parts.json", RULES / "patterns.json", RULES / "checks.json", RULES / "placements.json", RULES / "links.json", RULES / "added.json", Path(corrections_file)])).hexdigest()
     tmp = out.with_suffix(".building")
     tmp.unlink(missing_ok=True)
     try:

@@ -1,16 +1,26 @@
-# React + Vite
+# GlossaLearn frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React and D3, built with Vite. Cloudflare Pages builds this folder on every push to `main`.
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev       # http://localhost:5173, expects the API on http://127.0.0.1:8080
+npm run build     # main app and embeddable widget, using the live API
+npm run lint
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+To build against another API, set `VITE_API_BASE`:
 
-## React Compiler
+```bash
+VITE_API_BASE=http://127.0.0.1:8080 npm run build
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| File | Purpose |
+|------|---------|
+| `src/App.jsx` | Layout, data fetching, word list, detail panel, and superuser tools |
+| `src/WordTree.jsx`, `src/WordTree.css` | The word-family tree |
+| `src/morphology.js` | Groups the words of a family by their parts |
+| `src/wordParts.jsx` | Shows the parts of a word and the steps it was built in |
+| `src/EmbedSunburst.jsx`, `widget.html` | The embeddable widget |
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+See the [main README](../README.md) for the API, the databases, and how word families are built.
