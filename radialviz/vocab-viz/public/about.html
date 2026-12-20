@@ -60,6 +60,7 @@
     .bright { color: #efe6d0; font-weight: 600; }
     .gold { color: #d4a843; font-weight: 600; }
 
+    iframe { max-width: 100%; }
     ul { padding-left: 32px; list-style: none; margin-top: 8px; }
     ul li { margin-bottom: 4px; }
   </style>
@@ -79,14 +80,20 @@
     <div class="section">
       <h1>About GlossaLearn</h1>
       <p>
-        GlossaLearn is an interactive vocabulary explorer for ancient Greek texts. It visualizes
-        word families as derivational trees, helping students and scholars see how Greek words
-        relate to one another through shared roots, prefixes, and suffixes.
+        GlossaLearn is an interactive vocabulary explorer for ancient Greek texts. It shows how
+        Greek words are built: each word is divided into its prefix, root, and ending, and placed
+        in a tree with the other words that share its root. Students and scholars can see at a
+        glance how συμφορά, for example, grew out of φέρω.
       </p>
       <p>
         The database spans a growing corpus of ancient Greek literature, with each word
         lemmatized and linked to its morphological forms, dictionary definitions, and
         occurrences across texts.
+      </p>
+      <p>
+        The word families are built from rules of Greek word formation, drawing on dictionaries
+        and earlier research, and many doubtful cases have been checked by hand. Scholars disagree
+        about some word origins, and the families are still being corrected and expanded.
       </p>
     </div>
 
@@ -132,8 +139,7 @@
         <h3>Step 3: Select a Word</h3>
         <p>
           Click any word in the list. The center panel will display its
-          <span class="bright">derivational family tree</span> &mdash; a visual map of all words
-          that share the same root. The right panel will open with detailed information about the
+          <span class="bright">family tree</span> &mdash; a map of the words that share the same root. The right panel will open with detailed information about the
           word you selected.
         </p>
       </div>
@@ -141,21 +147,31 @@
       <div class="step">
         <h3>Step 4: Explore the Family Tree</h3>
         <p>
-          The tree shows how words are derived from one another. The root word sits at the center,
-          with derived forms branching outward. Click any node in the tree to see that word's details
-          in the right panel. Toggle between <span class="bright">Tree</span> and
-          <span class="bright">Sunburst</span> views using the toolbar.
+          The root word is on the left, and its words branch out to the right, grouped by stem and
+          prefix. Click a group to open or close it, or click any word to see its details in the
+          right panel. Prefixes are pink, roots are gold, and endings are white.
+        </p>
+        <p>
+          Blue cards are <span class="bright">related families</span>, which share a compound word
+          or an origin with this one. Click a card to open that family beside the first. Drag to
+          move around, scroll to zoom, and use <span class="bright">See all</span> to fit everything
+          on the screen.
         </p>
       </div>
 
       <div class="step">
         <h3>Step 5: View Word Details</h3>
-        <p>The right panel has several tabs:</p>
+        <p>
+          At the top of the right panel, <span class="bright">Parts</span> explains each piece of the
+          word, and <span class="bright">Built in steps</span> shows the words it was formed from.
+          Below that are several tabs:
+        </p>
         <ul>
           <li><span class="gold">Forms</span> &mdash; all inflected forms of the word (cases, tenses, moods, etc.)</li>
           <li><span class="gold">Works</span> &mdash; which texts the word appears in and how often</li>
-          <li><span class="gold">Definitions</span> &mdash; short definitions and full LSJ/Middle Liddell entries</li>
-          <li><span class="gold">Sentences</span> &mdash; example sentences from the corpus containing the word</li>
+          <li><span class="gold">Defs</span> &mdash; short definitions and full LSJ/Middle Liddell entries</li>
+          <li><span class="gold">Sents</span> &mdash; example sentences from the corpus containing the word</li>
+          <li><span class="gold">Pronounce</span> &mdash; practice saying the word aloud</li>
         </ul>
       </div>
 
