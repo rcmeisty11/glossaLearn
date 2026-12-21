@@ -36,3 +36,6 @@ family_audit/*.json
 
 # Dev server logs (churn, not source)
 family_audit/*.log
+
+# LSJ dictionary files (download with: python3 build_search_index.py --download)
+lsj/

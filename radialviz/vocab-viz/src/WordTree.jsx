@@ -21,6 +21,7 @@ import "./WordTree.css";
 
 const ROW = 32, GAP = 24, NODE_H = 30;
 const PAGE = 25;             // words shown per group before "more"
+const CMP_MIN = 3;           // compounds built with the same other word form a group from this many
 const OPEN_ALL_UNDER = 26;   // families this small start fully open
 const REL_PAGE = 12;         // related families shown before "more"
 const REL_GAP = 90;          // how far off to the right related families sit
@@ -30,8 +31,22 @@ const REL_KEY = ">related";
 const NONE = [];
 
 const byCount = (a, b) => (b.total_occurrences || 0) - (a.total_occurrences || 0);
+const byLetters = (a, b) => bare(a.lemma).localeCompare(bare(b.lemma), "el") || byCount(a, b);
 
 const prefixStep = (p) => [p.name, p.name.replace(/-?$/, "-"), p.gloss.split(/[,;]/)[0], "pre"];
+
+/** The part of a compound that comes from another word (θεο- in θεολόγος, inside λόγος), or null.
+    parts are [text, kind, source word, gloss, family id]. */
+const otherPart = (m, family) => (m.parts || []).find(p => (p[1] === "root" || p[1] === "element")
+  && p[2] && p[4] !== family.id) || null;
+/** A compound whose root from this family comes after another word ends in it: θεο·λογ·ί·α ends in -λογία.
+    Compounds with the same ending form a group; ones that start with this root (λογο·ποιέω) have none. */
+const endingStep = (m, family) => {
+  const parts = m.parts || [], at = parts.findIndex(p => p[1] === "root" && p[4] === family.id);
+  if (at <= 0) return null;
+  const tail = parts.slice(at).map(p => p[0]).join("");
+  return [`end:${bare(tail)}`, `-${tail}`, "", "root"];
+};
 
 /** Family → nested groups { key, label, gloss, part, kids: Map, words: [] }. */
 function buildGroups(family, members) {
@@ -57,7 +72,12 @@ function buildGroups(family, members) {
     } else if (m.parts) {
       const sec = family.sections?.[m.section];
       const trail = sec ? [[`sec:${m.section}`, sec.word ? `${sec.label} · ${sec.word}` : sec.label, sec.gloss.split(/[,;]/)[0], "root"]] : [];
-      if (m.compound) trail.push(["compound", "compounds", "", "first"]);
+      if (m.compound) {
+        trail.push(["compound", "compounds", "", "first"]);
+        // compounds with the same ending sit together (θεολογία, μυθολογία under -λογία)
+        const e = endingStep(m, family);
+        if (e) trail.push(e);
+      }
       else if (s.pre.length) trail.push(...[...s.pre].reverse().map(prefixStep));
       else if (!sec) trail.push(s.whole ? ["other", "other related words", "", ""] : ["plain", "no prefix", "", ""]);
       into(trail, m);
@@ -72,7 +92,11 @@ function buildGroups(family, members) {
     const only = [...top.kids.values()][0];
     if (!only.kids.size && only.part !== "root") { top.words = only.words; top.kids = new Map(); path.forEach((_, id) => path.set(id, [])); }
   }
-  const sort = (t) => { t.words.sort(byCount); t.kids.forEach(sort); };
+  const sort = (t) => {
+    t.words.sort(byCount); t.kids.forEach(sort);
+    // an ending group is named the way its most used word spells it (-λόγος, not -λογος)
+    if (t.key.includes(">end:")) { const top = allWords(t).sort(byCount)[0]; t.label = endingStep(top, family)?.[1] || t.label; }
+  };
   sort(top);
   return { top, path };
 }
@@ -135,6 +159,17 @@ function layoutFamily(id, cx) {
   const { groups, related: allRelated } = cx.facts(id);
   const q = active ? cx.q : "", latin = cx.latin;
   const hit = (m) => !q || bare(m.lemma).includes(q) || (m.short_def || "").toLowerCase().includes(latin);
+  // A chosen compound: its compounds group shows only the chosen word and the words built with the
+  // same other word; the rest fold into one row, which opens on a click.
+  const focusM = focusId != null ? family.members.find(m => m.id === focusId) : null;
+  const focusPath = focusM?.compound ? groups.path.get(focusId) || NONE : NONE;
+  // relatives: compounds built with the same other word (θεολόγος, θεολογέω for θεολογία), shown faded
+  const focusOther = focusM?.compound ? otherPart(focusM, family)?.[2] : null;
+  const kin = new Set(focusOther ? family.members.filter(m => m.compound && m.id !== focusId && otherPart(m, family)?.[2] === focusOther).map(m => m.id) : NONE);
+  const keep = (m) => m.id === focusId || kin.has(m.id);
+  const foldKey = (t) => `${t.key}>others:${focusId}`;
+  const inCompounds = (t) => focusPath.some(k => k.endsWith(">compound") && (t.key === k || t.key.startsWith(`${k}>`)));
+  const folds = (t) => !q && focusM?.compound && inCompounds(t) && !more[foldKey(t)];
   const nid = (x) => `${id}/${x}`;
   // Only the most common root word is drawn bold, even if several are marked.
   const headId = headWord(family)?.id;
@@ -148,14 +183,23 @@ function layoutFamily(id, cx) {
     w: textWidth(`show ${Math.min(left, page)} more of ${left}${what}`, 15) + 24,
   });
   const add = (t, parent, d) => {
-    const words = [...t.words], boxes = [];
+    let words = [...t.words], boxes = [], hidden = [];
     for (const g of groupOrder(t, family)) {
-      if (g.size === 1 && !family.kind) { words.push(allWords(g)[0]); continue; }
+      // a group of one word is just the word; so is a group of two compounds, unless it holds the chosen word
+      const small = g.size === 1 || (g.key.includes(">end:") && g.size < CMP_MIN && !focusPath.includes(g.key));
+      if (small && !family.kind) { words.push(...allWords(g)); continue; }
       if (q && !allWords(g).some(hit)) continue;
       boxes.push(g);
     }
+    const folding = folds(t);
+    if (folding) {
+      hidden = [...boxes.filter(g => !allWords(g).some(keep)).flatMap(allWords), ...words.filter(m => !keep(m))];
+      boxes = boxes.filter(g => allWords(g).some(keep));
+      words = words.filter(keep);
+    }
     for (const g of boxes) {
-      const on = !!q || open.has(g.key);
+      // while folding, a group holding the chosen word or a relative opens by itself, unless the reader closed it
+      const on = !!q || ((open.has(g.key) || folding) && !open.has(`x:${g.key}`));
       const n = {
         id: nid(g.key), type: "group", fam: id, g, on, d, kids: [],
         w: textWidth(`+ ${g.label} `, 17) + textWidth(g.gloss, 14) + textWidth(`${g.size} words`, 13) + 32,
@@ -164,7 +208,8 @@ function layoutFamily(id, cx) {
       if (on) add(g, n, d + 1);
       else allWords(g).forEach(m => spot.set(m.id, n));
     }
-    words.sort(byCount);
+    // Loose compounds read best in alphabetical order: words that start alike (θεο-, ὁμο-) end up together.
+    words.sort(t.key.endsWith(">compound") ? byLetters : byCount);
     const match = words.filter(hit);
     if (q) found += match.length;
     const limit = PAGE + (more[t.key] || 0);
@@ -174,7 +219,7 @@ function layoutFamily(id, cx) {
     if (cur) show.push(cur);
     for (const m of show) {
       const n = {
-        id: nid(m.id), type: "word", fam: id, m, d, kids: [], bold: m.id === headId, sel: m.id === focusId,
+        id: nid(m.id), type: "word", fam: id, m, d, kids: [], bold: m.id === headId, sel: m.id === focusId, faint: kin.has(m.id) ? focusOther : null,
         w: textWidth(m.lemma, 19, m.id === headId ? 700 : 400) + textWidth(m.pos || "", 13) + 30,
       };
       parent.kids.push(n); spot.set(m.id, n);
@@ -184,6 +229,12 @@ function layoutFamily(id, cx) {
       const n = { ...moreNode(t.key, left, PAGE, ""), d };
       parent.kids.push(n);
       match.forEach(m => { if (!spot.has(m.id)) spot.set(m.id, n); });
+    }
+    if (hidden.length) {
+      const label = t.key.endsWith(">compound") ? `+ ${hidden.length} other compound${hidden.length === 1 ? "" : "s"}` : `+ ${hidden.length} more`;
+      const n = { id: nid(foldKey(t)), type: "fold", fam: id, key: foldKey(t), label, d, kids: [], w: textWidth(label, 15) + 24 };
+      parent.kids.push(n);
+      hidden.forEach(m => spot.set(m.id, n));
     }
   };
   add(groups.top, root, 1);
@@ -207,7 +258,26 @@ function layoutFamily(id, cx) {
     if (!r.shared.length) { loose.push(r); continue; }
     const f = from(r);
     if (opened(r.f.id)) right.push({ from: f || root, block: layoutFamily(r.f.id, cx) });
-    else if (f) cards.push({ from: f, card: famNode(r) });
+    else if (f && f.type !== "fold") cards.push({ from: f, card: famNode(r) });   // folded words keep their links folded too
+  }
+  // The chosen compound is joined to the word it is built with, as a family card if the two are
+  // linked, or else as a card for that word.
+  const chosen = focusM?.compound ? spot.get(focusId) : null;
+  const other = chosen?.type === "word" ? otherPart(focusM, family) : null;
+  if (other && !cards.some(c => c.from === chosen && (c.card.to.id === other[4] || bare(headWord(c.card.to)?.lemma || "") === bare(other[2])))) {
+    const label = other[2], gloss = (other[3] || "").split(/[,;]/)[0];
+    cards.unshift({ from: chosen, card: { id: nid(`part:${label}`), type: "part", fam: id, word: label, gloss, kids: [],
+      w: textWidth(label, 18, 700) + (gloss ? textWidth(` ${gloss}`, 14) : 0) + textWidth("open ›", 13) + 42 } });
+  }
+  // With a compound chosen, only its own links show; the others wait behind one row.
+  const relFold = `${REL_KEY}:${focusId}`;
+  if (chosen && !q && !more[relFold]) {
+    const rest = cards.filter(c => c.from !== chosen).length;
+    if (rest) {
+      const label = `+ ${rest} other related ${rest === 1 ? "family" : "families"}`;
+      cards.splice(0, cards.length, ...cards.filter(c => c.from === chosen),
+        { from: root, card: { id: nid(relFold), type: "fold", fam: id, key: relFold, label, kids: [], w: textWidth(label, 15) + 24 } });
+    }
   }
   const relLimit = REL_PAGE + (more[REL_KEY] || 0);
   right.push(...cards.slice(0, relLimit));
@@ -307,7 +377,7 @@ function layoutFamily(id, cx) {
 // Kept outside React so the view returns where it was after a look at another page.
 let savedCamera = null;
 
-function MapCanvas({ family, focus, map, update, links, posFilter, posColors, onSelectMember, onNodeAction, onOpenFamily, loadFamily }) {
+function MapCanvas({ family, focus, map, update, links, posFilter, posColors, onSelectMember, onNodeAction, onOpenFamily, loadFamily, onOpenWord }) {
   const activeId = family.id;
   const stageRef = useRef(null), worldRef = useRef(null), zoomRef = useRef(null);
   const holdRef = useRef(null);        // { from, to }: node to keep still through the next layout
@@ -574,18 +644,34 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
             ? `Shares ${n.shared.slice(0, 6).map(m => m.lemma).join(", ")}${n.shared.length > 6 ? "…" : ""}` : "Linked family")}>
           <b>{familyName(n.to)}</b>{familyGloss(n.to) && <i> {familyGloss(n.to)}</i>}
           <small>{n.id === opening ? "opening…" : `${sizeOf(n.to)} words ›`}</small></button>);
+      case "fold": return (
+        <button key={n.id} {...p} className="wt-n more" title="Show the rest"
+          onClick={() => { hold(n.id); update(n.fam, e => ({ ...e, more: { ...e.more, [n.key]: 1 } })); }}>
+          {n.label}</button>);
+      case "part": return (
+        <button key={n.id} {...p} className="wt-n fam" onClick={() => onOpenWord?.(n.word)}
+          title={`Built with ${n.word}. Open ${n.word} and its family.`}>
+          <b>{n.word}</b>{n.gloss && <i> {n.gloss}</i>}<small>open ›</small></button>);
       case "more": return (
         <button key={n.id} {...p} className="wt-n more"
           onClick={() => { hold(n.id); update(n.fam, e => ({ ...e, more: { ...e.more, [n.key]: (e.more[n.key] || 0) + n.page } })); }}>
           show {Math.min(n.left, n.page)} more of {n.left}{n.what}</button>);
       case "group": return (
         <button key={n.id} {...p} className="wt-n grp" aria-expanded={n.on}
-          onClick={() => { hold(n.id); setOpen(n.fam, o => { const s = new Set(o); s.has(n.g.key) ? s.delete(n.g.key) : s.add(n.g.key); return s; }); }}>
+          onClick={() => {
+            hold(n.id);
+            setOpen(n.fam, o => {
+              const s = new Set(o), k = n.g.key;
+              if (n.on) { s.delete(k); s.add(`x:${k}`); } else { s.add(k); s.delete(`x:${k}`); }
+              return s;
+            });
+          }}>
           {n.on ? "−" : "+"} <span style={{ color: PART_CLR[n.g.part] }}>{n.g.label}</span>
           {n.g.gloss && <i> {n.g.gloss}</i>}<small>{n.g.size} {n.g.unit || "words"}</small>
         </button>);
       default: return (
-        <button key={n.id} {...p} className={`wt-n word${n.sel ? " sel" : ""}`} title={n.m.short_def || undefined}
+        <button key={n.id} {...p} className={`wt-n word${n.sel ? " sel" : ""}${n.faint ? " kin" : ""}`}
+          title={n.faint ? `Related: also built with ${n.faint}. ${n.m.short_def || ""}` : n.m.short_def || undefined}
           style={{ ...p.style, fontWeight: n.bold ? 700 : 400 }} onClick={() => pickWord(n)}
           onContextMenu={onNodeAction && n.fam === activeId ? e => { e.preventDefault(); onNodeAction(n.m, e.clientX, e.clientY); } : undefined}>
           <Word member={n.m} family={fams[n.fam].family} />
