@@ -12,6 +12,7 @@ import TeacherGrade from "./views/TeacherGrade.jsx";
 import StudentAnswer from "./views/StudentAnswer.jsx";
 
 import { getFieldsFromUrl } from "./lti/lti.js";
+import { loadSearchIndex, loadFormsIndex, searchWords, isGreek } from "./wordSearch.js";
 
 
 
@@ -165,7 +166,7 @@ const TOUR_STEPS = [
   {
     id: "search",
     title: "Search for Greek Words",
-    body: "Type any Greek word here. Matching results appear in a dropdown — click one or press Enter to explore its family tree.",
+    body: "Type a Greek word (accents are optional) or an English meaning such as horse. As you type, matching English meanings and Greek words appear below — click a meaning to narrow the list, or click a word (or press Enter) to explore its family tree.",
     anchor: "tour-search", place: "below",
   },
   {
@@ -2534,6 +2535,17 @@ const TEACHER_GRADE = 'Teacher Grade';
    ═══════════════════════════════════════════════════ */
 const NO_LINKS = [];
 
+const NO_SEARCH = { greek: false, terms: [], english: [], words: [] };
+
+/** Show `text` with the parts that start with any of `terms` highlighted. */
+function Highlight({ text, terms }) {
+  if (!terms || !terms.length) return text;
+  const re = new RegExp(`\\b((?:${terms.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})[a-z]*)`, "gi");
+  return text.split(re).map((part, i) => i % 2
+    ? <mark key={i} style={{ background: "rgba(212,168,67,.28)", color: "inherit", borderRadius: 2, padding: "0 1px" }}>{part}</mark>
+    : part);
+}
+
 export default function App() {
   const [selectedAuthors, setSelectedAuthors] = useState(new Set());
   const [selectedWorks, setSelectedWorks] = useState(new Set());
@@ -2564,7 +2576,8 @@ export default function App() {
   const [vizPosFilter, setVizPosFilter] = useState(new Set());
   const [vocabLimit, setVocabLimit] = useState(500);
   const [headerSearch, setHeaderSearch] = useState("");
-  const [headerResults, setHeaderResults] = useState([]);
+  const [headerResults, setHeaderResults] = useState(NO_SEARCH);
+  const [headerSel, setHeaderSel] = useState(-1);
   const [headerSearching, setHeaderSearching] = useState(false);
   const [headerDropdownOpen, setHeaderDropdownOpen] = useState(false);
   const headerSearchRef = useRef(null);
@@ -2595,21 +2608,38 @@ export default function App() {
       .catch(() => { });
   }, []);
 
-  // Debounced search
+  // Search as you type. The index (public/search_index.json, built by build_search_index.py)
+  // is searched in the browser; the server is asked only if the index cannot be loaded.
   const headerSearchTimer = useRef(null);
+  const headerSearchCount = useRef(0);
   const doHeaderSearch = useCallback((q) => {
     setHeaderSearch(q);
+    setHeaderSel(-1);
     if (headerSearchTimer.current) clearTimeout(headerSearchTimer.current);
-    if (!q.trim()) { setHeaderResults([]); setHeaderDropdownOpen(false); return; }
-    headerSearchTimer.current = setTimeout(() => {
+    const asked = ++headerSearchCount.current;
+    const current = () => asked === headerSearchCount.current; // ignore answers to older searches
+    if (!q.trim()) { setHeaderSearching(false); setHeaderResults(NO_SEARCH); setHeaderDropdownOpen(false); return; }
+    const askServer = (base) => {
       setHeaderSearching(true);
-      fetch(`${API}/search?q=${encodeURIComponent(q.trim())}&limit=10`)
-        .then(r => r.json()).then(d => {
-          setHeaderResults(d.results || []);
-          setHeaderDropdownOpen(true);
-          setHeaderSearching(false);
-        }).catch(() => setHeaderSearching(false));
-    }, 300);
+      headerSearchTimer.current = setTimeout(() => {
+        fetch(`${API}/search?q=${encodeURIComponent(q.trim())}&limit=12`)
+          .then(r => r.json()).then(d => {
+            if (!current()) return;
+            setHeaderResults({ ...base, words: d.results || [] });
+            setHeaderDropdownOpen(true);
+            setHeaderSearching(false);
+          }).catch(() => current() && setHeaderSearching(false));
+      }, 250);
+    };
+    // Greek also needs the inflected forms; if they fail to load, search dictionary forms only.
+    const greek = isGreek(q);
+    Promise.all([loadSearchIndex(), greek ? loadFormsIndex().catch(() => null) : null]).then(([ix]) => {
+      if (!current()) return;
+      const found = searchWords(ix, q);
+      setHeaderResults(found);
+      setHeaderDropdownOpen(true);
+      setHeaderSearching(false);
+    }).catch(() => current() && askServer({ ...NO_SEARCH, greek }));
   }, []);
 
   const selectHeaderResult = useCallback((item) => {
@@ -2617,7 +2647,8 @@ export default function App() {
     setSelectedWord(item);
     setDetailWord(item);
     setHeaderSearch("");
-    setHeaderResults([]);
+    setHeaderResults(NO_SEARCH);
+    setHeaderSel(-1);
     setHeaderDropdownOpen(false);
   }, []);
   const [headerExpanded, setHeaderExpanded] = useState(false);
@@ -2717,6 +2748,13 @@ export default function App() {
     setFamilyPick({ wordId: word.id, family: fam });
     setSelectedWord(word);
     setDetailWord(word);
+  }, []);
+  // A card in the tree for a word a compound is built with (θεός for θεολόγος) opens that word.
+  const openWordByName = useCallback((lemma) => {
+    fetch(`${API}/lemma/by-name/${encodeURIComponent(lemma)}`)
+      .then(r => r.ok ? r.json() : null)
+      .then(d => { if (d?.id) { setFamilyPick(null); setSelectedWord(d); setDetailWord(d); } })
+      .catch(() => { });
   }, []);
   // Related families arrive without their words; those are fetched when one is opened.
   const familyCache = useRef(new Map());
@@ -2881,36 +2919,71 @@ export default function App() {
           <input ref={headerSearchRef}
             value={headerSearch}
             onChange={e => doHeaderSearch(e.target.value)}
-            onFocus={() => { if (headerResults.length > 0) setHeaderDropdownOpen(true); }}
-            placeholder="Look up a Greek word..."
+            onFocus={() => { loadSearchIndex().catch(() => { }); if (headerSearch.trim()) setHeaderDropdownOpen(true); }}
+            placeholder="Greek word or English meaning…"
+            aria-label="Search by Greek word or English meaning"
+            role="combobox" aria-expanded={headerDropdownOpen} aria-controls="header-search-list"
             style={{
-              width: 220
+              width: 240
             }}
             className="glossalearn-input"
             onKeyDown={e => {
-              if (e.key === "Enter" && headerResults.length > 0) selectHeaderResult(headerResults[0]);
+              const words = headerResults.words;
+              if (e.key === "ArrowDown" && words.length) { e.preventDefault(); setHeaderDropdownOpen(true); setHeaderSel(i => Math.min(i + 1, words.length - 1)); }
+              if (e.key === "ArrowUp" && words.length) { e.preventDefault(); setHeaderSel(i => Math.max(i - 1, 0)); }
+              if (e.key === "Enter" && words.length > 0) selectHeaderResult(words[Math.max(headerSel, 0)]);
               if (e.key === "Escape") setHeaderDropdownOpen(false);
             }}
           />
           {headerSearching && <span style={{ position: "absolute", right: 8, top: 6, fontSize: 11, color: T.dim }}>...</span>}
-          {headerDropdownOpen && headerResults.length > 0 && (
-            <div ref={headerDropdownRef} style={{
-              position: "absolute", top: "100%", left: 0, width: 320, maxHeight: 300,
+          {headerDropdownOpen && headerSearch.trim() && (
+            <div ref={headerDropdownRef} id="header-search-list" role="listbox" style={{
+              position: "absolute", top: "100%", left: 0, width: 420, maxHeight: 460,
               overflowY: "auto", background: T.raised, border: `1px solid ${T.borderL}`,
               borderRadius: 4, marginTop: 4, zIndex: 9999, boxShadow: "0 4px 12px rgba(0,0,0,.5)",
             }}>
-              {headerResults.map(r => (
-                <div key={r.id} onClick={() => selectHeaderResult(r)}
+              {headerResults.english.length > 0 && (
+                <div style={{ padding: "8px 10px 6px", borderBottom: `1px solid ${T.border}` }}>
+                  <div style={{ fontSize: 10, letterSpacing: 1.2, color: T.dim, marginBottom: 6 }}>ENGLISH MEANINGS</div>
+                  <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
+                    {headerResults.english.map(e => (
+                      <button key={e.word} type="button"
+                        onMouseDown={ev => ev.preventDefault() /* keep focus in the search box */}
+                        onClick={() => doHeaderSearch([...headerResults.terms.slice(0, -1), e.word].join(" "))}
+                        title={`${e.count} Greek word${e.count === 1 ? "" : "s"} have this meaning`}
+                        style={{
+                          fontSize: 12, padding: "2px 9px", borderRadius: 999, cursor: "pointer",
+                          background: "transparent", color: T.text, border: `1px solid ${T.borderL}`,
+                        }}>
+                        {e.word} <span style={{ color: T.dim, fontSize: 11 }}>{e.count}</span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+              {!headerSearching && !headerResults.words.length && (
+                <div style={{ padding: "8px 10px", color: T.dim, fontSize: 13 }}>
+                  {headerResults.greek ? "No Greek words found." : "No words found. Try a simpler meaning, or type the word in Greek letters."}
+                </div>
+              )}
+              {headerResults.words.length > 0 && !headerResults.greek && (
+                <div style={{ fontSize: 10, letterSpacing: 1.2, color: T.dim, padding: "8px 10px 2px" }}>GREEK WORDS</div>
+              )}
+              {headerResults.words.map((r, i) => (
+                <div key={r.id} role="option" aria-selected={i === headerSel}
+                  onClick={() => selectHeaderResult(r)}
+                  onMouseEnter={() => setHeaderSel(i)}
                   style={{
                     padding: "6px 10px", cursor: "pointer", display: "flex", alignItems: "baseline", gap: 8,
-                    borderBottom: `1px solid ${T.border}`,
+                    borderBottom: `1px solid ${T.border}`, background: i === headerSel ? T.hover : "transparent",
                   }}
-                  onMouseEnter={e => e.currentTarget.style.background = T.hover}
-                  onMouseLeave={e => e.currentTarget.style.background = "transparent"}
                 >
                   <span style={{ fontWeight: 600, color: T.bright, fontSize: T.md }}>{r.lemma}</span>
                   <span style={{ fontSize: 11, color: POS_CLR[r.pos] || T.dim }}>{r.pos}</span>
-                  <span style={{ fontSize: 12, color: T.dim, flex: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>{r.short_def}</span>
+                  {r.form && <span style={{ fontSize: 11, color: T.dim, whiteSpace: "nowrap" }} title="Found by this inflected form">form: {r.form}</span>}
+                  <span style={{ fontSize: 12, color: T.text, flex: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+                    <Highlight text={r.meanings ? r.meanings.slice(0, 4).join("; ") : (r.short_def || "")} terms={headerResults.terms} />
+                  </span>
                 </div>
               ))}
             </div>
@@ -3085,7 +3158,7 @@ export default function App() {
               <WordTree family={family} noFamily={!!lemmaDetail && lemmaDetail.id === selectedWord?.id && !lemmaDetail.family} selectedWord={selectedWord} detailWord={detailWord}
                 onSelectMember={m => setDetailWord(m)}
                 onNodeAction={superuser ? (m, x, y) => setNodeAction({ member: m, x, y }) : undefined}
-                map={treeMap} onMapChange={setTreeMap} onOpenFamily={openFamily} loadFamily={loadFamily}
+                map={treeMap} onMapChange={setTreeMap} onOpenFamily={openFamily} loadFamily={loadFamily} onOpenWord={openWordByName}
                 posFilter={vizPosFilter} links={links} posColors={POS_CLR} />
             </div>
           </div>

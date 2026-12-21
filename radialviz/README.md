@@ -95,6 +95,34 @@ The build needs only Python's standard library and takes about 15 seconds. To pu
 
 Without `word_families.db`, or with `WORD_FAMILIES=0` set, the API uses the original family tables in `greek_vocab.db`.
 
+## Search
+
+The search box at the top searches in the browser, so it does not need the server. Type Greek letters (accents optional) to find Greek words, including inflected forms (λόγου finds λόγος, ἤνεγκε finds φέρω), or English to find words by meaning. While you type English, the list shows:
+
+- **English meanings:** dictionary words that start with what you typed (*bri* gives *bring, bright, bridge…*). Click one to use it.
+- **Greek words** whose main meanings contain what you typed, with the matching part highlighted. Common words come first, and a meaning near the top of a word's entry counts more than one further down.
+
+The search uses two files in `vocab-viz/public/`, which the site downloads the first time they are needed:
+
+- `search_index.json` (about 5 MB, 1.7 MB compressed): every word with its main meanings, and the English words that point to them. Downloaded when someone first clicks the search box.
+- `search_forms.json` (about 6 MB, 1 MB compressed): about 208,000 inflected forms and the words they belong to. Downloaded only when someone types Greek. A form that belongs to several words (ἦν: εἰμί, ὅς…) lists the most used first.
+
+They are built from two sources and nothing else:
+
+- the **LSJ dictionary** (Perseus): for each word, the first translation of each numbered meaning (I, II, III…) in its main entry;
+- **`greek_vocab.db`**: the list of words, their part of speech, how often each is used, and their inflected forms. It is only read, never changed.
+
+To rebuild it (for example after adding works):
+
+```bash
+python3 build_search_index.py --download   # first time: fetches the LSJ files (~280 MB) into lsj/, which git ignores
+python3 build_search_index.py              # afterwards; takes a few seconds
+```
+
+Commit the two new files; the site picks them up on the next deploy. The search code is `vocab-viz/src/wordSearch.js`. If the file cannot be loaded, the box falls back to the server's `/api/search`.
+
+**Known gaps:** about 11,500 of the 41,500 words (mostly rare words and names) have no LSJ entry that matches, so they can be found only by typing Greek. Some common particles (οὐ, μή, ὅτι) have no plain translation in LSJ and come out thin or empty. Inflected forms are found only if they occur in the texts in the database.
+
 ## Database Schema
 
 These are the tables of `greek_vocab.db`.
@@ -304,7 +332,7 @@ lemma_families.parent_lemma_id --> lemmas (hierarchical derivation chain)
 | GET | `/api/vocab` | Vocabulary list (filter by `work_id`, `author`, `author_code`, `min_freq`, `max_rank`, `pos`; sort by `frequency`, `alpha`, `rank`) |
 | GET | `/api/lemma/<id>` | Full lemma details: forms, definitions, family, top works, passages. Optional `?work_id=` to filter forms by work |
 | GET | `/api/lemma/by-name/<text>` | Lookup lemma by Greek text (optional `?pos=` filter) |
-| GET | `/api/search?q=` | Multi-strategy search: exact match, prefix, FTS, substring |
+| GET | `/api/search?q=` | Multi-strategy search: exact match, prefix, FTS, substring. The site uses it only if the search index cannot be loaded |
 | GET | `/api/compare` | Compare vocabulary between two works/authors |
 | GET | `/api/pos-stats` | Part-of-speech breakdown (optional `author` or `work_id` filter) |
 | GET | `/api/lemma/<id>/prefixes` | Prefixes the word carries |
@@ -344,7 +372,7 @@ Requires `GLOSSALEARN_ADMIN_TOKEN` environment variable.
 | `App` | Main orchestrator -- state management, layout, data fetching |
 | `WorkSelector` | Author and work selection with expandable author rows |
 | `WordList` | Searchable, sortable vocabulary list with POS filter chips |
-| `WordTree` | The family tree: root on the left, words grouped by prefix, stem and ending. Related families open beside it; pan and zoom to move around (`WordTree.jsx`) |
+| `WordTree` | The family tree: root on the left, words grouped by prefix, stem and ending. Compounds are grouped by ending (-λογία, -λογέω…), the rest in alphabetical order. Clicking a compound shows it with its relatives built with the same other word (θεολόγος for θεολογία) faded but clickable, the rest folded behind "+ N more" rows, and a card for the other word (θεός). Related families open beside it; pan and zoom to move around (`WordTree.jsx`) |
 | `FormsPanel` | Detail panel showing the parts of the word and the steps it was built in, with its forms, top works, and definitions |
 | `CollapsiblePanel` | Hoverable/pinnable side panels |
 | `AddWordModal` | Search and add words to a family with relation and parent selection |
@@ -433,6 +461,7 @@ The widget is included in the standard build. Running `npm run build` produces b
 | `morphology/evaluate.py` | Compares the splits with the hand-made answers |
 | `morphology/site_api.py` | Read-only copy of the API for local testing |
 | `add_work.py` | Ingest a single new work into an existing database (with forms, occurrences, sentences) |
+| `build_search_index.py` | Builds `vocab-viz/public/search_index.json` and `search_forms.json` for the search box from the LSJ files and the word list ([Search](#search)) |
 | `parse_lsj.py` | Parse LSJLogeion XML into a staging DB, match definitions and build family candidates |
 | `sync_edits.py` | Sync local superuser edits of the original families to the production API on Lightsail |
 | `sync_work.py` | Push a newly ingested work (all data) to the production database on Lightsail via SSH |
@@ -508,7 +537,7 @@ The Morpheus data is licensed under a [Creative Commons Attribution-ShareAlike 3
 - Any **modifications or derived data** produced by this project (the derivational family groupings built from Morpheus stems) are shared under the same CC BY-SA 3.0 US license.
 - The Morpheus stem files are downloaded at build time and cached locally; they are not redistributed in this repository.
 
-Lexicon data (LSJ, Middle Liddell) is similarly sourced from [PerseusDL/lexica](https://github.com/PerseusDL/lexica) under the same CC BY-SA 3.0 US license.
+Lexicon data (LSJ, Middle Liddell) is similarly sourced from [PerseusDL/lexica](https://github.com/PerseusDL/lexica) under the same CC BY-SA 3.0 US license. The search index (`vocab-viz/public/search_index.json`) is derived from it and shared under the same license.
 
 The digitized LSJ lexicon data used for definition enrichment and derivational family expansion is from the [LSJLogeion](https://github.com/helmadik/LSJLogeion) project:
 

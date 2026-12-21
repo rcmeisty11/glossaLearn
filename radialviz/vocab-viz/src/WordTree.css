@@ -47,3 +47,6 @@
 .wt-zoom button:hover { background: #2f2d28; }
 .wt :focus-visible { outline: 2px solid #d4a843; outline-offset: 2px; }
 .wt-empty { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #a3977f; font: italic 15px 'EB Garamond', Georgia, serif; }
+/* words related to the chosen compound (built with the same other word): there, but quiet */
+.wt-n.word.kin { opacity: .5; }
+.wt-n.word.kin:hover, .wt-n.word.kin:focus-visible { opacity: 1; }
