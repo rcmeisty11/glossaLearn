@@ -65074,6 +65074,38 @@
    "told": "all",
    "suggest": false,
    "old": []
+  },
+  {
+   "id": "φλέψ",
+   "root": "φλεβ",
+   "gloss": "vein",
+   "stems": [
+    "φλεβ",
+    "φλεψ"
+   ],
+   "told": "all",
+   "old": []
+  },
+  {
+   "id": "οἴαξ",
+   "root": "οιακ",
+   "gloss": "tiller, helm",
+   "stems": [
+    "οιακ",
+    "οιαξ"
+   ],
+   "told": "all",
+   "old": []
+  },
+  {
+   "id": "ὄβριμος",
+   "root": "οβριμ",
+   "gloss": "strong, mighty",
+   "stems": [
+    "οβριμ"
+   ],
+   "told": "all",
+   "old": []
   }
  ],
  "links": [

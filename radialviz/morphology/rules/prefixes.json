@@ -1,5 +1,5 @@
 {
- "_about": "First parts of words that are only a prefix in a changed spelling (ἐπιρ- is ἐπί before ῥ-, ἐπεξ- is ἐπί + ἐκ), confirmed by the user on 2026-12-23. Word id -> the segments [at, upto) of the builder's reading and what stands there instead, each with its part (null: a word of its own, still unnamed). from: the word it is built on, where the rules would pick a worse one. corrections.json wins.",
+ "_about": "First parts of words that are only a prefix in a changed spelling (ἐπιρ- is ἐπί before ῥ-, ἐπεξ- is ἐπί + ἐκ), confirmed by the user on 2026-12-23. Word id -> the segments [at, upto) of the builder's reading and what stands there instead, each with its part (null: a word of its own, still unnamed). from: the word it is built on, where the rules would pick a worse one. A few words whose whole reading was wrong are given in full. corrections.json wins.",
  "words": {
   "265": {
    "word": "ἐπίκηρος",
@@ -1405,6 +1405,41 @@
     ]
    ]
   },
+  "29271": {
+   "word": "συμπαρομαρτέω",
+   "at": 0,
+   "upto": 3,
+   "parts": [
+    [
+     "συμ",
+     "prefix:σύν"
+    ],
+    [
+     "παρ",
+     "prefix:παρά"
+    ],
+    [
+     "ομ",
+     null
+    ],
+    [
+     "αρ",
+     "root:αραρ"
+    ],
+    [
+     "τ",
+     "suffix:-τός"
+    ],
+    [
+     "έ",
+     "suffix:-έω"
+    ],
+    [
+     "ω",
+     "ending:-ω"
+    ]
+   ]
+  },
   "29591": {
    "word": "καταρροφέω",
    "at": 0,
@@ -1627,6 +1662,21 @@
     [
      "ά",
      "prefix:ἀ-"
+    ]
+   ]
+  },
+  "33566": {
+   "word": "παρομαρτέω",
+   "at": 0,
+   "upto": 1,
+   "parts": [
+    [
+     "παρ",
+     "prefix:παρά"
+    ],
+    [
+     "ομ",
+     null
     ]
    ]
   },
@@ -1955,6 +2005,37 @@
     [
      "ἀναρ",
      "prefix:ἀνά"
+    ]
+   ]
+  },
+  "32484": {
+   "word": "φλεβορραγία",
+   "at": 0,
+   "upto": 2,
+   "parts": [
+    [
+     "φλεβ",
+     "root:φλεβ"
+    ],
+    [
+     "ορ",
+     "link:-ο-"
+    ],
+    [
+     "ἱμορ",
+     "root:αιμ"
+    ],
+    [
+     "ραγ",
+     "root:ρηγνυ"
+    ],
+    [
+     "ί",
+     "suffix:-ιος"
+    ],
+    [
+     "α",
+     "ending:-α"
     ]
    ]
   }
