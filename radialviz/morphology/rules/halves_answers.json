@@ -1736,5 +1736,623 @@
     22054
    ]
   }
+ },
+ "round_6": {
+  "family|family|δέκα": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    41635,
+    41546,
+    16085,
+    33091,
+    30254,
+    39427,
+    30477,
+    30072,
+    21194,
+    29654,
+    29669
+   ]
+  },
+  "family|family|θεός": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    34956,
+    19789
+   ]
+  },
+  "family|family|τρεῖς": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    27968,
+    33361
+   ]
+  },
+  "family|family|πέντε": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    29223,
+    40030,
+    17640,
+    38682
+   ]
+  },
+  "family|family|τέσσαρες": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    11754,
+    17128,
+    40668,
+    22319,
+    29747
+   ]
+  },
+  "family|family|τείνω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    21292,
+    19030,
+    16976
+   ]
+  },
+  "family|family|ἕξ": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    12515,
+    20899,
+    42555,
+    32551,
+    42161
+   ]
+  },
+  "family|family|αἱρέω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    17096,
+    34827
+   ]
+  },
+  "family|family|ἕλκω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    8864,
+    21216
+   ]
+  },
+  "family|family|ἔοικα": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    42715,
+    27011
+   ]
+  },
+  "family|family|γῆ": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    34230,
+    28778
+   ]
+  },
+  "family|family|εἴκοσι": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "εἴκοσι",
+   "words": [
+    30076,
+    22278
+   ]
+  },
+  "family|family|ὄρος": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    19263,
+    20144
+   ]
+  },
+  "family|family|ὀκτώ": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    11755,
+    1822
+   ]
+  },
+  "family|family|πρότερος": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    10372,
+    14632
+   ]
+  },
+  "family|family|φαίνω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    22394,
+    30298
+   ]
+  },
+  "family|family|ὄψις": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    41762
+   ]
+  },
+  "family|family|ἀείδω": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "ἀείδω",
+   "words": [
+    25985
+   ]
+  },
+  "family|family|τλάω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    34352
+   ]
+  },
+  "family|family|ἐγείρω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    27586
+   ]
+  },
+  "family|family|αἴρω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    5427
+   ]
+  },
+  "family|family|μόνος": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "μόνος",
+   "words": [
+    11297
+   ]
+  },
+  "family|family|πόλις": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "πόλις",
+   "words": [
+    29874
+   ]
+  },
+  "family|family|ὁράω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    10793
+   ]
+  },
+  "family|family|χείρ": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "χείρ",
+   "words": [
+    27862
+   ]
+  },
+  "family|family|καίνω": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "καίνω",
+   "words": [
+    34912
+   ]
+  },
+  "family|family|οἰδέω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    14990
+   ]
+  },
+  "family|family|πορθέω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    26901
+   ]
+  },
+  "family|family|δέω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    9043
+   ]
+  },
+  "family|family|γέρων": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "γέρων",
+   "words": [
+    30409
+   ]
+  },
+  "family|family|λούω": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "λούω",
+   "words": [
+    13616
+   ]
+  },
+  "family|family|μέλος": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "μέλος",
+   "words": [
+    18074
+   ]
+  },
+  "family|family|ῥίπτω": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "ῥίπτω",
+   "words": [
+    14061
+   ]
+  },
+  "family|family|ὦμος": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "ὦμος",
+   "words": [
+    29992
+   ]
+  },
+  "family|family|ἄνθος": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    34228
+   ]
+  },
+  "family|family|βάλλω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    41825
+   ]
+  },
+  "family|family|αὐτός": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    11929
+   ]
+  },
+  "family|family|χειμών": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "χειμών",
+   "words": [
+    11122
+   ]
+  },
+  "family|family|νέος": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "νέος",
+   "words": [
+    19997
+   ]
+  },
+  "family|family|καλός": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    12692
+   ]
+  },
+  "family|family|ὅς": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    40716
+   ]
+  },
+  "family|family|κύων": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    25187
+   ]
+  },
+  "family|family|ἵστημι": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    34257
+   ]
+  },
+  "family|family|μέδω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    21671
+   ]
+  },
+  "family|family|πήγνυμι": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "πήγνυμι",
+   "words": [
+    20844
+   ]
+  },
+  "family|family|μέσος": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "μέσος",
+   "words": [
+    21696
+   ]
+  },
+  "family|family|ῥάπτω": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "ῥάπτω",
+   "words": [
+    29675
+   ]
+  },
+  "family|family|ὠλένη": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "ὠλένη",
+   "words": [
+    42969
+   ]
+  },
+  "family|family|ὀξύς": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "ὀξύς",
+   "words": [
+    15434
+   ]
+  },
+  "family|family|φθείρω": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "φθείρω",
+   "words": [
+    34696
+   ]
+  },
+  "family|family|Ὀρφεύς": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    35586
+   ]
+  },
+  "family|family|κακός": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    16367
+   ]
+  },
+  "family|family|μείων": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "μείων",
+   "words": [
+    15723
+   ]
+  },
+  "family|family|ἑλίσσω": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "ἑλίσσω",
+   "words": [
+    34550
+   ]
+  },
+  "family|family|ναῦς": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    9947
+   ]
+  },
+  "family|family|τρύχω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    26841
+   ]
+  },
+  "family|family|εἷς": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    19391
+   ]
+  },
+  "family|family|δῆλος": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "δῆλος",
+   "words": [
+    14610
+   ]
+  },
+  "family|family|γάλα": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "γάλα",
+   "words": [
+    21656
+   ]
+  },
+  "family|family|τέρπω": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "τέρπω",
+   "words": [
+    22857
+   ]
+  },
+  "family|family|ἅλς": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "ἅλς",
+   "words": [
+    2805
+   ]
+  },
+  "family|family|πούς": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "πούς",
+   "words": [
+    23570
+   ]
+  },
+  "family|family|κάρα": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "κάρα",
+   "words": [
+    14886
+   ]
+  },
+  "family|family|κλέπτω": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "κλέπτω",
+   "words": [
+    15891
+   ]
+  },
+  "family|family|τέλος": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    34829
+   ]
+  },
+  "family|family|ἔχω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    9095
+   ]
+  },
+  "family|family|δύο": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "δύο",
+   "words": [
+    19043
+   ]
+  },
+  "family|family|αἰών": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "family",
+   "words": [
+    5887
+   ]
+  },
+  "family|family|λίνον": {
+   "a": "yes",
+   "suggested": "family",
+   "tab": "family",
+   "to": "λίνον",
+   "words": [
+    33920
+   ]
+  }
  }
 }
