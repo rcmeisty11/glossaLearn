@@ -66,3 +66,5 @@ button.wt-label:hover, .wt-plus:hover { text-decoration: underline; }
 .wt-n.word.rel { border-color: #a5873f; }
 .wt-stage.far .wt-grid { opacity: .3; pointer-events: none; }
 .wt-band.two { white-space: pre; line-height: 16px; margin-top: 3px; }
+.wt-n.back b { color: #8fbfe0; }
+.wt-bar .wt-back { border-color: #5a8fb4; color: #8fbfe0; }
