@@ -237,6 +237,40 @@ def analyse(src, corrections, patterns):
     return sp, lemmas, words, parents, review, twins
 
 
+def mark_prefixes(words, corrections):
+    """First parts that are only a prefix in a changed spelling: ἐπιρ·ρίπτω is ἐπί + ῥίπτω, ἐπεξ·έρχομαι is
+    ἐπί + ἐκ + ἔρχομαι. Done before derivations(), so each word is built on the one without its first prefix."""
+    for wid, x in json.load(open(RULES / "prefixes.json"))["words"].items():
+        w = words.get(int(wid))
+        if not w or not w["readings"] or "split" in corrections.get(int(wid), {}): continue
+        cost, segs = w["readings"][0]
+        old, start = segs[x["at"]:x["upto"]], segs[x["at"]][3]
+        if "".join(s[0] for s in old) != "".join(t for t, _ in x["parts"]): continue      # the reading has changed since
+        new = []
+        for text, m in x["parts"]:
+            new.append((text, m.split(":")[0] if m else "element", m, start)); start += len(text)
+        w["readings"][0] = (cost, [*segs[:x["at"]], *new, *segs[x["upto"]:]]); w["reread"] = True
+
+
+def connect_halves(sp, words, corrections, derived):
+    """The other half of a compound, named by the spelling but in no family the old database gave:
+    θεο- in θεολογία becomes the root θεός, so the word is in both families. Returns `derived` with
+    the renamed parts; which word comes from which does not change."""
+    renamed = {}
+    for wid, x in json.load(open(RULES / "halves.json"))["words"].items():
+        wid = int(wid); w, f, fix = words.get(wid), sp.families[x["family"]], corrections.get(wid, {})
+        if not w or not w["readings"] or "family" in fix or "in" in fix or f["id"] in fix.get("not_in", []): continue
+        cost, segs = w["readings"][0]
+        half = f"element:{x['half']}" if x["half"] else ""         # "": a part the builder left unnamed
+        at = next((i for i, (_, t, m, _) in enumerate(segs) if t == "element" and unicodedata.normalize("NFC", m or "") == unicodedata.normalize("NFC", half)), None)
+        if at is None: continue
+        if half: renamed[wid, segs[at][2]] = f"root:{f['root']}"
+        w["readings"][0] = (cost, [*segs[:at], (segs[at][0], "root", f"root:{f['root']}", segs[at][3]), *segs[at + 1:]])
+        for top in (f["id"], *x.get("also", [])):              # also: a word with two readings (πυροφόρος: wheat, fire)
+            if top not in w["families"]: w["families"] = [*w["families"], sp.families[top]["id"]]
+    return [(c, p, how, renamed.get((c, m), m), *rest) for c, p, how, m, *rest in derived]
+
+
 def derivations(words, parents, told={}, checked={}, shown={}):
     """(child, parent, process, morpheme, source, disputed). Every rule step removes a part, so rules cannot loop.
 
@@ -255,7 +289,8 @@ def derivations(words, parents, told={}, checked={}, shown={}):
         return False if any(t[:1].isupper() or t == words[p]["lemma"].lower() for t in tops) else None
     name = lambda x: words[x]["lemma"][:1].isupper()
     index, shapes = defaultdict(list), {}
-    for wid, w in sorted(words.items()):
+    # a word re-read by mark_prefixes() comes last, so it takes no words from an older match (ἀναρχία: ἄναρχος, not ἄναρκτος)
+    for wid, w in sorted(words.items(), key=lambda x: ("reread" in x[1], x[0])):
         if w["readings"]:
             shapes[wid] = shape(w["readings"][0][1]); index[shapes[wid]].append(wid)
     out, up = [], {}
@@ -442,9 +477,12 @@ def build(source, out, corrections_file=RULES / "corrections.json", verify=True)
     patterns = json.load(open(RULES / "patterns.json"))
     sp, lemmas, words, parents, review, twins = analyse(src, corrections, patterns)
     src.close()
-    derived = derivations(words, parents, {w: c["from"] for w, c in corrections.items() if "from" in c},
+    mark_prefixes(words, corrections)
+    derived = derivations(words, parents, {**{int(w): x["from"] for w, x in json.load(open(RULES / "prefixes.json"))["words"].items() if "from" in x},
+                                         **{w: c["from"] for w, c in corrections.items() if "from" in c}},
                           {int(w): x for w, x in json.load(open(RULES / "links.json"))["words"].items()}, layout(sp, lemmas, words, twins))
-    rules = hashlib.sha256(b"".join(p.read_bytes() for p in [HERE / "splitter.py", HERE / "build.py", HERE / "schema.sql", RULES / "families.json", RULES / "parts.json", RULES / "patterns.json", RULES / "checks.json", RULES / "placements.json", RULES / "links.json", RULES / "added.json", Path(corrections_file)])).hexdigest()
+    derived = connect_halves(sp, words, corrections, derived)
+    rules = hashlib.sha256(b"".join(p.read_bytes() for p in [HERE / "splitter.py", HERE / "build.py", HERE / "schema.sql", RULES / "families.json", RULES / "parts.json", RULES / "patterns.json", RULES / "checks.json", RULES / "placements.json", RULES / "links.json", RULES / "added.json", RULES / "halves.json", RULES / "prefixes.json", Path(corrections_file)])).hexdigest()
     tmp = out.with_suffix(".building")
     tmp.unlink(missing_ok=True)
     try:

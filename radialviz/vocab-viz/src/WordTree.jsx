@@ -2,6 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import * as d3 from "d3";
 import { bare, splitWord, familyName, firstSense, headWord, rootMeaning, PART_CLR } from "./morphology.js";
 import { Word } from "./wordParts.jsx";
+import { GRIDS_BUILT, GRID_MIN, byPrefix, chain, layGrid, layStrip, ownLabel } from "./treeGrid.js";
 import "./WordTree.css";
 
 /* ═══════════════════════════════════════════════════
@@ -49,7 +50,7 @@ const endingStep = (m, family) => {
 };
 
 /** Family → nested groups { key, label, gloss, part, kids: Map, words: [] }. */
-function buildGroups(family, members) {
+function buildGroups(family, members, grids) {
   const mk = (key, label, gloss, part) => ({ key, label, gloss, part, kids: new Map(), words: [], size: 0 });
   const top = mk("", "", "", "");
   const path = new Map();           // member id → keys of the groups holding it
@@ -62,6 +63,9 @@ function buildGroups(family, members) {
     }
     t.words.push(m); path.set(m.id, keys);
   };
+  // grids: a word used in many compounds (ὁμός in ὁμολογέω, συνομολογέω…) gets a group of its own
+  const ownKey = (m) => `${m.section}|${otherPart(m, family)?.[2]}`, own = new Map();
+  if (grids) for (const m of members) if (m.compound && otherPart(m, family)) own.set(ownKey(m), [...(own.get(ownKey(m)) || []), m]);
   for (const m of members) {
     const s = splitWord(m, family);
     if (family.kind && s.whole && bare(m.lemma) === bare(family.root)) into([], m);
@@ -75,11 +79,14 @@ function buildGroups(family, members) {
       if (m.compound) {
         trail.push(["compound", "compounds", "", "first"]);
         // compounds with the same ending sit together (θεολογία, μυθολογία under -λογία)
-        const e = endingStep(m, family);
+        const e = !grids && endingStep(m, family);
         if (e) trail.push(e);
+        const mine = grids && own.get(ownKey(m));
+        if (mine?.length >= GRID_MIN) trail.push([`own:${otherPart(m, family)[2]}`, ownLabel([...mine].sort(byCount)[0], family), "", "root"]);
       }
+      else if (grids && s.pre.length) trail.push(["prefixed", "with a prefix", "", "pre"]);
       else if (s.pre.length) trail.push(...[...s.pre].reverse().map(prefixStep));
-      else if (!sec) trail.push(s.whole ? ["other", "other related words", "", ""] : ["plain", "no prefix", "", ""]);
+      else if (!sec) trail.push(s.whole ? ["other", "other related words", "", ""] : ["plain", grids ? "basic words" : "no prefix", "", ""]);
       into(trail, m);
     } else if (s.pre.length) {
       into([...s.pre].reverse().map(prefixStep), m);
@@ -98,10 +105,23 @@ function buildGroups(family, members) {
     if (t.key.includes(">end:")) { const top = allWords(t).sort(byCount)[0]; t.label = endingStep(top, family)?.[1] || t.label; }
   };
   sort(top);
+  if (grids && !family.kind) {
+    for (const t of top.kids.values()) {
+      // a small sub-family is one plain list
+      if (!t.key.startsWith(">sec:") || t.size >= GRID_MIN) continue;
+      t.words = allWords(t).sort(byCount); t.kids = new Map();
+      t.words.forEach(m => path.set(m.id, [t.key]));
+    }
+    const mark = (t) => {
+      if (t.words.length >= GRID_MIN) t.grid = t.key.includes(">own:") ? "own" : t.key.endsWith(">compound") ? "compound" : t.key.endsWith(">prefixed") ? "prefix" : null;
+      t.kids.forEach(mark);
+    };
+    mark(top);
+  }
   return { top, path };
 }
 
-const RANK = { plain: 0, compound: 2, other: 3 };
+const RANK = { plain: 0, prefixed: 0.1, compound: 2, other: 3 };
 // Sub-families follow the plain words: verbs, then nouns, then adjectives.
 const rank = (k, family) => k.startsWith("sec:") ? 0.5 + (family.sections[k.slice(4)]?.sort || 0) / 100 : RANK[k] ?? 1;
 const groupOrder = (t, family) => [...t.kids].sort(([ka, a], [kb, b]) => family.kind
@@ -109,6 +129,14 @@ const groupOrder = (t, family) => [...t.kids].sort(([ka, a], [kb, b]) => family.
   : rank(ka, family) - rank(kb, family) || b.size - a.size).map(([, g]) => g);
 
 const allWords = (t) => [...t.words, ...[...t.kids.values()].flatMap(allWords)];
+const gridKeys = (t) => [...(t.grid ? [t.key] : []), ...[...t.kids.values()].flatMap(gridKeys)];
+/** Open some groups, closing any other grid: one grid at a time in each family. */
+const openOnly = (was, keys, top) => {
+  const next = new Set(was);
+  gridKeys(top).forEach(k => next.delete(k));
+  keys.forEach(k => { next.add(k); next.delete(`x:${k}`); });
+  return next;
+};
 const allKeys = (t) => [...t.kids.values()].flatMap(k => [k.key, ...allKeys(k)]);
 
 let ctx;
@@ -135,14 +163,14 @@ const still = () => window.matchMedia("(prefers-reduced-motion: reduce)").matche
 
 /* ── the map: which families are open, and what is open inside each ──
    { rootId, fams: { [id]: { family, parentId, open:Set, more:{}, word } } } */
-const newEntry = (family, parentId, focusId) => {
-  const { top, path } = buildGroups(family, family.members);
+const newEntry = (family, parentId, focusId, grids) => {
+  const { top, path } = buildGroups(family, family.members, grids);
   return {
     family, parentId, more: {}, word: null,
     open: new Set([...(family.members.length < OPEN_ALL_UNDER ? allKeys(top) : []), ...(path.get(focusId) || [])]),
   };
 };
-const newMap = (family, focusId) => ({ rootId: family.id, fams: { [family.id]: newEntry(family, null, focusId) } });
+const newMap = (family, focusId, grids) => ({ rootId: family.id, fams: { [family.id]: newEntry(family, null, focusId, grids) } });
 
 /** Families sharing the most words first. */
 function relatedTo(family, linked) {
@@ -157,7 +185,7 @@ function layoutFamily(id, cx) {
   const entry = cx.fams[id], family = entry.family, active = id === cx.activeId;
   const { open, more } = entry, focusId = active ? cx.focusId : null;
   const { groups, related: allRelated } = cx.facts(id);
-  const q = active ? cx.q : "", latin = cx.latin;
+  const q = active ? cx.q : "", latin = cx.latin, grids = cx.grids && !family.kind;
   const hit = (m) => !q || bare(m.lemma).includes(q) || (m.short_def || "").toLowerCase().includes(latin);
   // A chosen compound: its compounds group shows only the chosen word and the words built with the
   // same other word; the rest fold into one row, which opens on a click.
@@ -166,22 +194,45 @@ function layoutFamily(id, cx) {
   // relatives: compounds built with the same other word (θεολόγος, θεολογέω for θεολογία), shown faded
   const focusOther = focusM?.compound ? otherPart(focusM, family)?.[2] : null;
   const kin = new Set(focusOther ? family.members.filter(m => m.compound && m.id !== focusId && otherPart(m, family)?.[2] === focusOther).map(m => m.id) : NONE);
+  // Grids: relatives are the words with the same prefixes, in every sub-family, or for a compound
+  // the ones built with the same other word (and, among the many of ὁμολογέω, the same prefixes).
+  if (grids && focusM) {
+    const inOwn = focusPath.some(k => k.includes(">own:"));
+    if (inOwn) for (const m of family.members) if (chain(m) !== chain(focusM)) kin.delete(m.id);
+    if (!focusM.compound && chain(focusM)) for (const m of family.members) if (m.id !== focusId && !m.compound && m.parts && chain(m) === chain(focusM)) kin.add(m.id);
+  }
+  const kinWord = grids && focusM ? focusOther || chain(focusM).replaceAll("+", " + ") : focusOther;
+  const awayLabel = ["related derivatives", `elsewhere in ${familyName(family)}`];
+  const awayFrom = (t) => t.words.some(m => m.id === focusId) ? family.members.filter(m => kin.has(m.id) && !t.words.some(x => x.id === m.id)).sort(byCount) : NONE;
   const keep = (m) => m.id === focusId || kin.has(m.id);
   const foldKey = (t) => `${t.key}>others:${focusId}`;
   const inCompounds = (t) => focusPath.some(k => k.endsWith(">compound") && (t.key === k || t.key.startsWith(`${k}>`)));
-  const folds = (t) => !q && focusM?.compound && inCompounds(t) && !more[foldKey(t)];
+  const folds = (t) => !q && focusM?.compound && inCompounds(t) && !more[foldKey(t)] && (!grids || allWords(t).some(keep));
   const nid = (x) => `${id}/${x}`;
   // Only the most common root word is drawn bold, even if several are marked.
   const headId = headWord(family)?.id;
   const label = familyName(family);
   const root = { id: nid("root"), type: "root", fam: id, d: 0, kids: [], label, w: textWidth(label, 19, 700) + 22 };
   const spot = new Map();          // member id → the visible node that stands for it
-  let found = 0;
+  let found = 0, slot = null;      // slot: where the other family of a chosen compound goes, right under it
 
   const moreNode = (key, left, page, what) => ({
     id: nid(`${key}+more`), type: "more", fam: id, key, left, page, what, kids: [],
     w: textWidth(`show ${Math.min(left, page)} more of ${left}${what}`, 15) + 24,
   });
+  /** A grid is one tall box; its words are ordinary word nodes laid over it. */
+  const gridNode = (key, lay, d) => {
+    const n = { id: nid(`${key}>grid`), type: "grid", fam: id, lay, d, kids: [], w: lay.w, h: lay.h + 4, cells: [], holds: false };
+    const word = (c, copy) => {
+      const w = { id: nid(copy ? `away:${c.m.id}` : c.m.id), type: "word", fam: id, m: c.m, kids: [], dx: c.x, dy: c.y, w: c.w, grid: n, copy, sel: !copy && c.m.id === focusId, faint: kin.has(c.m.id) ? kinWord : null };
+      n.cells.push(w);
+      if (w.sel) n.holds = true;
+      if (!copy) spot.set(c.m.id, w);
+    };
+    lay.words.forEach(c => word(c, false)); lay.away.forEach(c => word(c, true));
+    lay.hidden.forEach(m => spot.set(m.id, n));
+    return n;
+  };
   const add = (t, parent, d) => {
     let words = [...t.words], boxes = [], hidden = [];
     for (const g of groupOrder(t, family)) {
@@ -197,6 +248,8 @@ function layoutFamily(id, cx) {
       boxes = boxes.filter(g => allWords(g).some(keep));
       words = words.filter(keep);
     }
+    const before = parent.kids;
+    if (grids) parent.kids = [];          // the boxes; in grid view the words go above them
     for (const g of boxes) {
       // while folding, a group holding the chosen word or a relative opens by itself, unless the reader closed it
       const on = !!q || ((open.has(g.key) || folding) && !open.has(`x:${g.key}`));
@@ -208,8 +261,17 @@ function layoutFamily(id, cx) {
       if (on) add(g, n, d + 1);
       else allWords(g).forEach(m => spot.set(m.id, n));
     }
+    const boxed = parent.kids;
+    if (grids) parent.kids = before;
+    if (grids && t.grid) {
+      const lay = layGrid({ key: t.key, kind: t.grid, words: folding ? t.words.filter(keep) : t.words, family, otherPart, focusId, elsewhere: awayFrom(t), awayLabel, hit, q, more, textWidth });
+      if (q) found += lay.found;
+      if (lay.rows.length) parent.kids.push(gridNode(t.key, lay, d));
+      // a group of one or two is not boxed: those words follow the grid
+      words = words.filter(m => !t.words.includes(m));
+    }
     // Loose compounds read best in alphabetical order: words that start alike (θεο-, ὁμο-) end up together.
-    words.sort(t.key.endsWith(">compound") ? byLetters : byCount);
+    words.sort(t.key.endsWith(">compound") ? byLetters : t.key.endsWith(">prefixed") ? byPrefix : byCount);
     const match = words.filter(hit);
     if (q) found += match.length;
     const limit = PAGE + (more[t.key] || 0);
@@ -219,11 +281,14 @@ function layoutFamily(id, cx) {
     if (cur) show.push(cur);
     for (const m of show) {
       const n = {
-        id: nid(m.id), type: "word", fam: id, m, d, kids: [], bold: m.id === headId, sel: m.id === focusId, faint: kin.has(m.id) ? focusOther : null,
+        id: nid(m.id), type: "word", fam: id, m, d, kids: [], bold: m.id === headId, sel: m.id === focusId, faint: kin.has(m.id) ? kinWord : null,
         w: textWidth(m.lemma, 19, m.id === headId ? 700 : 400) + textWidth(m.pos || "", 13) + 30,
       };
       parent.kids.push(n); spot.set(m.id, n);
+      const away = grids && n.sel ? awayFrom(t) : NONE;
+      if (away.length) n.kids.push(gridNode(`${t.key}>strip`, layStrip({ words: away, label: awayLabel.join(" "), textWidth }), d + 1));
     }
+    if (grids && folding && t.words.some(m => m.id === focusId)) slot = { parent, after: parent.kids.at(-1), d };
     const left = match.length - show.length;
     if (left > 0) {
       const n = { ...moreNode(t.key, left, PAGE, ""), d };
@@ -236,6 +301,7 @@ function layoutFamily(id, cx) {
       parent.kids.push(n);
       hidden.forEach(m => spot.set(m.id, n));
     }
+    if (grids) parent.kids.push(...boxed);
   };
   add(groups.top, root, 1);
 
@@ -273,11 +339,28 @@ function layoutFamily(id, cx) {
   const relFold = `${REL_KEY}:${focusId}`;
   if (chosen && !q && !more[relFold]) {
     const rest = cards.filter(c => c.from !== chosen).length;
-    if (rest) {
+    if (rest && grids && slot) cards.splice(0, cards.length, ...cards.filter(c => c.from === chosen));
+    else if (rest) {
       const label = `+ ${rest} other related ${rest === 1 ? "family" : "families"}`;
       cards.splice(0, cards.length, ...cards.filter(c => c.from === chosen),
         { from: root, card: { id: nid(relFold), type: "fold", fam: id, key: relFold, label, kids: [], w: textWidth(label, 15) + 24 } });
     }
+  }
+  // Lines from every cell of a grid would be a tangle: only the chosen word keeps its links there.
+  if (grids && !q && !more[relFold]) {
+    const mine = spot.get(focusId), tangled = (c) => c.from !== mine && (c.from.grid || c.from.type === "grid");
+    const rest = cards.filter(tangled).length;
+    if (rest) {
+      const label = `+ ${rest} other related ${rest === 1 ? "family" : "families"}`;
+      const at = cards.find(tangled).from;
+      cards.splice(0, cards.length, ...cards.filter(c => !tangled(c)),
+        { from: at.grid || at, card: { id: nid(relFold), type: "fold", fam: id, key: relFold, label, kids: [], w: textWidth(label, 15) + 24 } });
+    }
+  }
+  if (slot) {
+    const mine = cards.filter(c => c.from === chosen);
+    slot.parent.kids.splice(slot.parent.kids.indexOf(slot.after) + 1, 0, ...mine.map(c => ({ ...c.card, d: slot.d, linked: true })));
+    cards.splice(0, cards.length, ...cards.filter(c => c.from !== chosen));
   }
   const relLimit = REL_PAGE + (more[REL_KEY] || 0);
   right.push(...cards.slice(0, relLimit));
@@ -314,14 +397,16 @@ function layoutFamily(id, cx) {
   for (let i = 1; i <= wide.length; i++) x[i] = x[i - 1] + wide[i - 1] + GAP;
   let y = 0;
   const place = (n) => {
-    if (!n.kids.length) { n.y = y; y += ROW; return; }
+    if (!n.kids.length) { n.y = y; y += n.h || ROW; return; }
     n.kids.forEach(place);
-    n.y = (n.kids[0].y + n.kids.at(-1).y) / 2;
+    // beside something as tall as a grid the middle is far from everything, so stay level with the top
+    n.y = grids ? n.kids[0].y : (n.kids[0].y + n.kids.at(-1).y) / 2;
     y += 4;
   };
   place(root);
   let w = 0;
   nodes.forEach(n => { n.x = x[n.d]; w = Math.max(w, n.x + n.w); });
+  for (const g of nodes.filter(n => n.type === "grid")) for (const c of g.cells) { c.x = g.x + c.dx; c.y = g.y + c.dy; nodes.push(c); }
   const frame = { fam: id, label, active, x: -FRAME, y: -FRAME, w: w + FRAME * 2, h: y + FRAME * 2 - 2 };
   const frames = [frame];
   const box = { x0: frame.x, y0: frame.y, x1: frame.x + frame.w, y1: frame.y + frame.h };
@@ -377,7 +462,7 @@ function layoutFamily(id, cx) {
 // Kept outside React so the view returns where it was after a look at another page.
 let savedCamera = null;
 
-function MapCanvas({ family, focus, map, update, links, posFilter, posColors, onSelectMember, onNodeAction, onOpenFamily, loadFamily, onOpenWord }) {
+function MapCanvas({ grids, onGrids, onTravel, family, focus, map, update, links, posFilter, posColors, onSelectMember, onNodeAction, onOpenFamily, loadFamily, onOpenWord }) {
   const activeId = family.id;
   const stageRef = useRef(null), worldRef = useRef(null), zoomRef = useRef(null);
   const holdRef = useRef(null);        // { from, to }: node to keep still through the next layout
@@ -411,29 +496,33 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
       if (!cache.has(id)) {
         const f = fams[id].family;
         cache.set(id, {
-          groups: buildGroups(f, posFilter?.size ? f.members.filter(m => posFilter.has(m.pos)) : f.members),
+          groups: buildGroups(f, posFilter?.size ? f.members.filter(m => posFilter.has(m.pos)) : f.members, grids),
           related: relatedTo(f, links[id]),
         });
       }
       return cache.get(id);
     };
-  }, [fams, posFilter, links]);
+  }, [fams, posFilter, links, grids]);
   const groups = useMemo(() => facts(activeId).groups, [facts, activeId]);
 
   // Whatever word is in focus must be visible, wherever it was chosen from.
+  const ledTo = useRef(null);
   useEffect(() => {
-    const keys = groups.path.get(focus?.id);
-    if (keys?.length) update(activeId, e => keys.every(k => e.open.has(k)) ? e : { ...e, open: new Set([...e.open, ...keys]) });
+    const keys = groups.path.get(focus?.id), at = `${activeId}/${focus?.id}/${grids}`;
+    // grids: once per choice, so that opening another grid is not undone
+    if (grids && ledTo.current === at) return;
+    if (keys) ledTo.current = at;
+    if (keys?.length) update(activeId, e => keys.every(k => e.open.has(k) && !(grids && e.open.has(`x:${k}`))) ? e : grids ? { ...e, open: openOnly(e.open, keys, groups.top) } : { ...e, open: new Set([...e.open, ...keys]) });
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [focus?.id, activeId, groups]);
+  }, [focus?.id, activeId, groups, grids]);
 
   const q = bare(query.trim());
   const view = useMemo(() => {
-    const v = layoutFamily(map.rootId, { fams, activeId, focusId: focus?.id, facts, q, latin: query.trim().toLowerCase() });
+    const v = layoutFamily(map.rootId, { fams, activeId, focusId: focus?.id, facts, q, latin: query.trim().toLowerCase(), grids });
     return { ...v, byId: new Map(v.nodes.map(n => [n.id, n])) };
     // fontReady: widths are only right once the real font has loaded
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [map.rootId, fams, activeId, focus?.id, facts, q, query, fontReady]);
+  }, [map.rootId, fams, activeId, focus?.id, facts, q, query, fontReady, grids]);
 
   /* ── camera ── */
   const camera = () => d3.zoomTransform(stageRef.current);
@@ -459,7 +548,8 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
     const el = stageRef.current, w = el.clientWidth, h = el.clientHeight;
     const f = v.frames.find(x => x.fam === famId), root = v.byId.get(`${famId}/root`), n = v.byId.get(`${famId}/${focusId}`);
     let tx = 14 - root.x * k;
-    if (n && tx + (n.x + n.w) * k > w - 12) tx = Math.max(w - 12 - (n.x + n.w) * k, 12 - n.x * k);
+    const s = n?.grid || n;            // a word in a grid brings the whole grid with it
+    if (s && tx + (s.x + s.w) * k > w - 12) tx = Math.max(w - 12 - (s.x + s.w) * k, 12 - s.x * k);
     let cy = f.y + f.h / 2;
     if (f.h * k > h) {
       const ry = root.y + NODE_H / 2, ny = n ? n.y + NODE_H / 2 : ry, half = h / 2 / k;
@@ -546,9 +636,10 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
   /** Glide just far enough to bring a node into view. */
   const reveal = useCallback((n, ms = 320) => {
     const el = stageRef.current, t = d3.zoomTransform(el), pad = 12;
-    const x0 = t.x + n.x * t.k, x1 = x0 + n.w * t.k, y0 = t.y + n.y * t.k, y1 = y0 + NODE_H * t.k;
+    const x0 = t.x + n.x * t.k, x1 = x0 + n.w * t.k, y0 = t.y + n.y * t.k, y1 = y0 + (n.h || NODE_H) * t.k;
     const dx = x1 > el.clientWidth - pad ? Math.max(el.clientWidth - pad - x1, pad - x0) : x0 < pad ? pad - x0 : 0;
-    const dy = y0 < pad || y1 > el.clientHeight - pad ? el.clientHeight / 2 - (y0 + y1) / 2 : 0;
+    const dy = n.type === "grid" ? (y0 < pad ? pad - y0 : y1 > el.clientHeight - pad ? Math.max(el.clientHeight - pad - y1, pad - y0) : 0)
+      : y0 < pad || y1 > el.clientHeight - pad ? el.clientHeight / 2 - (y0 + y1) / 2 : 0;
     if (dx || dy) moveTo(d3.zoomIdentity.translate(t.x + dx, t.y + dy).scale(t.k), ms);
   }, [moveTo]);
 
@@ -558,8 +649,18 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
     const n = view.byId.get(focusKey);
     if (!n || shownFor.current === focusKey) return;
     shownFor.current = focusKey;
-    if (!aimRef.current) reveal(n);
+    // in a grid the whole row matters, not only the word
+    const row = n.grid?.lay.rows.find(r => r.on), side = n.kids.find(k => k.type === "grid");
+    if (!aimRef.current) reveal(row ? { x: n.grid.x, w: n.grid.w, y: n.grid.y + row.y, h: row.h } : side ? { x: n.x, w: side.x + side.w - n.x, y: n.y, h: side.h } : n);
   }, [view, focusKey, reveal]);
+  // A grid that has just been opened comes into view.
+  const gridRef = useRef(null);
+  useEffect(() => {
+    const n = view.byId.get(gridRef.current);
+    if (!n) return;
+    gridRef.current = null; touchedRef.current = true;
+    reveal(n);
+  }, [view, reveal]);
 
   // The frame follows the panel until the reader has moved the map.
   useEffect(() => {
@@ -584,7 +685,18 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
     onOpenFamily(word || e.word || headWord(e.family), e.family);
   };
   const goTo = (id) => { if (id === activeId) flyTo(id, focus?.id); else activate(id); };
+  /** Grids: one family is open at a time. Move to another, closing this one; the word that led there stays chosen. */
+  const travel = (to, wordId) => {
+    const word = to.members.find(m => m.id === wordId) || headWord(to);
+    onTravel({ rootId: to.id, fams: { [to.id]: newEntry(to, null, word?.id, true) } });
+    onOpenFamily(word, to);
+  };
   const openCard = (n) => {
+    if (grids && !isCard(n.to)) {
+      const led = n.shared.find(m => m.id === focus?.id) || [...n.shared].sort(byCount)[0];
+      travel(n.to, led?.id);
+      return;
+    }
     if (fams[n.to.id]) { goTo(n.to.id); return; }
     if (isCard(n.to)) {
       wantRef.current = n.id;
@@ -598,7 +710,7 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
     const word = headWord(n.to);
     hold(n.id, `${n.to.id}/root`);       // the new family's root takes the card's place
     update(activeId, x => ({ ...x, word: here() }));
-    update(n.to.id, () => newEntry(n.to, n.fam, word?.id));
+    update(n.to.id, () => newEntry(n.to, n.fam, word?.id, grids));
     onOpenFamily(word, n.to);
   };
   useEffect(() => { openRef.current = openCard; });
@@ -612,7 +724,7 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
     gone.forEach(g => update(g, () => null));
   };
   const pickWord = (n) => {
-    hold(n.id);
+    hold(n.id, n.copy ? `${n.fam}/${n.m.id}` : undefined);
     if (n.fam === activeId) onSelectMember(n.m);
     else { stayRef.current = true; shownFor.current = `${n.fam}/${n.m.id}`; activate(n.fam, n.m); }
   };
@@ -625,8 +737,9 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
   const keys = useMemo(() => allKeys(groups.top), [groups]);
   const onPath = new Set((groups.path.get(focus?.id) || []).map(k => `${activeId}/${k}`));
   const paths = view.edges.map(({ a, b, rel, joined }) => {
-    const hot = rel ? joined || a.sel : b.sel || (onPath.has(b.id) && b.on);
-    return { id: `${a.id}>${b.id}`, rel, hot, d: curve(a.x + a.w, a.y + NODE_H / 2, b.x, b.y + NODE_H / 2, b.x - (rel ? FRAME + 24 : GAP / 2)) };
+    const hot = rel ? joined || a.sel : b.sel || b.holds || (onPath.has(b.id) && b.on);
+    const x0 = a.grid ? a.grid.x + a.grid.w : a.x + a.w;       // a word in a grid is joined from the grid's edge
+    return { id: `${a.id}>${b.id}`, rel: rel || b.linked, hot: hot || b.linked, d: curve(x0, a.y + NODE_H / 2, b.x, b.y + NODE_H / 2, b.x - (rel ? FRAME + 24 : GAP / 2)) };
   }).sort((x, y) => !!x.hot - !!y.hot);
 
   const draw = (n) => {
@@ -660,8 +773,10 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
         <button key={n.id} {...p} className="wt-n grp" aria-expanded={n.on}
           onClick={() => {
             hold(n.id);
+            gridRef.current = !n.on && n.g.grid ? `${n.id}>grid` : null;
             setOpen(n.fam, o => {
               const s = new Set(o), k = n.g.key;
+              if (!n.on && n.g.grid) return openOnly(o, [...(facts(n.fam).groups.path.get(n.g.words[0].id) || []), k], facts(n.fam).groups.top);
               if (n.on) { s.delete(k); s.add(`x:${k}`); } else { s.add(k); s.delete(`x:${k}`); }
               return s;
             });
@@ -669,13 +784,31 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
           {n.on ? "−" : "+"} <span style={{ color: PART_CLR[n.g.part] }}>{n.g.label}</span>
           {n.g.gloss && <i> {n.g.gloss}</i>}<small>{n.g.size} {n.g.unit || "words"}</small>
         </button>);
+      case "grid": {
+        const { lay } = n, flip = (key, by) => { hold(n.id); update(n.fam, e => ({ ...e, more: { ...e.more, [key]: by ? (e.more[key] || 0) + by : !e.more[key] } })); };
+        return (
+          <div key={n.id} className="wt-grid" data-id={n.id} style={{ ...p.style, height: lay.h }}>
+            {lay.rows.map(r => <div key={r.key} className={`wt-row${r.on ? " on" : ""}`} style={{ top: r.y, height: r.h }} />)}
+            {lay.band?.line && <div className="wt-split" style={{ top: lay.band.line }} />}
+            {lay.band && <span className={`wt-band${lay.band.line ? " two" : ""}`} style={{ left: lay.band.x, top: lay.band.y }}>{lay.band.label}</span>}
+            {lay.heads.map(h => <span key={h.label} className="wt-head" style={{ left: h.x, top: h.y }}>{h.label}</span>)}
+            {lay.rows.map(r => {
+              const label = <><span style={{ color: PART_CLR[r.part] }}>{r.label}</span>{r.gloss && <i> {r.gloss}</i>}</>;
+              return r.opens
+                ? <button key={r.key} className="wt-label" style={{ top: r.y }} aria-expanded={r.open} title={r.open ? "Show fewer" : "Show every word in this row"} onClick={() => flip(r.key)}>{label}</button>
+                : <span key={r.key} className="wt-label" style={{ top: r.y }}>{label}</span>;
+            })}
+            {lay.plus.map(c => <button key={`${c.key}${c.x}`} className="wt-plus" style={{ left: c.x, top: c.y }} title="Show every word in this row" onClick={() => flip(c.key)}>+{c.n}</button>)}
+            {lay.more && <button className="wt-plus" style={{ left: 8, top: lay.more.y }} onClick={() => flip(lay.more.key, lay.more.step)}>show {Math.min(lay.more.left, lay.more.step)} more of {lay.more.left} rows</button>}
+          </div>);
+      }
       default: return (
-        <button key={n.id} {...p} className={`wt-n word${n.sel ? " sel" : ""}${n.faint ? " kin" : ""}`}
+        <button key={n.id} {...p} className={`wt-n word${n.sel ? " sel" : ""}${n.faint ? (grids ? " rel" : " kin") : ""}`}
           title={n.faint ? `Related: also built with ${n.faint}. ${n.m.short_def || ""}` : n.m.short_def || undefined}
           style={{ ...p.style, fontWeight: n.bold ? 700 : 400 }} onClick={() => pickWord(n)}
           onContextMenu={onNodeAction && n.fam === activeId ? e => { e.preventDefault(); onNodeAction(n.m, e.clientX, e.clientY); } : undefined}>
           <Word member={n.m} family={fams[n.fam].family} />
-          <small style={{ color: posColors[n.m.pos], fontWeight: 400 }}>{n.m.pos}</small>
+          {!n.grid && <small style={{ color: posColors[n.m.pos], fontWeight: 400 }}>{n.m.pos}</small>}
         </button>);
     }
   };
@@ -700,6 +833,7 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
           <button onClick={() => { hold(`${activeId}/root`); setOpen(activeId, () => new Set(keys)); }}>Open all</button>
           <button onClick={() => { hold(`${activeId}/root`); setOpen(activeId, () => new Set()); }}>Close all</button>
         </>}
+        {GRIDS_BUILT && <button aria-pressed={grids} title="Show large groups as grids or as plain lists" onClick={() => onGrids(!grids)}>Grids: {grids ? "on" : "off"}</button>}
         {failed && <span role="alert">{failed}</span>}
         {q && <span role="status">{view.found} of {family.members.length} words match</span>}
         <span className="wt-key" aria-label="Color key">
@@ -748,7 +882,8 @@ function MapCanvas({ family, focus, map, update, links, posFilter, posColors, on
  */
 export default function WordTree({ family, selectedWord, detailWord, map: stored, onMapChange, noFamily, ...rest }) {
   const focus = detailWord || selectedWord, has = !!family?.members?.length;
-  const map = useMemo(() => !has ? null : stored?.fams[family.id] ? stored : newMap(family, focus?.id),
+  const [grids, setGrids] = useState(GRIDS_BUILT);
+  const map = useMemo(() => !has ? null : stored?.fams[family.id] ? stored : newMap(family, focus?.id, grids),
     // the word only matters when a map is started
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [stored, family?.id, has]);
@@ -761,5 +896,5 @@ export default function WordTree({ family, selectedWord, detailWord, map: stored
     return { ...base, fams };
   });
   if (!has) return <div className="wt-empty">{noFamily ? "This word isn’t in a family yet" : "Select a word to see its family"}</div>;
-  return <MapCanvas key={map.rootId} family={family} focus={focus} map={map} update={update} {...rest} />;
+  return <MapCanvas key={map.rootId} grids={grids} onGrids={setGrids} onTravel={next => onMapChange(() => next)} family={family} focus={focus} map={map} update={update} {...rest} />;
 }
