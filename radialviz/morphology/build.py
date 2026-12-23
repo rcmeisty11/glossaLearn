@@ -246,10 +246,10 @@ def connect_halves(sp, words, corrections, derived):
         wid = int(wid); w, f, fix = words.get(wid), sp.families[x["family"]], corrections.get(wid, {})
         if not w or not w["readings"] or "family" in fix or "in" in fix or f["id"] in fix.get("not_in", []): continue
         cost, segs = w["readings"][0]
-        half = f"element:{x['half']}"
-        at = next((i for i, (_, t, m, _) in enumerate(segs) if t == "element" and m and unicodedata.normalize("NFC", m) == unicodedata.normalize("NFC", half)), None)
+        half = f"element:{x['half']}" if x["half"] else ""         # "": a part the builder left unnamed
+        at = next((i for i, (_, t, m, _) in enumerate(segs) if t == "element" and unicodedata.normalize("NFC", m or "") == unicodedata.normalize("NFC", half)), None)
         if at is None: continue
-        renamed[wid, segs[at][2]] = f"root:{f['root']}"
+        if half: renamed[wid, segs[at][2]] = f"root:{f['root']}"
         w["readings"][0] = (cost, [*segs[:at], (segs[at][0], "root", f"root:{f['root']}", segs[at][3]), *segs[at + 1:]])
         if f["id"] not in w["families"]: w["families"] = [*w["families"], f["id"]]
     return [(c, p, how, renamed.get((c, m), m), *rest) for c, p, how, m, *rest in derived]
