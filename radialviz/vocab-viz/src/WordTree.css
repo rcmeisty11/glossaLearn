@@ -50,3 +50,17 @@
 /* words related to the chosen compound (built with the same other word): there, but quiet */
 .wt-n.word.kin { opacity: .5; }
 .wt-n.word.kin:hover, .wt-n.word.kin:focus-visible { opacity: 1; }
+/* grids inside the tree (trial, see treeGrid.js); .rel: related to the chosen word */
+.wt-grid { position: absolute; box-sizing: border-box; background: #161411; border-radius: 7px; box-shadow: inset 0 0 0 1px #3d372e; color: #efe6d0; }
+.wt-row { position: absolute; left: 1px; right: 1px; border-top: 1px solid #2a2620; }
+.wt-row.on { background: #2a2314; }
+.wt-band, .wt-head, .wt-label, .wt-plus { position: absolute; white-space: nowrap; font-family: 'EB Garamond', Georgia, serif; }
+.wt-head { top: 0; padding: 0 9px; font-size: 15px; line-height: 30px; color: #c8bfa8; }
+.wt-band { color: #dcb050; font-size: 15px; font-style: italic; line-height: 24px; }
+.wt-label { left: 10px; margin-top: 5px; padding: 0; border: 0; background: none; color: #c8bfa8; font-size: 18px; line-height: 29px; }
+.wt-label i { color: #a3977f; font-size: 14px; }
+.wt-plus { padding: 0 6px; border: 0; background: none; color: #a3977f; font-size: 15px; font-style: italic; line-height: 29px; }
+button.wt-label, .wt-plus { cursor: pointer; }
+button.wt-label:hover, .wt-plus:hover { text-decoration: underline; }
+.wt-n.word.rel { border-color: #a5873f; }
+.wt-stage.far .wt-grid { opacity: .3; pointer-events: none; }
