@@ -251,7 +251,8 @@ def connect_halves(sp, words, corrections, derived):
         if at is None: continue
         if half: renamed[wid, segs[at][2]] = f"root:{f['root']}"
         w["readings"][0] = (cost, [*segs[:at], (segs[at][0], "root", f"root:{f['root']}", segs[at][3]), *segs[at + 1:]])
-        if f["id"] not in w["families"]: w["families"] = [*w["families"], f["id"]]
+        for top in (f["id"], *x.get("also", [])):              # also: a word with two readings (πυροφόρος: wheat, fire)
+            if top not in w["families"]: w["families"] = [*w["families"], sp.families[top]["id"]]
     return [(c, p, how, renamed.get((c, m), m), *rest) for c, p, how, m, *rest in derived]
 
 
