@@ -7,7 +7,7 @@
      own grid        for a word with many compounds of its own (ὁμολογέω):
                      rows: the prefix                     columns: the ending
    A word's relatives are its row. Relatives kept in another sub-family join
-   that row, on a line of their own, while the word is chosen.
+   that row, on lines of their own under the same columns, while the word is chosen.
 
    Only built in when VITE_TREE_GRIDS=1, so a normal build does not change.
    ═══════════════════════════════════════════════════ */
@@ -78,18 +78,19 @@ function tabulate(kind, words, family, otherPart) {
     const kept = new Set(top.map(([id]) => id));
     colOf = (m) => { const e = ending(m, family); return e && kept.has(e.id) ? e.id : ""; };
   }
+  const at = (m) => cols.findIndex(([id]) => id === colOf(m));
   const rows = new Map();
   for (const m of words) {
     const r = rowOf(m);
     if (!rows.has(r.id)) rows.set(r.id, { ...r, words: [], cells: cols.map(() => []) });
     const row = rows.get(r.id);
-    row.words.push(m); row.cells[cols.findIndex(([id]) => id === colOf(m))].push(m);
+    row.words.push(m); row.cells[at(m)].push(m);
   }
   // simple words before ones with a second prefix (ἐκλέγω, then προεκλέγω)
   const order = (a, b) => prefixParts(a).length - prefixParts(b).length || byCount(a, b);
   rows.forEach(r => r.cells.forEach(c => c.sort(order)));
   return {
-    cols: cols.map(([, label]) => label),
+    cols: cols.map(([, label]) => label), at,
     rows: [...rows.values()].sort((a, b) => (a.id === "?") - (b.id === "?") || sum(b.words) - sum(a.words)),
   };
 }
@@ -102,7 +103,7 @@ function tabulate(kind, words, family, otherPart) {
  *   words / away: [{ m, x, y, w }], the second being the relatives from elsewhere
  */
 export function layGrid(o) {
-  const { cols, rows: all } = tabulate(o.kind, o.words, o.family, o.otherPart);
+  const { cols, at: colAt, rows: all } = tabulate(o.kind, o.words, o.family, o.otherPart);
   const holds = (r) => o.focusId != null && r.words.some(m => m.id === o.focusId);
   const rowKey = (r) => `${o.key}>row:${r.id}`, moreKey = `${o.key}>rows`;
   const limit = ROWS + (o.more[moreKey] || 0);
@@ -117,22 +118,23 @@ export function layGrid(o) {
       // "+1" would take as much room as the word it stands for
       return open || ms.length <= CELL + 1 ? { ms, left: 0 } : { ms: ms.slice(0, CELL), left: ms.length - CELL };
     });
-    return { ...r, key: rowKey(r), on, open, cells, away: on ? o.elsewhere : [], opens: !on && !o.q && r.cells.some(c => c.length > CELL + 1) };
+    return { ...r, key: rowKey(r), on, open, cells, away: cols.map((_, i) => on ? o.elsewhere.filter(m => colAt(m) === i) : []), opens: !on && !o.q && r.cells.some(c => c.length > CELL + 1) };
   });
 
   const wordW = (m) => o.textWidth(m.lemma, 19) + 20;
   const labelW = (r) => o.textWidth(r.label, 18) + (r.gloss ? o.textWidth(r.gloss, 14) + 6 : 0) + 20;
   const heads = [], words = [], away = [], plus = [];
-  let x = SIDE + Math.max(0, ...rows.map(labelW));
+  // room for the "elsewhere" label is always kept, so choosing a word does not shift the columns
+  let x = SIDE + Math.max(o.textWidth(o.awayLabel, 15) + 16, ...rows.map(labelW));
   const colX = cols.map((label, i) => {
     const cells = rows.map(r => r.cells[i]);
-    if (!cells.some(c => c.ms.length)) return null;
-    const at = x, w = Math.max(o.textWidth(label, 15) + 20, ...cells.flatMap(c => c.ms.map((m, j) => wordW(m) + (c.left && j === c.ms.length - 1 ? 30 : 0))));
+    const away = rows.flatMap(r => r.away[i]);
+    if (!away.length && !cells.some(c => c.ms.length)) return null;
+    const at = x, w = Math.max(o.textWidth(label, 15) + 20, ...away.map(wordW), ...cells.flatMap(c => c.ms.map((m, j) => wordW(m) + (c.left && j === c.ms.length - 1 ? 30 : 0))));
     heads.push({ label, x: at });
     x += w + 8;
     return at;
   });
-  const width = Math.max(x, 420), left0 = SIDE + Math.max(0, ...rows.map(labelW));
 
   let y = HEAD, band = null;
   const lines = rows.map(r => {
@@ -143,18 +145,12 @@ export function layGrid(o) {
       if (c.left && j === c.ms.length - 1) plus.push({ key: r.key, n: c.left, x: at.x + at.w, y: at.y });
     }));
     y += n * LINE + PAD * 2;
-    if (r.away.length) {
-      // relatives from elsewhere run along under the row, so they are in sight however wide the grid is
-      band = { label: o.awayLabel, x: left0 + 9, y: y - 2 };
-      y += 24;
-      let ax = left0;
-      for (const m of r.away) {
-        const w = wordW(m);
-        if (ax > left0 && ax + w > width) { ax = left0; y += LINE + 3; }
-        away.push({ m, x: ax, y, w });
-        ax += w + 6;
-      }
-      y += LINE + PAD + 4;
+    const deep = Math.max(...r.away.map(ms => ms.length));
+    if (deep) {
+      // relatives from elsewhere: a second part of the row, nouns still under nouns
+      band = { label: o.awayLabel, x: SIDE, y, line: y };
+      r.away.forEach((ms, i) => ms.forEach((m, j) => away.push({ m, x: colX[i], y: y + PAD + j * LINE, w: wordW(m) })));
+      y += deep * LINE + PAD * 2;
     }
     return { ...r, y: top, h: y - top };
   });
@@ -163,7 +159,7 @@ export function layGrid(o) {
   if (more) y += LINE + PAD;
   const seen = new Set(words.map(w => w.m.id));
   return {
-    w: (band ? width : x) + SIDE, h: y + 2, heads, rows: lines, plus, more, words, away, band,
+    w: x + SIDE, h: y + 2, heads, rows: lines, plus, more, words, away, band,
     hidden: o.words.filter(m => !seen.has(m.id)), found: o.words.filter(o.hit).length,
   };
 }
@@ -171,16 +167,17 @@ export function layGrid(o) {
 /** The same row by itself, beside a chosen word that is not in a grid. */
 export function layStrip({ words, label, textWidth }) {
   const groups = [...POS, ["", "other"]].map(([p, name]) => [name, words.filter(m => (POS.some(([x]) => x === m.pos) ? m.pos : "") === p).sort(byCount)]).filter(([, ms]) => ms.length);
-  const away = [];
+  const away = [], heads = [], top = HEAD * 2 - 6;
   let x = SIDE, h = 0;
-  for (const [, ms] of groups) {
-    ms.forEach((m, j) => away.push({ m, x, y: HEAD + PAD + j * LINE, w: textWidth(m.lemma, 19) + 20 }));
-    x += Math.max(...ms.map(m => textWidth(m.lemma, 19) + 20)) + 8;
+  for (const [name, ms] of groups) {
+    heads.push({ label: name, x, y: HEAD - 6 });
+    ms.forEach((m, j) => away.push({ m, x, y: top + PAD + j * LINE, w: textWidth(m.lemma, 19) + 20 }));
+    x += Math.max(textWidth(name, 15) + 20, ...ms.map(m => textWidth(m.lemma, 19) + 20)) + 8;
     h = Math.max(h, ms.length);
   }
   const tall = h * LINE + PAD * 2;
   return {
-    w: Math.max(x, textWidth(label, 15) + 30) + SIDE, h: HEAD + tall, heads: [], plus: [], more: null, words: [], away, band: { label, x: SIDE + 9, y: 4 }, hidden: [], found: 0,
-    rows: [{ key: "strip", id: "", label: "", gloss: "", part: "", on: true, y: HEAD, h: tall }],
+    w: Math.max(x, textWidth(label, 15) + 30) + SIDE, h: top + tall, heads, plus: [], more: null, words: [], away, band: { label, x: SIDE + 9, y: -3 }, hidden: [], found: 0,
+    rows: [{ key: "strip", id: "", label: "", gloss: "", part: "", on: true, y: top, h: tall }],
   };
 }

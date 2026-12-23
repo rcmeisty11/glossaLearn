@@ -541,7 +541,8 @@ function MapCanvas({ grids, onGrids, family, focus, map, update, links, posFilte
     const el = stageRef.current, w = el.clientWidth, h = el.clientHeight;
     const f = v.frames.find(x => x.fam === famId), root = v.byId.get(`${famId}/root`), n = v.byId.get(`${famId}/${focusId}`);
     let tx = 14 - root.x * k;
-    if (n && tx + (n.x + n.w) * k > w - 12) tx = Math.max(w - 12 - (n.x + n.w) * k, 12 - n.x * k);
+    const s = n?.grid || n;            // a word in a grid brings the whole grid with it
+    if (s && tx + (s.x + s.w) * k > w - 12) tx = Math.max(w - 12 - (s.x + s.w) * k, 12 - s.x * k);
     let cy = f.y + f.h / 2;
     if (f.h * k > h) {
       const ry = root.y + NODE_H / 2, ny = n ? n.y + NODE_H / 2 : ry, half = h / 2 / k;
@@ -642,8 +643,8 @@ function MapCanvas({ grids, onGrids, family, focus, map, update, links, posFilte
     if (!n || shownFor.current === focusKey) return;
     shownFor.current = focusKey;
     // in a grid the whole row matters, not only the word
-    const row = n.grid?.lay.rows.find(r => r.on);
-    if (!aimRef.current) reveal(row ? { x: n.grid.x, w: n.grid.w, y: n.grid.y + row.y, h: row.h } : n);
+    const row = n.grid?.lay.rows.find(r => r.on), side = n.kids.find(k => k.type === "grid");
+    if (!aimRef.current) reveal(row ? { x: n.grid.x, w: n.grid.w, y: n.grid.y + row.y, h: row.h } : side ? { x: n.x, w: side.x + side.w - n.x, y: n.y, h: side.h } : n);
   }, [view, focusKey, reveal]);
   // A grid that has just been opened comes into view.
   const gridRef = useRef(null);
@@ -770,8 +771,9 @@ function MapCanvas({ grids, onGrids, family, focus, map, update, links, posFilte
         return (
           <div key={n.id} className="wt-grid" data-id={n.id} style={{ ...p.style, height: lay.h }}>
             {lay.rows.map(r => <div key={r.key} className={`wt-row${r.on ? " on" : ""}`} style={{ top: r.y, height: r.h }} />)}
+            {lay.band?.line && <div className="wt-split" style={{ top: lay.band.line }} />}
             {lay.band && <span className="wt-band" style={{ left: lay.band.x, top: lay.band.y }}>{lay.band.label}</span>}
-            {lay.heads.map(h => <span key={h.label} className={"wt-head"} style={{ left: h.x }}>{h.label}</span>)}
+            {lay.heads.map(h => <span key={h.label} className="wt-head" style={{ left: h.x, top: h.y }}>{h.label}</span>)}
             {lay.rows.map(r => {
               const label = <><span style={{ color: PART_CLR[r.part] }}>{r.label}</span>{r.gloss && <i> {r.gloss}</i>}</>;
               return r.opens
