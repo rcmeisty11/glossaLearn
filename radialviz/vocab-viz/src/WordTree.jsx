@@ -170,14 +170,7 @@ const newEntry = (family, parentId, focusId, grids) => {
     open: new Set([...(family.members.length < OPEN_ALL_UNDER ? allKeys(top) : []), ...(path.get(focusId) || [])]),
   };
 };
-// Grids: one family is open at a time. Moving to a related family closes the one before and
-// remembers it as `back`: { family, word }, word being the compound the two share.
-let sentFrom = null;                  // the same for a word opened by name: { lemma, family, word }
-const newMap = (family, focus, grids) => {
-  const entry = newEntry(family, null, focus?.id, grids);
-  if (grids && sentFrom && sentFrom.family.id !== family.id && bare(focus?.lemma || "") === bare(sentFrom.lemma)) entry.back = sentFrom;
-  return { rootId: family.id, fams: { [family.id]: entry } };
-};
+const newMap = (family, focusId, grids) => ({ rootId: family.id, fams: { [family.id]: newEntry(family, null, focusId, grids) } });
 
 /** Families sharing the most words first. */
 function relatedTo(family, linked) {
@@ -363,14 +356,6 @@ function layoutFamily(id, cx) {
       cards.splice(0, cards.length, ...cards.filter(c => !tangled(c)),
         { from: at.grid || at, card: { id: nid(relFold), type: "fold", fam: id, key: relFold, label, kids: [], w: textWidth(label, 15) + 24 } });
     }
-  }
-  // The way back to the family the reader came from, by the word that led here.
-  const back = grids && !q ? entry.back : null;
-  if (back) {
-    const same = (c) => c.to ? c.to.id === back.family.id : bare(c.word || "") === bare(back.family.root);
-    cards.splice(0, cards.length, ...cards.filter(c => !same(c.card)));
-    const label = `‹ back to ${familyName(back.family)}`;
-    cards.unshift({ from: spot.get(back.word?.id) || root, card: { id: nid("back"), type: "back", fam: id, label, word: back.word, kids: [], w: textWidth(label, 18, 700) + 24 } });
   }
   if (slot) {
     const mine = cards.filter(c => c.from === chosen);
@@ -700,14 +685,12 @@ function MapCanvas({ grids, onGrids, onTravel, family, focus, map, update, links
     onOpenFamily(word || e.word || headWord(e.family), e.family);
   };
   const goTo = (id) => { if (id === activeId) flyTo(id, focus?.id); else activate(id); };
-  /** Move to another family, closing this one; the word that led there stays chosen. */
+  /** Grids: one family is open at a time. Move to another, closing this one; the word that led there stays chosen. */
   const travel = (to, wordId) => {
     const word = to.members.find(m => m.id === wordId) || headWord(to);
-    const from = family.members.find(m => m.id === wordId) || here();
-    onTravel({ rootId: to.id, fams: { [to.id]: { ...newEntry(to, null, word?.id, true), back: { family, word: from } } } });
+    onTravel({ rootId: to.id, fams: { [to.id]: newEntry(to, null, word?.id, true) } });
     onOpenFamily(word, to);
   };
-  const goBack = () => { const { back } = fams[activeId]; travel(back.family, back.word?.id); };
   const openCard = (n) => {
     if (grids && !isCard(n.to)) {
       const led = n.shared.find(m => m.id === focus?.id) || [...n.shared].sort(byCount)[0];
@@ -779,12 +762,9 @@ function MapCanvas({ grids, onGrids, onTravel, family, focus, map, update, links
           onClick={() => { hold(n.id); update(n.fam, e => ({ ...e, more: { ...e.more, [n.key]: 1 } })); }}>
           {n.label}</button>);
       case "part": return (
-        <button key={n.id} {...p} className="wt-n fam" onClick={() => { if (grids) sentFrom = { lemma: n.word, family, word: here() }; onOpenWord?.(n.word); }}
+        <button key={n.id} {...p} className="wt-n fam" onClick={() => onOpenWord?.(n.word)}
           title={`Built with ${n.word}. Open ${n.word} and its family.`}>
           <b>{n.word}</b>{n.gloss && <i> {n.gloss}</i>}<small>open ›</small></button>);
-      case "back": return (
-        <button key={n.id} {...p} className="wt-n fam back" onClick={goBack}
-          title={`Return to ${familyName(fams[n.fam].back.family)}${n.word ? `, at ${n.word.lemma}` : ""}`}><b>{n.label}</b></button>);
       case "more": return (
         <button key={n.id} {...p} className="wt-n more"
           onClick={() => { hold(n.id); update(n.fam, e => ({ ...e, more: { ...e.more, [n.key]: (e.more[n.key] || 0) + n.page } })); }}>
@@ -853,7 +833,6 @@ function MapCanvas({ grids, onGrids, onTravel, family, focus, map, update, links
           <button onClick={() => { hold(`${activeId}/root`); setOpen(activeId, () => new Set(keys)); }}>Open all</button>
           <button onClick={() => { hold(`${activeId}/root`); setOpen(activeId, () => new Set()); }}>Close all</button>
         </>}
-        {grids && fams[activeId].back && <button className="wt-back" onClick={goBack}>‹ Back to {familyName(fams[activeId].back.family)}</button>}
         {GRIDS_BUILT && <button aria-pressed={grids} title="Trial: compare the grids with the tree as it is online" onClick={() => onGrids(!grids)}>Grids: {grids ? "on" : "off"}</button>}
         {failed && <span role="alert">{failed}</span>}
         {q && <span role="status">{view.found} of {family.members.length} words match</span>}
@@ -904,7 +883,7 @@ function MapCanvas({ grids, onGrids, onTravel, family, focus, map, update, links
 export default function WordTree({ family, selectedWord, detailWord, map: stored, onMapChange, noFamily, ...rest }) {
   const focus = detailWord || selectedWord, has = !!family?.members?.length;
   const [grids, setGrids] = useState(GRIDS_BUILT);
-  const map = useMemo(() => !has ? null : stored?.fams[family.id] ? stored : newMap(family, focus, grids),
+  const map = useMemo(() => !has ? null : stored?.fams[family.id] ? stored : newMap(family, focus?.id, grids),
     // the word only matters when a map is started
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [stored, family?.id, has]);
