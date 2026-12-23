@@ -30,7 +30,6 @@ button,input{font:inherit;color:inherit}button{background:#2a251b;border:1px sol
 <script>
 const D=/*DATA*/,K="glossa-halves-2",$=s=>document.querySelector(s);let A={};try{A=JSON.parse(localStorage.getItem(K))||{}}catch{}
 const TABS=[["family","Connect to a family","Families you haven't answered yet. Yes adds these words to the family."],
-["prefix","Really a prefix","The first part of these words is only a prefix in a changed spelling. Yes files them with the prefixed words instead of the compounds."],
 ["ask","Your call","I'm unsure about these, or scholars disagree. The suggestion is only my best guess."],
 ["new","No family yet","The other word is real but has no family. Yes starts one for it."],
 ["leave","No action","Nothing to answer here. I'd leave these words as they are. Click any that you think should be connected to a family, and I'll look at it."]];
