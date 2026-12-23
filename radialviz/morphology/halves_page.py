@@ -30,7 +30,6 @@ button,input{font:inherit;color:inherit}button{background:#2a251b;border:1px sol
 <script>
 const D=/*DATA*/,K="glossa-halves-2",$=s=>document.querySelector(s);let A={};try{A=JSON.parse(localStorage.getItem(K))||{}}catch{}
 const TABS=[["family","Connect to a family","Families you haven't answered yet. Yes adds these words to the family."],
-["ask","Your call","I'm unsure about these, or scholars disagree. The suggestion is only my best guess."],
 ["leave","No action","Nothing to answer here. I'd leave these words as they are. Click any that you think should be connected to a family, and I'll look at it."]];
 let tab="family",other=null;const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(A))}catch{}};

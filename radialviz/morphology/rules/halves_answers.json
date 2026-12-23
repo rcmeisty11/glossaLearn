@@ -1634,5 +1634,107 @@
     27470
    ]
   }
+ },
+ "round_5": {
+  "ask|family|ἄγχι": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    11250,
+    20653
+   ]
+  },
+  "ask|family|ἀλιταίνω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    30336,
+    22098
+   ]
+  },
+  "ask|family|εἴλω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    28652,
+    38304
+   ]
+  },
+  "ask|family|αἴξ": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    18252,
+    38221
+   ]
+  },
+  "ask|family|λευκός": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    33622
+   ]
+  },
+  "ask|family|δηλέομαι": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    35188
+   ]
+  },
+  "ask|family|σφυρόν": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    24934
+   ]
+  },
+  "ask|family|ἀμείβω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    30540
+   ]
+  },
+  "ask|family|πρᾶος": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    33922
+   ]
+  },
+  "ask|family|ἀλφάνω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    15964
+   ]
+  },
+  "ask|family|βαίνω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    22692
+   ]
+  },
+  "ask|family|ἅπτω": {
+   "a": "no",
+   "suggested": "family",
+   "tab": "ask",
+   "words": [
+    22054
+   ]
+  }
  }
 }
