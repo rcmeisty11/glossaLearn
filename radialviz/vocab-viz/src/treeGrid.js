@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════
-   GRIDS INSIDE THE WORD TREE (trial)
+   GRIDS INSIDE THE WORD TREE
    Opening "with a prefix" or "compounds" in a sub-family brings out a grid
    instead of a long list.
      prefix grid     rows: the prefix nearest the root    columns: noun, verb, adjective
@@ -9,11 +9,11 @@
    A word's relatives are its row. Relatives kept in another sub-family join
    that row, on lines of their own under the same columns, while the word is chosen.
 
-   Only built in when VITE_TREE_GRIDS=1, so a normal build does not change.
+   Build with VITE_TREE_GRIDS=0 to leave them out and get the plain lists back.
    ═══════════════════════════════════════════════════ */
 import { bare } from "./morphology.js";
 
-export const GRIDS_BUILT = import.meta.env.VITE_TREE_GRIDS === "1";
+export const GRIDS_BUILT = import.meta.env.VITE_TREE_GRIDS !== "0";
 export const GRID_MIN = 12;         // smaller groups stay plain lists
 const CELL = 2;                     // words shown in a cell before "+N"
 const ROWS = 12;                    // rows shown before "show more"

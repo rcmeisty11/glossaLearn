@@ -833,7 +833,7 @@ function MapCanvas({ grids, onGrids, onTravel, family, focus, map, update, links
           <button onClick={() => { hold(`${activeId}/root`); setOpen(activeId, () => new Set(keys)); }}>Open all</button>
           <button onClick={() => { hold(`${activeId}/root`); setOpen(activeId, () => new Set()); }}>Close all</button>
         </>}
-        {GRIDS_BUILT && <button aria-pressed={grids} title="Trial: compare the grids with the tree as it is online" onClick={() => onGrids(!grids)}>Grids: {grids ? "on" : "off"}</button>}
+        {GRIDS_BUILT && <button aria-pressed={grids} title="Show large groups as grids or as plain lists" onClick={() => onGrids(!grids)}>Grids: {grids ? "on" : "off"}</button>}
         {failed && <span role="alert">{failed}</span>}
         {q && <span role="status">{view.found} of {family.members.length} words match</span>}
         <span className="wt-key" aria-label="Color key">
