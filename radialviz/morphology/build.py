@@ -237,6 +237,24 @@ def analyse(src, corrections, patterns):
     return sp, lemmas, words, parents, review, twins
 
 
+def connect_halves(sp, words, corrections, derived):
+    """The other half of a compound, named by the spelling but in no family the old database gave:
+    θεο- in θεολογία becomes the root θεός, so the word is in both families. Returns `derived` with
+    the renamed parts; which word comes from which does not change."""
+    renamed = {}
+    for wid, x in json.load(open(RULES / "halves.json"))["words"].items():
+        wid = int(wid); w, f, fix = words.get(wid), sp.families[x["family"]], corrections.get(wid, {})
+        if not w or not w["readings"] or "family" in fix or "in" in fix or f["id"] in fix.get("not_in", []): continue
+        cost, segs = w["readings"][0]
+        half = f"element:{x['half']}"
+        at = next((i for i, (_, t, m, _) in enumerate(segs) if t == "element" and m and unicodedata.normalize("NFC", m) == unicodedata.normalize("NFC", half)), None)
+        if at is None: continue
+        renamed[wid, segs[at][2]] = f"root:{f['root']}"
+        w["readings"][0] = (cost, [*segs[:at], (segs[at][0], "root", f"root:{f['root']}", segs[at][3]), *segs[at + 1:]])
+        if f["id"] not in w["families"]: w["families"] = [*w["families"], f["id"]]
+    return [(c, p, how, renamed.get((c, m), m), *rest) for c, p, how, m, *rest in derived]
+
+
 def derivations(words, parents, told={}, checked={}, shown={}):
     """(child, parent, process, morpheme, source, disputed). Every rule step removes a part, so rules cannot loop.
 
@@ -444,7 +462,8 @@ def build(source, out, corrections_file=RULES / "corrections.json", verify=True)
     src.close()
     derived = derivations(words, parents, {w: c["from"] for w, c in corrections.items() if "from" in c},
                           {int(w): x for w, x in json.load(open(RULES / "links.json"))["words"].items()}, layout(sp, lemmas, words, twins))
-    rules = hashlib.sha256(b"".join(p.read_bytes() for p in [HERE / "splitter.py", HERE / "build.py", HERE / "schema.sql", RULES / "families.json", RULES / "parts.json", RULES / "patterns.json", RULES / "checks.json", RULES / "placements.json", RULES / "links.json", RULES / "added.json", Path(corrections_file)])).hexdigest()
+    derived = connect_halves(sp, words, corrections, derived)
+    rules = hashlib.sha256(b"".join(p.read_bytes() for p in [HERE / "splitter.py", HERE / "build.py", HERE / "schema.sql", RULES / "families.json", RULES / "parts.json", RULES / "patterns.json", RULES / "checks.json", RULES / "placements.json", RULES / "links.json", RULES / "added.json", RULES / "halves.json", Path(corrections_file)])).hexdigest()
     tmp = out.with_suffix(".building")
     tmp.unlink(missing_ok=True)
     try:
