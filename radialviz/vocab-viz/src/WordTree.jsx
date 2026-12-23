@@ -202,7 +202,7 @@ function layoutFamily(id, cx) {
     if (!focusM.compound && chain(focusM)) for (const m of family.members) if (m.id !== focusId && !m.compound && m.parts && chain(m) === chain(focusM)) kin.add(m.id);
   }
   const kinWord = grids && focusM ? focusOther || chain(focusM).replaceAll("+", " + ") : focusOther;
-  const awayLabel = `elsewhere in ${familyName(family)}`;
+  const awayLabel = ["related derivatives", `elsewhere in ${familyName(family)}`];
   const awayFrom = (t) => t.words.some(m => m.id === focusId) ? family.members.filter(m => kin.has(m.id) && !t.words.some(x => x.id === m.id)).sort(byCount) : NONE;
   const keep = (m) => m.id === focusId || kin.has(m.id);
   const foldKey = (t) => `${t.key}>others:${focusId}`;
@@ -286,7 +286,7 @@ function layoutFamily(id, cx) {
       };
       parent.kids.push(n); spot.set(m.id, n);
       const away = grids && n.sel ? awayFrom(t) : NONE;
-      if (away.length) n.kids.push(gridNode(`${t.key}>strip`, layStrip({ words: away, label: awayLabel, textWidth }), d + 1));
+      if (away.length) n.kids.push(gridNode(`${t.key}>strip`, layStrip({ words: away, label: awayLabel.join(" "), textWidth }), d + 1));
     }
     const left = match.length - show.length;
     if (left > 0) {
@@ -772,7 +772,7 @@ function MapCanvas({ grids, onGrids, family, focus, map, update, links, posFilte
           <div key={n.id} className="wt-grid" data-id={n.id} style={{ ...p.style, height: lay.h }}>
             {lay.rows.map(r => <div key={r.key} className={`wt-row${r.on ? " on" : ""}`} style={{ top: r.y, height: r.h }} />)}
             {lay.band?.line && <div className="wt-split" style={{ top: lay.band.line }} />}
-            {lay.band && <span className="wt-band" style={{ left: lay.band.x, top: lay.band.y }}>{lay.band.label}</span>}
+            {lay.band && <span className={`wt-band${lay.band.line ? " two" : ""}`} style={{ left: lay.band.x, top: lay.band.y }}>{lay.band.label}</span>}
             {lay.heads.map(h => <span key={h.label} className="wt-head" style={{ left: h.x, top: h.y }}>{h.label}</span>)}
             {lay.rows.map(r => {
               const label = <><span style={{ color: PART_CLR[r.part] }}>{r.label}</span>{r.gloss && <i> {r.gloss}</i>}</>;

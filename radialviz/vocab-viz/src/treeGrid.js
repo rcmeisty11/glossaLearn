@@ -125,7 +125,7 @@ export function layGrid(o) {
   const labelW = (r) => o.textWidth(r.label, 18) + (r.gloss ? o.textWidth(r.gloss, 14) + 6 : 0) + 20;
   const heads = [], words = [], away = [], plus = [];
   // room for the "elsewhere" label is always kept, so choosing a word does not shift the columns
-  let x = SIDE + Math.max(o.textWidth(o.awayLabel, 15) + 16, ...rows.map(labelW));
+  let x = SIDE + Math.max(...o.awayLabel.map(t => o.textWidth(t, 15) + 16), ...rows.map(labelW));
   const colX = cols.map((label, i) => {
     const cells = rows.map(r => r.cells[i]);
     const away = rows.flatMap(r => r.away[i]);
@@ -148,7 +148,7 @@ export function layGrid(o) {
     const deep = Math.max(...r.away.map(ms => ms.length));
     if (deep) {
       // relatives from elsewhere: a second part of the row, nouns still under nouns
-      band = { label: o.awayLabel, x: SIDE, y, line: y };
+      band = { label: o.awayLabel.join("\n"), x: SIDE, y, line: y };
       r.away.forEach((ms, i) => ms.forEach((m, j) => away.push({ m, x: colX[i], y: y + PAD + j * LINE, w: wordW(m) })));
       y += deep * LINE + PAD * 2;
     }
@@ -177,7 +177,7 @@ export function layStrip({ words, label, textWidth }) {
   }
   const tall = h * LINE + PAD * 2;
   return {
-    w: Math.max(x, textWidth(label, 15) + 30) + SIDE, h: top + tall, heads, plus: [], more: null, words: [], away, band: { label, x: SIDE + 9, y: -3 }, hidden: [], found: 0,
+    w: Math.max(x, textWidth(label, 15) + 30) + SIDE, h: top + tall + 6, heads, plus: [], more: null, words: [], away, band: { label, x: SIDE + 9, y: -3 }, hidden: [], found: 0,
     rows: [{ key: "strip", id: "", label: "", gloss: "", part: "", on: true, y: top, h: tall }],
   };
 }
