@@ -39,7 +39,7 @@ let tab="again",other=null;const el=(t,c,x)=>{const e=document.createElement(t);
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(A))}catch{}};
 for(const [f,g] of Object.entries(D.fams)){const o=el("option");o.value=f;o.label=g;$("#fams").append(o)}
 const say=q=>{const s=el("div","ask"),b=el("b","gk",q.kind==="new"?q.id.split("|")[2]:q.to),g=q.gloss?` “${q.gloss}”`:"";
- if(q.kind==="family")s.append("Do these words contain ",b,g,"?");else if(q.kind==="prefix")s.append("Do these words begin with the prefix ",b,"?");else if(q.kind==="new")s.append("Start a family for ",b,g,"?");else s.append("Leave these as they are");return s};
+ if(q.kind==="family")s.append("Do these words contain ",b,g,"?");else if(q.kind==="prefix")s.append("Do these words contain the prefix ",b,"?");else if(q.kind==="new")s.append("Start a family for ",b,g,"?");else s.append("Leave these as they are");return s};
 function set(q,v){const drop=A[q.id]?.drop;if(A[q.id]?.a===v.a&&v.a!=="other")delete A[q.id];else A[q.id]={...v,...(drop?.length?{drop}:{})};if(A[q.id]===undefined&&drop?.length)A[q.id]={drop};other=null;save();draw()}
 function row(q){const a=A[q.id]||{},r=el("div","q"+(a.a?" done":""));r.dataset.id=q.id;const left=el("div");left.append(say(q));const why=[...new Set(q.words.map(w=>w.why).filter(Boolean))];if(why.length&&q.kind!=="leave")left.append(el("div","why",why.join("; ").replace(/"([^"]*)"/g,"“$1”")));r.append(left);
  const act=el("div","act"),b=(t,v,on)=>{const x=el("button",0,t);x.setAttribute("aria-pressed",on);x.onclick=v;act.append(x)};
