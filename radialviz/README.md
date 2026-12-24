@@ -130,7 +130,7 @@ These are the tables of `greek_vocab.db`.
 ### Core Tables
 
 #### `works`
-Texts in the corpus (Perseus, TLG, First1KGreek).
+Texts in the corpus (Perseus and First1KGreek).
 
 | Column | Type | Constraints | Description |
 |--------|------|-------------|-------------|
@@ -141,7 +141,7 @@ Texts in the corpus (Perseus, TLG, First1KGreek).
 | work_code | TEXT | | TLG/Perseus work code |
 | author | TEXT | | Author name |
 | title | TEXT | | Work title |
-| corpus | TEXT | DEFAULT 'perseus' | Source corpus (e.g. "tlg", "perseus") |
+| corpus | TEXT | DEFAULT 'perseus' | Source corpus ("perseus" or "first1k") |
 
 #### `lemmas`
 Greek vocabulary base forms (headwords).
@@ -476,7 +476,7 @@ The widget is included in the standard build. Running `npm run build` produces b
 
 ### Corpus & Lemmatization
 
-The database is built from XML-lemmatized Ancient Greek texts sourced from the [Perseus Digital Library](http://www.perseus.tufts.edu/), the Thesaurus Linguae Graecae (TLG), and the [First1KGreek Project](https://opengreekandlatin.github.io/First1KGreek/). Lexicon definitions come from the LSJ (Liddell-Scott-Jones) and Middle Liddell dictionaries via [PerseusDL/lexica](https://github.com/PerseusDL/lexica).
+The database is built from XML-lemmatized Ancient Greek texts from [LemmatizedAncientGreekXML](https://github.com/gcelano/LemmatizedAncientGreekXML) by Giuseppe G. A. Celano, which was made from the [Perseus Digital Library](https://github.com/PerseusDL/canonical-greekLit) and [First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek) texts. Works are identified by their TLG numbers, but no text comes from the Thesaurus Linguae Graecae itself. Definitions come from the LSJ (Liddell-Scott-Jones) dictionary via [PerseusDL/lexica](https://github.com/PerseusDL/lexica) and LSJLogeion.
 
 ### Derivational Families
 
@@ -527,6 +527,14 @@ The download is `greek_vocab.db` with the original family tables. It does not in
 
 ### Attribution & License
 
+The same credits are on the site's [About page](https://glossalearn.com/about.html#sources); keep the two in step.
+
+The lemmatized texts behind the word lists, forms, counts and sentences are licensed for **non-commercial use only** ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)):
+
+> Giuseppe G. A. Celano. *Lemmatized Ancient Greek Texts*. [github.com/gcelano/LemmatizedAncientGreekXML](https://github.com/gcelano/LemmatizedAncientGreekXML)
+
+They were made from [PerseusDL/canonical-greekLit](https://github.com/PerseusDL/canonical-greekLit) and [OpenGreekAndLatin/First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek), both [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
 The Morpheus stem data is from the [Perseus Digital Library](http://www.perseus.tufts.edu/) at Tufts University:
 
 > Gregory Crane, ed. *Morpheus: Greek and Latin Morphological Analysis*. Perseus Digital Library Project, Tufts University. [github.com/PerseusDL/morpheus](https://github.com/PerseusDL/morpheus)
@@ -537,11 +545,11 @@ The Morpheus data is licensed under a [Creative Commons Attribution-ShareAlike 3
 - Any **modifications or derived data** produced by this project (the derivational family groupings built from Morpheus stems) are shared under the same CC BY-SA 3.0 US license.
 - The Morpheus stem files are downloaded at build time and cached locally; they are not redistributed in this repository.
 
-Lexicon data (LSJ, Middle Liddell) is similarly sourced from [PerseusDL/lexica](https://github.com/PerseusDL/lexica) under the same CC BY-SA 3.0 US license. The search index (`vocab-viz/public/search_index.json`) is derived from it and shared under the same license.
+Lexicon data (LSJ) is similarly sourced from [PerseusDL/lexica](https://github.com/PerseusDL/lexica) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The search index (`vocab-viz/public/search_index.json`) is derived from it and shared under the same license.
 
 The digitized LSJ lexicon data used for definition enrichment and derivational family expansion is from the [LSJLogeion](https://github.com/helmadik/LSJLogeion) project:
 
-> Helma Dik. *LSJLogeion: A digitized Liddell-Scott-Jones Greek-English Lexicon*. University of Chicago. [github.com/helmadik/LSJLogeion](https://github.com/helmadik/LSJLogeion)
+> Helma Dik. *LSJLogeion: A digitized Liddell-Scott-Jones Greek-English Lexicon*. University of Chicago. [github.com/helmadik/LSJLogeion](https://github.com/helmadik/LSJLogeion) (CC BY-SA 4.0)
 
 The rebuilt word families were compared with another lexicon, which served as a second opinion on source words:
 

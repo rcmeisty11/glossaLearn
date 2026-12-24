@@ -63,6 +63,10 @@
     iframe { max-width: 100%; }
     ul { padding-left: 32px; list-style: none; margin-top: 8px; }
     ul li { margin-bottom: 4px; }
+    .card-desc a, .section p a { text-decoration: underline; text-underline-offset: 3px; }
+    .license { display: block; margin-top: 4px; color: #a89c84; }
+    nav.jump { display: flex; flex-wrap: wrap; gap: 6px 20px; margin-bottom: 32px; font-size: 15px; }
+    :focus-visible { outline: 2px solid #d4a843; outline-offset: 2px; }
   </style>
 </head>
 <body>
@@ -72,10 +76,16 @@
       <span class="subtitle">Vocabulary Explorer</span>
     </a>
     <div style="flex:1"></div>
+    <a href="https://github.com/rcmeisty11/glossaLearn" class="back-link">GITHUB</a>
     <a href="/" class="back-link">BACK TO APP</a>
   </header>
 
   <div class="content">
+    <nav class="jump" aria-label="On this page">
+      <a href="#how-to-use">How to use</a>
+      <a href="#sources">Sources and licenses</a>
+      <a href="#source-code">Source code</a>
+    </nav>
 
     <div class="section">
       <h1>About GlossaLearn</h1>
@@ -109,7 +119,7 @@
       </div>
     </div>
 
-    <div class="section">
+    <div class="section" id="how-to-use">
       <h1>How to Use</h1>
       <div>
         <h2>Watch this video to see how to use GlossaLearn</h2>
@@ -169,7 +179,7 @@
         <ul>
           <li><span class="gold">Forms</span> &mdash; all inflected forms of the word (cases, tenses, moods, etc.)</li>
           <li><span class="gold">Works</span> &mdash; which texts the word appears in and how often</li>
-          <li><span class="gold">Defs</span> &mdash; short definitions and full LSJ/Middle Liddell entries</li>
+          <li><span class="gold">Defs</span> &mdash; short definitions and full LSJ entries</li>
           <li><span class="gold">Sents</span> &mdash; example sentences from the corpus containing the word</li>
           <li><span class="gold">Pronounce</span> &mdash; practice saying the word aloud</li>
         </ul>
@@ -196,6 +206,88 @@
         </p>
       </div>
 
+    </div>
+
+    <div class="section" id="sources">
+      <h1>Sources and Licenses</h1>
+      <p>
+        GlossaLearn is built on open data made by other scholars and projects. We have changed
+        and combined their data: texts were turned into word lists and counts, definitions were
+        matched to words and shortened, and word families were regrouped. Any mistakes introduced
+        that way are ours, not theirs.
+      </p>
+
+      <h2>Greek texts</h2>
+      <div class="card">
+        <div class="card-name"><a href="https://github.com/gcelano/LemmatizedAncientGreekXML">Lemmatized Ancient Greek Texts</a></div>
+        <div class="card-desc">Giuseppe G. A. Celano. The dictionary form and grammar of every word in the texts, which our word lists, forms, counts, and example sentences come from. It was made from the two text collections below, using <a href="https://github.com/gcelano/POStaggedAncientGreekXML">POS-tagged Ancient Greek texts</a> and Morpheus.<span class="license">License: <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> (non-commercial use only)</span></div>
+      </div>
+      <div class="card">
+        <div class="card-name"><a href="https://github.com/PerseusDL/canonical-greekLit">Canonical Greek Literature</a></div>
+        <div class="card-desc"><a href="http://www.perseus.tufts.edu/">Perseus Digital Library</a>, Tufts University; Gregory R. Crane, editor-in-chief. Source of 290 of the works.<span class="license">License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></div>
+      </div>
+      <div class="card">
+        <div class="card-name"><a href="https://opengreekandlatin.github.io/First1KGreek/">First1KGreek</a></div>
+        <div class="card-desc">Open Greek and Latin Project: Gregory R. Crane, Leonard Muellner, Bruce Robertson, Alison Babeu, Lisa Cerrato, Thomas Koentges, Rhea Lesage, Lucie Stylianopoulos, and James Tauber. Source of 621 of the works. <a href="https://github.com/OpenGreekAndLatin/First1KGreek">Texts on GitHub</a>.<span class="license">License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></div>
+      </div>
+
+      <h2 style="margin-top:28px">Dictionary</h2>
+      <div class="card">
+        <div class="card-name"><a href="https://github.com/PerseusDL/lexica">A Greek-English Lexicon (LSJ)</a></div>
+        <div class="card-desc">Henry George Liddell and Robert Scott, revised by Henry Stuart Jones with Roderick McKenzie. Digitized by the <a href="http://www.perseus.tufts.edu/">Perseus Digital Library</a>, Tufts University. Used for definitions and for the English word search.<span class="license">License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></div>
+      </div>
+      <div class="card">
+        <div class="card-name"><a href="https://github.com/helmadik/LSJLogeion">LSJLogeion</a></div>
+        <div class="card-desc">Helma Dik, <a href="https://logeion.uchicago.edu">Logeion</a>, University of Chicago: a corrected edition of the Perseus LSJ. Used for definitions and for the parts of compound words.<span class="license">License: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></div>
+      </div>
+
+      <h2 style="margin-top:28px">Word families</h2>
+      <div class="card">
+        <div class="card-name"><a href="https://github.com/PerseusDL/morpheus">Morpheus</a></div>
+        <div class="card-desc">Gregory R. Crane, <a href="http://www.perseus.tufts.edu/">Perseus Digital Library</a>, Tufts University. Its stem lists were a starting point for the word families.<span class="license">License: <a href="https://creativecommons.org/licenses/by-sa/3.0/us/">CC BY-SA 3.0 US</a></span></div>
+      </div>
+      <div class="card">
+        <div class="card-name"><a href="https://jtauber.github.io/attic-morphological-lexicon/">Morphological Lexicon of Ancient Greek (Attic Prose Prototype)</a></div>
+        <div class="card-desc">J. K. Tauber. Consulted as a second opinion on which word another word comes from.<span class="license">License: none stated</span></div>
+      </div>
+
+      <h2 style="margin-top:28px">Listening and pronunciation</h2>
+      <div class="card">
+        <div class="card-name"><a href="https://www.kaggle.com/datasets/bryanpark/greek-single-speaker-speech-dataset">CSS10: Greek Single Speaker Speech Dataset</a></div>
+        <div class="card-desc">Kyubyong Park and Thomas Mulc, from LibriVox recordings. The voice is modern Greek.<span class="license">License: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 (public domain)</a></span></div>
+      </div>
+      <div class="card">
+        <div class="card-name"><a href="https://en.arabicspeechcorpus.com/">Arabic Speech Corpus</a></div>
+        <div class="card-desc">Nawar Halabi, University of Southampton.<span class="license">License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></div>
+      </div>
+      <div class="card">
+        <div class="card-name"><a href="https://www.openslr.org/12/">LibriSpeech</a></div>
+        <div class="card-desc">Vassil Panayotov, Guoguo Chen, Daniel Povey, and Sanjeev Khudanpur. Used for the English listening exercises.<span class="license">License: <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span></div>
+      </div>
+      <p>
+        In the Pronounce exercises, your recording is sent to
+        <a href="https://openai.com">OpenAI</a> to be turned into text.
+      </p>
+
+      <h2 style="margin-top:28px">Reusing our data</h2>
+      <p>
+        The sources keep their own licenses. Please credit them as well as GlossaLearn. The word
+        families and the search index are shared under Creative Commons Attribution-ShareAlike,
+        like the sources they come from. The word lists, forms, counts, and sentences come from
+        the lemmatized texts, so they may not be used commercially.
+      </p>
+      <p>
+        If something is credited wrongly or left out, please
+        <a href="https://github.com/rcmeisty11/glossaLearn/issues">tell us on GitHub</a>.
+      </p>
+    </div>
+
+    <div class="section" id="source-code">
+      <h1>Source Code</h1>
+      <p>
+        The code for this site, and the rules that build the word families, are on GitHub:
+        <a href="https://github.com/rcmeisty11/glossaLearn">github.com/rcmeisty11/glossaLearn</a>.
+      </p>
     </div>
   </div>
 </body>
