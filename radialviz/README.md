@@ -527,6 +527,8 @@ The download is `greek_vocab.db` with the original family tables. It does not in
 
 ### Attribution & License
 
+The code in this repository is under the [MIT License](../LICENSE). That does not cover the data, including data files kept in this repository (the search index, the word-family rules and the speech recordings), or code credited to others. Those keep the licenses of their sources, given below and on the About page.
+
 The same credits are on the site's [About page](https://glossalearn.com/about.html#sources); keep the two in step.
 
 The lemmatized texts behind the word lists, forms, counts and sentences are licensed for **non-commercial use only** ([CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)):
@@ -553,7 +555,7 @@ The digitized LSJ lexicon data used for definition enrichment and derivational f
 
 The rebuilt word families were compared with another lexicon, which served as a second opinion on source words:
 
-> J. K. Tauber. *Morphological Lexicon of Ancient Greek (Attic Prose Prototype)*. [jtauber.github.io/attic-morphological-lexicon](https://jtauber.github.io/attic-morphological-lexicon/)
+> [J. K. Tauber](https://jktauber.com/). *Morphological Lexicon of Ancient Greek (Attic Prose Prototype)*. [jtauber.github.io/attic-morphological-lexicon](https://jtauber.github.io/attic-morphological-lexicon/)
 
 ## LTI
 
